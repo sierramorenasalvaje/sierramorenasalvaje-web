@@ -157,5 +157,30 @@
         "pie": "Su hábitat: suelo con musgo bajo el monte"
       }
     ]
+  },
+  {
+    "id": "asparagus-acutifolius",
+    "nombre": "Espárrago triguero",
+    "cientifico": "Asparagus acutifolius",
+    "grupo": "plantas",
+    "familia": "Asparagaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-19",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto trepador y espinoso del monte mediterráneo. Lo que parecen hojas son en realidad tallos diminutos, finos y punzantes, agrupados en ramilletes. Tras las lluvias brotan sus tallos tiernos, los espárragos trigueros.",
+    "en_la_finca": "Un brote nuevo creciendo entre el matorral, junto a encinas, tras las lluvias de diciembre.",
+    "fotos": [
+      {
+        "archivo": "asparagus-acutifolius-detalle",
+        "pie": "Brote de espárrago triguero"
+      },
+      {
+        "archivo": "asparagus-acutifolius",
+        "pie": "El brote entre el matorral, con las encinas al fondo"
+      }
+    ]
   }
 ]
