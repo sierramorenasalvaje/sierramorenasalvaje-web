@@ -1,0 +1,99 @@
+[
+  {
+    "id": "lepista-nuda",
+    "nombre": "Pie azul",
+    "cientifico": "Lepista nuda",
+    "grupo": "hongos",
+    "familia": "Tricholomataceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-19",
+    "meses": [12],
+    "descripcion": "Seta de sombrero y láminas violáceas que aparece en otoño e invierno sobre la hojarasca. Es saprófita: descompone la materia orgánica del suelo y devuelve sus nutrientes al monte.",
+    "en_la_finca": "Encontrada entre la hojarasca del monte mediterráneo tras las lluvias de diciembre. No la recogimos: la dejamos para que siga esparciendo sus esporas.",
+    "fotos": [
+      { "archivo": "lepista-nuda", "pie": "Lepista nuda entre la hojarasca" }
+    ]
+  },
+  {
+    "id": "leccinellum-lepidum",
+    "nombre": "",
+    "cientifico": "Leccinellum lepidum",
+    "grupo": "hongos",
+    "familia": "Boletaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-19",
+    "meses": [12],
+    "descripcion": "Boleto de sombrero pardo amarillento y poros en lugar de láminas. Vive asociado a las raíces de encinas y otras quercíneas mediterráneas, con las que intercambia agua y nutrientes (micorriza).",
+    "en_la_finca": "Varios ejemplares bajo el monte, entre musgo y hojarasca de encina.",
+    "fotos": [
+      { "archivo": "leccinellum-lepidum", "pie": "Leccinellum lepidum bajo el monte" }
+    ]
+  },
+  {
+    "id": "mycena-sp",
+    "nombre": "Micena",
+    "cientifico": "Mycena sp.",
+    "grupo": "hongos",
+    "familia": "Mycenaceae",
+    "identificacion": "genero",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-19",
+    "meses": [12],
+    "descripcion": "Setas diminutas y frágiles, de sombrero acampanado. Descomponen madera muerta y restos vegetales. Hay muchas especies muy parecidas y, sin microscopio, solo podemos identificar el género.",
+    "en_la_finca": "Un pequeño grupo sobre un tronco muerto. La madera muerta que dejamos en el monte es alimento y refugio para hongos, insectos y aves.",
+    "fotos": [
+      { "archivo": "mycena-sp", "pie": "Pequeñas micenas sobre madera muerta" }
+    ]
+  },
+  {
+    "id": "umbilicus-rupestris",
+    "nombre": "Ombligo de Venus",
+    "cientifico": "Umbilicus rupestris",
+    "grupo": "plantas",
+    "familia": "Crassulaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-19",
+    "meses": [12],
+    "descripcion": "Planta de hojas carnosas y redondas, con el pecíolo unido al centro de la hoja, que recuerda a un ombligo. Crece en grietas de rocas, taludes y muros sombríos.",
+    "en_la_finca": "Abundante en los afloramientos rocosos cubiertos de musgo del monte.",
+    "fotos": [
+      { "archivo": "umbilicus-rupestris", "pie": "Rocas con musgo y ombligo de Venus" }
+    ]
+  },
+  {
+    "id": "quercus-ilex-ballota",
+    "nombre": "Encina",
+    "cientifico": "Quercus ilex subsp. ballota",
+    "grupo": "plantas",
+    "familia": "Fagaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-19",
+    "meses": [12],
+    "descripcion": "El árbol que da forma a Sierra Morena. Sus bellotas alimentan a ciervos, jabalíes, aves y roedores, y su sombra y su hojarasca sostienen la vida del suelo.",
+    "en_la_finca": "Es la especie arbórea dominante. Las encinas del llano elevado, además, frenan el resplandor de las luces de Córdoba.",
+    "fotos": [
+      { "archivo": "quercus-ilex", "pie": "Encinas en un llano elevado de la finca" }
+    ]
+  },
+  {
+    "id": "sus-scrofa",
+    "nombre": "Jabalí",
+    "cientifico": "Sus scrofa",
+    "grupo": "mamiferos",
+    "familia": "Suidae",
+    "identificacion": "confirmada",
+    "deteccion": "rastro",
+    "primera_observacion": "2026-12-19",
+    "meses": [12],
+    "descripcion": "Gran mamífero omnívoro y de hábitos sobre todo nocturnos. Se revuelca en el barro para refrescarse y librarse de parásitos, y después se frota contra los troncos.",
+    "en_la_finca": "Detectado por sus rastros: una baña (charca de barro donde se revuelca) y un rascadero en un tronco cercano. Será uno de los primeros puntos de fototrampeo.",
+    "fotos": [
+      { "archivo": "sus-scrofa-bana", "pie": "Baña de jabalí" },
+      { "archivo": "sus-scrofa-rascadero", "pie": "Tronco usado como rascadero, con restos de barro" }
+    ]
+  }
+]

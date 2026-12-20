@@ -1,0 +1,213 @@
+/* Sierra Morena Salvaje – lógica común de la web */
+
+// Dirección de Formspree (u otro servicio) para el formulario de contacto.
+// Mientras esté vacía, el formulario se muestra desactivado.
+const FORMULARIO_ENDPOINT = "";
+
+const GRUPOS = {
+  hongos: "Hongos",
+  plantas: "Plantas",
+  liquenes: "Líquenes y musgos",
+  invertebrados: "Invertebrados",
+  anfibios: "Anfibios",
+  reptiles: "Reptiles",
+  aves: "Aves",
+  mamiferos: "Mamíferos"
+};
+const IDENTIFICACION = {
+  confirmada: "Identificación confirmada",
+  probable: "Identificación probable",
+  genero: "Identificado hasta género"
+};
+const DETECCION = {
+  foto: "Observación directa",
+  rastro: "Por rastros",
+  fototrampeo: "Fototrampeo",
+  canto: "Por canto o sonido"
+};
+const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+
+const $ = (s, c = document) => c.querySelector(s);
+const esc = (t = "") => String(t).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fechaLarga = iso => { const [a, m, d] = iso.split("-").map(Number); return `${d} de ${MESES[m - 1]} de ${a}`; };
+const img = (carpeta, archivo, tam = 640) => `assets/img/${carpeta}/${archivo}-${tam}.webp`;
+const datos = async nombre => (await fetch(`data/${nombre}.json`, { cache: "no-cache" })).json();
+
+/* Menú móvil y año */
+document.addEventListener("DOMContentLoaded", () => {
+  const boton = $(".boton-menu"), menu = $(".menu");
+  if (boton) boton.addEventListener("click", () => {
+    const abierto = menu.classList.toggle("abierto");
+    boton.setAttribute("aria-expanded", abierto);
+  });
+  document.querySelectorAll(".menu a").forEach(a => a.addEventListener("click", () => menu.classList.remove("abierto")));
+  const anyo = $("#anyo"); if (anyo) anyo.textContent = new Date().getFullYear();
+  iniciarFormulario();
+  if ($("#ultimas-entradas")) ultimasEntradas();
+  if ($("#muestra-especies")) muestraEspecies();
+  if ($("#diario")) paginaDiario();
+  if ($("#catalogo")) paginaCatalogo();
+});
+
+/* Formulario */
+function iniciarFormulario() {
+  const f = $("#formulario-contacto"); if (!f) return;
+  const aviso = $("#aviso-formulario"), boton = f.querySelector("button[type=submit]");
+  if (!FORMULARIO_ENDPOINT) {
+    boton.disabled = true;
+    aviso.hidden = false;
+    return;
+  }
+  f.addEventListener("submit", async e => {
+    e.preventDefault();
+    boton.disabled = true; boton.textContent = "Enviando…";
+    try {
+      const r = await fetch(FORMULARIO_ENDPOINT, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } });
+      if (!r.ok) throw new Error();
+      f.innerHTML = '<p class="aviso-form">¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>';
+    } catch {
+      boton.disabled = false; boton.textContent = "Enviar";
+      aviso.hidden = false; aviso.textContent = "No se ha podido enviar. Inténtalo de nuevo en unos minutos.";
+    }
+  });
+}
+
+/* Inicio: últimas entradas del diario */
+async function ultimasEntradas() {
+  const cont = $("#ultimas-entradas");
+  const entradas = (await datos("diario")).sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 3);
+  cont.innerHTML = entradas.map(e => `
+    <article class="tarjeta">
+      <a class="imagen" href="diario.html?entrada=${esc(e.id)}"><img src="${img("diario", e.imagen)}" alt="${esc(e.pie)}" loading="lazy" width="640" height="480"></a>
+      <div class="cuerpo">
+        <span class="fecha">${fechaLarga(e.fecha)}</span>
+        <h3><a href="diario.html?entrada=${esc(e.id)}" style="color:inherit;text-decoration:none">${esc(e.titulo)}</a></h3>
+        <p>${esc(e.resumen)}</p>
+      </div>
+    </article>`).join("");
+}
+
+/* Inicio: muestra del catálogo */
+async function muestraEspecies() {
+  const cont = $("#muestra-especies");
+  const especies = await datos("especies");
+  const n = $("#total-especies"); if (n) n.textContent = especies.length;
+  cont.innerHTML = especies.slice(0, 4).map(tarjetaEspecie).join("");
+  cont.querySelectorAll(".especie").forEach(b => b.addEventListener("click", () => location.href = `fauna-y-flora.html#${b.dataset.id}`));
+}
+
+function tarjetaEspecie(e) {
+  const titulo = e.nombre || e.cientifico;
+  return `
+    <button class="tarjeta especie" data-id="${esc(e.id)}" aria-label="Ver ficha de ${esc(titulo)}">
+      <span class="imagen"><img src="${img("especies", e.fotos[0].archivo)}" alt="${esc(e.fotos[0].pie)}" loading="lazy" width="640" height="480"></span>
+      <span class="cuerpo">
+        <h3>${esc(titulo)}</h3>
+        ${e.nombre ? `<p class="cientifico">${esc(e.cientifico)}</p>` : `<p class="cientifico">${esc(e.familia)}</p>`}
+        <span class="etiquetas">
+          <span class="etiqueta grupo">${GRUPOS[e.grupo] || e.grupo}</span>
+          <span class="etiqueta">${DETECCION[e.deteccion] || ""}</span>
+        </span>
+      </span>
+    </button>`;
+}
+
+/* Diario */
+async function paginaDiario() {
+  const cont = $("#diario");
+  const entradas = (await datos("diario")).sort((a, b) => b.fecha.localeCompare(a.fecha));
+  const id = new URLSearchParams(location.search).get("entrada");
+  const e = id && entradas.find(x => x.id === id);
+  if (e) {
+    document.title = `${e.titulo} · Diario · Sierra Morena Salvaje`;
+    $("#titulo-pagina").textContent = e.titulo;
+    $("#subtitulo-pagina").textContent = fechaLarga(e.fecha);
+    cont.innerHTML = `
+      <article class="articulo">
+        <figure><img src="${img("diario", e.imagen, 1600)}" alt="${esc(e.pie)}" width="1600" height="1200"><figcaption>${esc(e.pie)}</figcaption></figure>
+        ${e.cuerpo.map(p => `<p>${esc(p)}</p>`).join("")}
+        <p style="margin-top:2.5rem"><a class="boton boton-oscuro" href="diario.html">← Volver al diario</a></p>
+      </article>`;
+    return;
+  }
+  cont.innerHTML = entradas.map(e => `
+    <article class="entrada-lista">
+      <a class="imagen" href="diario.html?entrada=${esc(e.id)}"><img src="${img("diario", e.imagen)}" alt="${esc(e.pie)}" loading="lazy" width="640" height="480"></a>
+      <div>
+        <span class="fecha">${fechaLarga(e.fecha)}</span>
+        <h2><a href="diario.html?entrada=${esc(e.id)}">${esc(e.titulo)}</a></h2>
+        <p>${esc(e.resumen)}</p>
+        <a href="diario.html?entrada=${esc(e.id)}">Leer la entrada →</a>
+      </div>
+    </article>`).join("");
+}
+
+/* Catálogo de fauna y flora */
+async function paginaCatalogo() {
+  const especies = (await datos("especies")).sort((a, b) => (a.nombre || a.cientifico).localeCompare(b.nombre || b.cientifico, "es"));
+  const cont = $("#catalogo"), filtros = $("#filtros"), busca = $("#buscar"), contador = $("#contador");
+  let grupo = "todos";
+
+  const presentes = Object.keys(GRUPOS).filter(g => especies.some(e => e.grupo === g));
+  filtros.innerHTML = [["todos", "Todas", especies.length], ...presentes.map(g => [g, GRUPOS[g], especies.filter(e => e.grupo === g).length])]
+    .map(([g, t, n]) => `<button class="filtro" data-grupo="${g}" aria-pressed="${g === "todos"}">${t}<span class="n">${n}</span></button>`).join("");
+  filtros.addEventListener("click", ev => {
+    const b = ev.target.closest(".filtro"); if (!b) return;
+    grupo = b.dataset.grupo;
+    filtros.querySelectorAll(".filtro").forEach(x => x.setAttribute("aria-pressed", x === b));
+    pintar();
+  });
+  busca.addEventListener("input", pintar);
+
+  function pintar() {
+    const q = busca.value.trim().toLowerCase();
+    const lista = especies.filter(e => (grupo === "todos" || e.grupo === grupo) &&
+      (!q || [e.nombre, e.cientifico, e.familia].join(" ").toLowerCase().includes(q)));
+    contador.textContent = `${lista.length} ${lista.length === 1 ? "especie" : "especies"}`;
+    cont.innerHTML = lista.length ? lista.map(tarjetaEspecie).join("") : '<p class="vacio">No hay especies que coincidan con la búsqueda.</p>';
+    cont.querySelectorAll(".especie").forEach(b => b.addEventListener("click", () => abrirFicha(especies.find(e => e.id === b.dataset.id))));
+  }
+  pintar();
+
+  const dialogo = $("#ficha");
+  dialogo.addEventListener("click", ev => { if (ev.target === dialogo) dialogo.close(); });
+  dialogo.addEventListener("close", () => history.replaceState(null, "", location.pathname));
+  const inicial = especies.find(e => e.id === location.hash.slice(1));
+  if (inicial) abrirFicha(inicial);
+}
+
+function abrirFicha(e) {
+  const d = $("#ficha"), titulo = e.nombre || e.cientifico;
+  const [a, m] = e.primera_observacion.split("-").map(Number);
+  d.innerHTML = `
+    <button class="cerrar" aria-label="Cerrar ficha">×</button>
+    <div class="ficha-interior">
+      <div class="ficha-fotos">
+        <img id="ficha-foto" src="${img("especies", e.fotos[0].archivo, 1600)}" alt="${esc(e.fotos[0].pie)}">
+        <span class="pie" id="ficha-pie">${esc(e.fotos[0].pie)}</span>
+        ${e.fotos.length > 1 ? `<div class="ficha-miniaturas">${e.fotos.map((f, i) => `<button data-i="${i}" aria-current="${i === 0}" aria-label="${esc(f.pie)}"><img src="${img("especies", f.archivo)}" alt=""></button>`).join("")}</div>` : ""}
+      </div>
+      <div class="ficha-texto">
+        <h2>${esc(titulo)}</h2>
+        <p class="cientifico">${e.nombre ? esc(e.cientifico) : ""}</p>
+        <span class="etiqueta grupo">${GRUPOS[e.grupo]}</span>
+        <h3>Cómo es</h3><p>${esc(e.descripcion)}</p>
+        <h3>En Era Grande</h3><p>${esc(e.en_la_finca)}</p>
+        <dl>
+          <dt>Familia</dt><dd>${esc(e.familia)}</dd>
+          <dt>Detección</dt><dd>${DETECCION[e.deteccion] || ""}</dd>
+          <dt>Identificación</dt><dd>${IDENTIFICACION[e.identificacion] || ""}</dd>
+          <dt>Primer registro</dt><dd>${MESES[m - 1]} de ${a}</dd>
+          <dt>Meses observada</dt><dd>${e.meses.map(x => MESES[x - 1]).join(", ")}</dd>
+        </dl>
+      </div>
+    </div>`;
+  d.querySelector(".cerrar").addEventListener("click", () => d.close());
+  d.querySelectorAll(".ficha-miniaturas button").forEach(b => b.addEventListener("click", () => {
+    const f = e.fotos[b.dataset.i];
+    $("#ficha-foto").src = img("especies", f.archivo, 1600); $("#ficha-foto").alt = f.pie; $("#ficha-pie").textContent = f.pie;
+    d.querySelectorAll(".ficha-miniaturas button").forEach(x => x.setAttribute("aria-current", x === b));
+  }));
+  history.replaceState(null, "", `#${e.id}`);
+  d.showModal();
+}

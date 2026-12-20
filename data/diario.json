@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2026-12-20-nace-sierra-morena-salvaje",
+    "fecha": "2026-12-20",
+    "titulo": "Nace Sierra Morena Salvaje",
+    "imagen": "llano-elevado",
+    "pie": "Encinas en uno de los llanos elevados de la finca",
+    "resumen": "Empezamos a documentar la transformación de Era Grande: de finca de uso tradicional a refugio de biodiversidad en Sierra Morena.",
+    "cuerpo": [
+      "Era Grande es una finca familiar de 82 hectáreas en Villaviciosa de Córdoba, en plena Sierra Morena y dentro de la Red Natura 2000. Encinar, monte mediterráneo, arroyos y roquedos: un territorio con un enorme potencial para la vida silvestre.",
+      "Nuestro objetivo no es solo conservar lo que hay, sino ayudar a que la naturaleza se regenere: recuperar el agua, diversificar el paisaje en un mosaico de hábitats y dar espacio a la fauna. Lo haremos poco a poco y a mano, respetando los ritmos del monte.",
+      "Estas son las primeras actuaciones que tenemos en marcha o en preparación: instalar cámaras de fototrampeo para conocer la fauna que vive en la finca, restaurar la charca y mantener su nivel de agua todo el año, abrir un sendero estrecho a pie para recorrer los rincones más singulares, evaluar un punto de observación del cielo nocturno y pedir que se señalice la línea eléctrica que cruza la finca para proteger a las aves, también a las rapaces nocturnas.",
+      "En este diario iremos contando cada paso, con sus aciertos y sus errores. Y en la sección de fauna y flora iremos catalogando cada especie que encontremos."
+    ],
+    "etiquetas": ["proyecto"]
+  },
+  {
+    "id": "2026-12-19-primera-visita",
+    "fecha": "2026-12-19",
+    "titulo": "Primera visita de documentación: setas, rocas y jabalíes",
+    "imagen": "rocas-musgo",
+    "pie": "Rocas cubiertas de musgo y ombligo de Venus",
+    "resumen": "Tras las lluvias de diciembre, el monte está lleno de vida: setas, musgos y los primeros rastros de jabalí.",
+    "cuerpo": [
+      "Primera salida con la cámara para empezar el inventario de la finca. Las lluvias de las últimas semanas se notan: el suelo del monte está húmedo, las rocas cubiertas de musgo y han salido las primeras setas del invierno.",
+      "Encontramos pie azul (Lepista nuda), varios ejemplares de Leccinellum lepidum asociados a las encinas y un pequeño grupo de micenas sobre un tronco muerto. No recogimos ninguna: preferimos dejarlas en el monte para que sigan esparciendo sus esporas.",
+      "En los roquedos abunda el ombligo de Venus (Umbilicus rupestris), y en una zona tranquila y apartada encontramos una baña de jabalí con un rascadero en un tronco cercano, aún con restos de barro. Allí instalaremos nuestra primera cámara de fototrampeo.",
+      "También visitamos un llano elevado rodeado de encinas que puede ser un buen punto para observar el cielo nocturno: las encinas tapan buena parte del resplandor de Córdoba. Lo comprobaremos en una noche sin luna."
+    ],
+    "etiquetas": ["fauna", "flora", "hongos"]
+  }
+]
