@@ -4,6 +4,13 @@
 // Mientras esté vacía, el formulario se muestra desactivado.
 const FORMULARIO_ENDPOINT = "";
 
+// Redes sociales: añade la dirección cuando exista la cuenta y aparecerá en la web.
+const REDES = [
+  { nombre: "Facebook", url: "https://www.facebook.com/era.grande.sierra.morena.salvaje/", icono: '<path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z" fill="currentColor"/>' },
+  { nombre: "Instagram", url: "", icono: '<rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/>' },
+  { nombre: "YouTube", url: "", icono: '<path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.6 2.6 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8z" fill="currentColor"/><path d="M10 15V9l5.2 3z" fill="#152036"/>' }
+];
+
 const GRUPOS = {
   hongos: "Hongos",
   plantas: "Plantas",
@@ -42,12 +49,22 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   document.querySelectorAll(".menu a").forEach(a => a.addEventListener("click", () => menu.classList.remove("abierto")));
   const anyo = $("#anyo"); if (anyo) anyo.textContent = new Date().getFullYear();
+  pintarRedes();
   iniciarFormulario();
   if ($("#ultimas-entradas")) ultimasEntradas();
   if ($("#muestra-especies")) muestraEspecies();
   if ($("#diario")) paginaDiario();
   if ($("#catalogo")) paginaCatalogo();
 });
+
+/* Redes sociales */
+function pintarRedes() {
+  const activas = REDES.filter(r => r.url);
+  document.querySelectorAll(".redes").forEach(c => {
+    if (!activas.length) { c.hidden = true; return; }
+    c.innerHTML = activas.map(r => `<a href="${r.url}" target="_blank" rel="noopener" aria-label="${r.nombre}" title="${r.nombre}"><svg viewBox="0 0 24 24" aria-hidden="true">${r.icono}</svg></a>`).join("");
+  });
+}
 
 /* Formulario */
 function iniciarFormulario() {

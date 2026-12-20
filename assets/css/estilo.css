@@ -179,6 +179,12 @@ dialog.ficha::backdrop { background: rgba(21,32,54,.7); }
 .aviso-form { font-size: .95rem; background: rgba(201,119,74,.18); border-left: 3px solid var(--ocaso); padding: .7rem .9rem; border-radius: 4px; }
 .formulario button[disabled] { opacity: .5; cursor: not-allowed; transform: none; }
 
+/* Redes */
+.redes { display: flex; gap: .6rem; margin-top: 1rem; }
+.redes a { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: rgba(244,239,227,.1); color: var(--marfil); transition: background .15s, color .15s; }
+.redes a:hover { background: var(--ocaso); color: #fff; }
+.redes svg { width: 22px; height: 22px; }
+
 /* Pie */
 .pie-web { background: var(--noche-2); color: rgba(244,239,227,.75); padding: 3rem 0 2rem; font-size: .95rem; }
 .pie-web .contenedor { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
