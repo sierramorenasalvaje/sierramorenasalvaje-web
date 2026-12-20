@@ -29,7 +29,7 @@ body {
   font: 400 1.0625rem/1.65 "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: var(--encina); text-underline-offset: 3px; }
 a:hover { color: var(--ocaso); }
 h1, h2, h3 { font-family: "Zilla Slab", Georgia, serif; font-weight: 700; line-height: 1.15; letter-spacing: .01em; margin: 0 0 .5em; }
@@ -126,7 +126,7 @@ p { margin: 0 0 1em; }
 .entrada-lista h2 a:hover { color: var(--ocaso); }
 .articulo { max-width: 44rem; margin-inline: auto; }
 .articulo figure { margin: 0 0 2rem; }
-.articulo figure img { border-radius: var(--radio); width: 100%; }
+.articulo figure img { border-radius: var(--radio); width: 100%; height: auto; max-height: 75vh; object-fit: cover; }
 .articulo figcaption { font-size: .9rem; color: var(--tinta-suave); margin-top: .5rem; font-style: italic; }
 .articulo p { font-size: 1.12rem; }
 

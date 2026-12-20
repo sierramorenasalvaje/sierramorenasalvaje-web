@@ -124,7 +124,7 @@ async function paginaDiario() {
     $("#subtitulo-pagina").textContent = fechaLarga(e.fecha);
     cont.innerHTML = `
       <article class="articulo">
-        <figure><img src="${img("diario", e.imagen, 1600)}" alt="${esc(e.pie)}" width="1600" height="1200"><figcaption>${esc(e.pie)}</figcaption></figure>
+        <figure><img src="${img("diario", e.imagen, 1600)}" alt="${esc(e.pie)}"><figcaption>${esc(e.pie)}</figcaption></figure>
         ${e.cuerpo.map(p => `<p>${esc(p)}</p>`).join("")}
         <p style="margin-top:2.5rem"><a class="boton boton-oscuro" href="diario.html">← Volver al diario</a></p>
       </article>`;
