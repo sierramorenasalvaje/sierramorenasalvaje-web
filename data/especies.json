@@ -54,7 +54,7 @@
       12
     ],
     "descripcion": "Setas diminutas y frágiles, de sombrero acampanado. Descomponen madera muerta y restos vegetales. Hay muchas especies muy parecidas y, sin microscopio, solo podemos identificar el género.",
-    "en_la_finca": "Un pequeño grupo sobre un tronco muerto. La madera muerta que dejamos en el monte es alimento y refugio para hongos, insectos y aves.",
+    "en_la_finca": "Un pequeño grupo sobre una rama muerta de una encina junto a la charca, que comparten con Stereum hirsutum. La madera muerta que dejamos en el monte es alimento y refugio para hongos, insectos y aves.",
     "fotos": [
       {
         "archivo": "mycena-sp",
@@ -180,6 +180,31 @@
       {
         "archivo": "asparagus-acutifolius",
         "pie": "El brote entre el matorral, con las encinas al fondo"
+      }
+    ]
+  },
+  {
+    "id": "stereum-hirsutum",
+    "nombre": "",
+    "cientifico": "Stereum hirsutum",
+    "grupo": "hongos",
+    "familia": "Stereaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-19",
+    "meses": [
+      12
+    ],
+    "descripcion": "Hongo en forma de repisas finas y onduladas que crecen en hileras sobre ramas muertas. Por encima es velloso y grisáceo, y por debajo liso y de color amarillo anaranjado, sin láminas ni poros. Es uno de los primeros en descomponer la madera de las quercíneas.",
+    "en_la_finca": "Cubriendo una rama seca de una encina junto a la charca, la misma en la que viven las micenas. Una muestra de por qué dejamos la madera muerta en el árbol y en el suelo.",
+    "fotos": [
+      {
+        "archivo": "stereum-hirsutum-detalle",
+        "pie": "Repisas anaranjadas sobre una rama seca de encina"
+      },
+      {
+        "archivo": "stereum-hirsutum",
+        "pie": "La rama colonizada, vista desde el pie de la encina"
       }
     ]
   }
