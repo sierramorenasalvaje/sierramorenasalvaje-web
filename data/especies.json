@@ -132,5 +132,30 @@
         "pie": "Tronco usado como rascadero, con restos de barro"
       }
     ]
+  },
+  {
+    "id": "athyrium-filix-femina",
+    "nombre": "Helecho hembra",
+    "cientifico": "Athyrium filix-femina",
+    "grupo": "plantas",
+    "familia": "Athyriaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-19",
+    "meses": [
+      12
+    ],
+    "descripcion": "Helecho de frondas delicadas, de un verde claro casi amarillento, muy divididas y que se estrechan hacia la base. Necesita sombra y humedad, por lo que en Sierra Morena busca vaguadas, umbrías y orillas de arroyos.",
+    "en_la_finca": "Varias plantas entre el musgo y la hojarasca, en una zona sombría y húmeda bajo el monte. Pendiente de confirmar observando los soros (las agrupaciones de esporas) en el envés de las frondas.",
+    "fotos": [
+      {
+        "archivo": "athyrium-filix-femina-detalle",
+        "pie": "Frondas de helecho hembra entre la hojarasca"
+      },
+      {
+        "archivo": "athyrium-filix-femina",
+        "pie": "Su hábitat: suelo con musgo bajo el monte"
+      }
+    ]
   }
 ]
