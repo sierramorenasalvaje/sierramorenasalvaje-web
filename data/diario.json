@@ -1,5 +1,42 @@
 [
   {
+    "id": "2026-12-20-quejigo-avispa-agallas",
+    "fecha": "2026-12-20",
+    "titulo": "El quejigo y la avispa que le hace construir su casa",
+    "imagen": "",
+    "pie": "",
+    "resumen": "Las bolas que cuelgan de las ramas de los quejigos no son frutos: son casas que el árbol fabrica, sin querer, para las larvas de una avispa diminuta.",
+    "cuerpo": [
+      "En las ramas de los quejigos es fácil encontrar unas bolas leñosas, a veces del tamaño de una nuez. Mucha gente las toma por frutos, pero no lo son: son agallas, y detrás de cada una hay una pequeña avispa.",
+      "Estas avispillas, de la familia de los cinípidos y del género Andricus en su mayoría, miden pocos milímetros y no pican a las personas. La hembra pone sus huevos en una yema del quejigo y, al desarrollarse, la larva libera sustancias que «engañan» al árbol: en lugar de crecer como una rama normal, sus tejidos forman a su alrededor una estructura que le sirve de casa, de escudo y de comida.",
+      "Cuando la larva completa su desarrollo, la avispa adulta sale por un agujerito redondo que se ve en la agalla seca. Muchas de estas avispas tienen ciclos sorprendentes, que alternan una generación de hembras solas y otra de machos y hembras, a veces en distintas especies de roble.",
+      "Las agallas son muy ricas en taninos. Durante siglos se molieron y se mezclaron con sales de hierro para fabricar tinta: buena parte de los manuscritos medievales se escribieron con tinta de agallas.",
+      "En invierno, con las ramas desnudas, es el mejor momento para buscarlas. En próximas visitas las fotografiaremos para el catálogo."
+    ],
+    "etiquetas": [
+      "curiosidades",
+      "flora"
+    ]
+  },
+  {
+    "id": "2026-12-20-alcaudon-despensa-espinos",
+    "fecha": "2026-12-20",
+    "titulo": "El alcaudón y su despensa de espinas",
+    "imagen": "",
+    "pie": "",
+    "resumen": "Un pájaro cantor del tamaño de un gorrión que caza como una rapaz y guarda sus presas ensartadas en los espinos.",
+    "cuerpo": [
+      "En los espinos del monte a veces aparecen escenas sorprendentes: un saltamontes, un escarabajo o incluso una lagartija atravesados en una espina. No es casualidad ni crueldad: es la despensa del alcaudón.",
+      "Los alcaudones son pájaros cantores, poco más grandes que un gorrión, pero con costumbres de rapaz: tienen el pico ganchudo y cazan insectos grandes, pequeños reptiles, ratones e incluso pajarillos. Lo que no tienen son garras fuertes para sujetar a sus presas mientras las despedazan. Su solución es ensartarlas en una espina, que hace de tenedor.",
+      "Esas presas ensartadas también le sirven de reserva para los días de mal tiempo y, en época de celo, de escaparate: un macho con la despensa bien surtida demuestra que es buen cazador. Por eso en el campo se le conoce también como «pájaro carnicero».",
+      "En Sierra Morena viven dos especies: el alcaudón real, que está todo el año, y el alcaudón común, de cabeza rojiza, que llega en primavera desde África para criar. Los espinos, los zarzales y los matorrales espinosos son imprescindibles para ellos, y por eso los respetamos al desbrozar."
+    ],
+    "etiquetas": [
+      "curiosidades",
+      "aves"
+    ]
+  },
+  {
     "id": "2026-12-20-nace-sierra-morena-salvaje",
     "fecha": "2026-12-20",
     "titulo": "Nace Sierra Morena Salvaje",
@@ -12,7 +49,9 @@
       "Estas son las primeras actuaciones que tenemos en marcha o en preparación: instalar cámaras de fototrampeo para conocer la fauna que vive en la finca, restaurar la charca y mantener su nivel de agua todo el año, abrir un sendero estrecho a pie para recorrer los rincones más singulares, evaluar un punto de observación del cielo nocturno y pedir que se señalice la línea eléctrica que cruza la finca para proteger a las aves, también a las rapaces nocturnas.",
       "En este diario iremos contando cada paso, con sus aciertos y sus errores. Y en la sección de fauna y flora iremos catalogando cada especie que encontremos."
     ],
-    "etiquetas": ["proyecto"]
+    "etiquetas": [
+      "proyecto"
+    ]
   },
   {
     "id": "2026-12-19-primera-visita",
@@ -27,6 +66,10 @@
       "En los roquedos abunda el ombligo de Venus (Umbilicus rupestris), y en una zona tranquila y apartada encontramos una baña de jabalí con un rascadero en un tronco cercano, aún con restos de barro. Allí instalaremos nuestra primera cámara de fototrampeo.",
       "También visitamos un llano elevado rodeado de encinas que puede ser un buen punto para observar el cielo nocturno: las encinas tapan buena parte del resplandor de Córdoba. Lo comprobaremos en una noche sin luna."
     ],
-    "etiquetas": ["fauna", "flora", "hongos"]
+    "etiquetas": [
+      "fauna",
+      "flora",
+      "hongos"
+    ]
   }
 ]

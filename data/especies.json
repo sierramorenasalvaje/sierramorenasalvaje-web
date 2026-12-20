@@ -11,14 +11,15 @@
     "meses": [
       12
     ],
-    "descripcion": "Seta de sombrero y láminas violáceas que aparece en otoño e invierno sobre la hojarasca. Su sombrero es higrófano: con humedad se ve más oscuro y violeta, y al secarse palidece hacia tonos beige o canela, así que su color cambia según el tiempo que haga. Es saprófita: descompone la materia orgánica del suelo y devuelve sus nutrientes al monte.",
+    "descripcion": "Seta de sombrero y láminas violáceas que aparece en otoño e invierno sobre la hojarasca. Es saprófita: descompone la materia orgánica del suelo y devuelve sus nutrientes al monte.",
     "en_la_finca": "Encontrada entre la hojarasca del monte mediterráneo tras las lluvias de diciembre. No la recogimos: la dejamos para que siga esparciendo sus esporas.",
     "fotos": [
       {
         "archivo": "lepista-nuda",
         "pie": "Lepista nuda entre la hojarasca"
       }
-    ]
+    ],
+    "curiosidad": "Su sombrero es higrófano: cambia de color según el agua que contiene. Empapado se ve violeta intenso; al secarse, el aire sustituye al agua entre sus hifas y palidece hacia el beige o el canela. Por eso el color, por sí solo, no sirve para identificarla."
   },
   {
     "id": "leccinellum-lepidum",
@@ -39,7 +40,8 @@
         "archivo": "leccinellum-lepidum",
         "pie": "Leccinellum lepidum bajo el monte"
       }
-    ]
+    ],
+    "curiosidad": "Lo que vemos es solo el «fruto». El verdadero hongo es una red de filamentos bajo tierra que envuelve las raíces finas de la encina: le entrega agua y nutrientes como el fósforo, y a cambio recibe azúcares de la fotosíntesis. Un intercambio (micorriza) del que dependen tanto el hongo como el árbol."
   },
   {
     "id": "mycena-sp",
@@ -60,7 +62,8 @@
         "archivo": "mycena-sp",
         "pie": "Pequeñas micenas sobre madera muerta"
       }
-    ]
+    ],
+    "curiosidad": "Existen cientos de especies de micenas en el mundo y muchas solo se distinguen al microscopio. Suelen ser de las primeras en instalarse en la madera muerta y en la hojarasca, abriendo camino al resto de descomponedores."
   },
   {
     "id": "umbilicus-rupestris",
@@ -85,7 +88,8 @@
         "archivo": "umbilicus-rupestris",
         "pie": "Su hábitat en la finca: roquedos cubiertos de musgo"
       }
-    ]
+    ],
+    "curiosidad": "Es pariente de las plantas crasas de jardín. Guarda agua en sus hojas carnosas y en un pequeño tubérculo bajo tierra: en verano la parte aérea se seca y desaparece, y con las primeras lluvias de otoño vuelve a brotar desde la roca."
   },
   {
     "id": "quercus-ilex-ballota",
@@ -106,7 +110,8 @@
         "archivo": "quercus-ilex",
         "pie": "Encinas en un llano elevado de la finca"
       }
-    ]
+    ],
+    "curiosidad": "Muchas encinas no las plantó nadie… salvo un pájaro. El arrendajo entierra miles de bellotas en otoño para comer en invierno, olvida una parte, y esas bellotas germinan lejos del árbol madre. Es uno de los grandes «sembradores» del encinar."
   },
   {
     "id": "sus-scrofa",
@@ -131,7 +136,8 @@
         "archivo": "sus-scrofa-rascadero",
         "pie": "Tronco usado como rascadero, con restos de barro"
       }
-    ]
+    ],
+    "curiosidad": "El jabalí apenas puede sudar, así que se revuelca en el barro para refrescarse. La capa de lodo, además, le protege del sol y de garrapatas y otros parásitos, que se desprenden después cuando se frota contra el rascadero."
   },
   {
     "id": "athyrium-filix-femina",
@@ -156,7 +162,8 @@
         "archivo": "athyrium-filix-femina",
         "pie": "Su hábitat: suelo con musgo bajo el monte"
       }
-    ]
+    ],
+    "curiosidad": "Su nombre significa «helecho hembra»: antiguamente se creía que era la hembra de otro helecho más robusto, el «helecho macho» (Dryopteris filix-mas). En realidad los helechos no tienen flores ni semillas: se reproducen por esporas."
   },
   {
     "id": "asparagus-acutifolius",
@@ -181,7 +188,8 @@
         "archivo": "asparagus-acutifolius",
         "pie": "El brote entre el matorral, con las encinas al fondo"
       }
-    ]
+    ],
+    "curiosidad": "Lo que parecen hojas no lo son: son pequeños tallos modificados (cladodios) que hacen la fotosíntesis. Las hojas verdaderas son unas escamas diminutas, algunas convertidas en espinas."
   },
   {
     "id": "stereum-hirsutum",
@@ -206,6 +214,7 @@
         "archivo": "stereum-hirsutum",
         "pie": "La rama colonizada, vista desde el pie de la encina"
       }
-    ]
+    ],
+    "curiosidad": "Hasta los hongos tienen parásitos. Tremella aurantia, un hongo gelatinoso de color amarillo anaranjado, vive a costa de Stereum hirsutum: si ves una masa gelatinosa entre sus repisas, probablemente sea él."
   }
 ]

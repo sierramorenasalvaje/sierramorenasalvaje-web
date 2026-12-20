@@ -32,6 +32,9 @@ const DETECCION = {
   fototrampeo: "Fototrampeo",
   canto: "Por canto o sonido"
 };
+const ETIQUETAS = { proyecto: "Proyecto", curiosidades: "Curiosidades", fauna: "Fauna", flora: "Flora", hongos: "Hongos", aves: "Aves" };
+const imgEntrada = (e, tam = 640) => e.imagen ? img("diario", e.imagen, tam) : `assets/img/marca/portada-${tam > 640 ? 2400 : 1200}.webp`;
+const altEntrada = e => e.pie || "Ilustración de Era Grande: encina bajo el cielo nocturno";
 const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 
 const $ = (s, c = document) => c.querySelector(s);
@@ -95,8 +98,9 @@ async function ultimasEntradas() {
   const entradas = (await datos("diario")).sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 3);
   cont.innerHTML = entradas.map(e => `
     <article class="tarjeta">
-      <a class="imagen" href="diario.html?entrada=${esc(e.id)}"><img src="${img("diario", e.imagen)}" alt="${esc(e.pie)}" loading="lazy" width="640" height="480"></a>
+      <a class="imagen" href="diario.html?entrada=${esc(e.id)}"><img src="${imgEntrada(e)}" alt="${esc(altEntrada(e))}" loading="lazy" width="640" height="480"></a>
       <div class="cuerpo">
+        ${e.etiquetas.includes("curiosidades") ? '<span class="estado">¿Sabías que…?</span>' : ""}
         <span class="fecha">${fechaLarga(e.fecha)}</span>
         <h3><a href="diario.html?entrada=${esc(e.id)}" style="color:inherit;text-decoration:none">${esc(e.titulo)}</a></h3>
         <p>${esc(e.resumen)}</p>
@@ -139,24 +143,42 @@ async function paginaDiario() {
     document.title = `${e.titulo} · Diario · Sierra Morena Salvaje`;
     $("#titulo-pagina").textContent = e.titulo;
     $("#subtitulo-pagina").textContent = fechaLarga(e.fecha);
+    if ($("#filtros-diario")) $("#filtros-diario").hidden = true;
     cont.innerHTML = `
       <article class="articulo">
-        <figure><img src="${img("diario", e.imagen, 1600)}" alt="${esc(e.pie)}"><figcaption>${esc(e.pie)}</figcaption></figure>
+        ${e.imagen ? `<figure><img src="${imgEntrada(e, 1600)}" alt="${esc(e.pie)}"><figcaption>${esc(e.pie)}</figcaption></figure>` : ""}
+        ${e.etiquetas.includes("curiosidades") ? '<p><span class="estado">¿Sabías que…?</span></p>' : ""}
         ${e.cuerpo.map(p => `<p>${esc(p)}</p>`).join("")}
         <p style="margin-top:2.5rem"><a class="boton boton-oscuro" href="diario.html">← Volver al diario</a></p>
       </article>`;
     return;
   }
-  cont.innerHTML = entradas.map(e => `
+  const filtros = $("#filtros-diario");
+  let etiqueta = new URLSearchParams(location.search).get("categoria") || "todas";
+  const categorias = ["proyecto", "curiosidades"].filter(c => entradas.some(x => x.etiquetas.includes(c)));
+  filtros.innerHTML = [["todas", "Todas", entradas.length], ...categorias.map(c => [c, ETIQUETAS[c], entradas.filter(x => x.etiquetas.includes(c)).length])]
+    .map(([c, t, n]) => `<button class="filtro" data-c="${c}" aria-pressed="${c === etiqueta}">${t}<span class="n">${n}</span></button>`).join("");
+  filtros.addEventListener("click", ev => {
+    const b = ev.target.closest(".filtro"); if (!b) return;
+    etiqueta = b.dataset.c;
+    filtros.querySelectorAll(".filtro").forEach(x => x.setAttribute("aria-pressed", x === b));
+    pintar();
+  });
+  function pintar() {
+    const lista = entradas.filter(x => etiqueta === "todas" || x.etiquetas.includes(etiqueta));
+    cont.innerHTML = lista.map(e => `
     <article class="entrada-lista">
-      <a class="imagen" href="diario.html?entrada=${esc(e.id)}"><img src="${img("diario", e.imagen)}" alt="${esc(e.pie)}" loading="lazy" width="640" height="480"></a>
+      <a class="imagen" href="diario.html?entrada=${esc(e.id)}"><img src="${imgEntrada(e)}" alt="${esc(altEntrada(e))}" loading="lazy" width="640" height="480"></a>
       <div>
         <span class="fecha">${fechaLarga(e.fecha)}</span>
         <h2><a href="diario.html?entrada=${esc(e.id)}">${esc(e.titulo)}</a></h2>
         <p>${esc(e.resumen)}</p>
+        <div class="etiquetas" style="margin-bottom:.8rem">${e.etiquetas.map(t => `<span class="etiqueta${t === "curiosidades" ? " grupo" : ""}">${ETIQUETAS[t] || t}</span>`).join("")}</div>
         <a href="diario.html?entrada=${esc(e.id)}">Leer la entrada →</a>
       </div>
     </article>`).join("");
+  }
+  pintar();
 }
 
 /* Catálogo de fauna y flora */
@@ -210,6 +232,7 @@ function abrirFicha(e) {
         <span class="etiqueta grupo">${GRUPOS[e.grupo]}</span>
         <h3>Cómo es</h3><p>${esc(e.descripcion)}</p>
         <h3>En Era Grande</h3><p>${esc(e.en_la_finca)}</p>
+        ${e.curiosidad ? `<div class="sabias"><strong>¿Sabías que…?</strong><p>${esc(e.curiosidad)}</p></div>` : ""}
         <dl>
           <dt>Familia</dt><dd>${esc(e.familia)}</dd>
           <dt>Detección</dt><dd>${DETECCION[e.deteccion] || ""}</dd>
