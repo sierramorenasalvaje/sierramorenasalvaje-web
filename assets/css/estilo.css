@@ -23,14 +23,16 @@
   --radio: 5px;
   --ancho: 1120px;
   --sombra: 0 1px 0 rgba(46,32,20,.08), 0 3px 10px rgba(46,32,20,.08);
-  --madera: #2e2014 url("../img/texturas/madera.webp") center / 1024px auto repeat;
+  --madera: #3a2414 url("../img/texturas/tabla-oscura.webp") 0 0 / 640px repeat;
+  --crema: #f6e9d2;
+  --oro-claro: #e2b47e;
 }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  background: var(--marfil) url("../img/texturas/papel.webp") 0 0 / 320px repeat;
+  background: var(--marfil) url("../img/texturas/papel.webp") 0 0 / 512px repeat;
   color: var(--tinta);
   font: 400 1.0625rem/1.65 "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -52,22 +54,22 @@ p { margin: 0 0 1em; }
 .saltar:focus { left: 1rem; top: 1rem; z-index: 99; background: var(--marfil); padding: .5rem 1rem; }
 
 /* Cabecera */
-.cabecera { position: sticky; top: 0; z-index: 20; background: var(--madera); color: var(--marfil); box-shadow: inset 0 -1px 0 rgba(255,236,200,.12), 0 2px 8px rgba(20,12,4,.35); }
+.cabecera { position: sticky; top: 0; z-index: 20; background: var(--madera); color: var(--crema); border-bottom: 3px solid #21140a; box-shadow: 0 4px 14px rgba(30,18,8,.35); }
 .cabecera .contenedor { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 64px; }
-.marca { display: flex; align-items: center; gap: .6rem; color: var(--marfil); text-decoration: none; font-family: "Zilla Slab", serif; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: .95rem; line-height: 1.1; }
-.marca:hover { color: var(--marfil); }
+.marca { display: flex; align-items: center; gap: .6rem; color: var(--crema); text-decoration: none; font-family: "Zilla Slab", serif; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: .95rem; line-height: 1.1; }
+.marca:hover { color: var(--crema); }
 .marca img { width: 38px; height: 38px; filter: drop-shadow(0 1px 2px rgba(10,6,2,.6)); }
 .marca small { display: block; font-family: "Source Sans 3", sans-serif; font-weight: 400; letter-spacing: .14em; font-size: .68rem; opacity: .8; }
 .menu { display: flex; gap: 1.4rem; list-style: none; margin: 0; padding: 0; }
-.menu a { color: var(--marfil); text-decoration: none; font-weight: 600; font-size: .95rem; opacity: .85; }
-.menu a:hover, .menu a[aria-current="page"] { opacity: 1; color: var(--corcho-claro); }
+.menu a { color: var(--crema); text-decoration: none; font-weight: 600; font-size: .95rem; }
+.menu a:hover, .menu a[aria-current="page"] { color: var(--oro-claro); }
 .menu a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
-.boton-menu { margin-left: auto; display: none; background: none; border: 1px solid rgba(244,239,227,.4); color: var(--marfil); border-radius: 6px; padding: .4rem .7rem; font: inherit; cursor: pointer; }
+.boton-menu { margin-left: auto; display: none; background: none; border: 1px solid rgba(241,226,200,.5); color: var(--crema); border-radius: 6px; padding: .4rem .7rem; font: inherit; cursor: pointer; }
 @media (max-width: 820px) {
   .boton-menu { display: block; }
-  .menu { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--madera); padding: .5rem 1.25rem 1rem; box-shadow: 0 8px 16px rgba(20,12,4,.35); }
+  .menu { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--madera); padding: .5rem 1.25rem 1rem; border-top: 1px solid rgba(241,226,200,.18); border-bottom: 3px solid #21140a; box-shadow: 0 8px 16px rgba(20,12,4,.35); }
   .menu.abierto { display: flex; }
-  .menu a { display: block; padding: .7rem 0; border-bottom: 1px solid rgba(244,239,227,.1); }
+  .menu a { display: block; padding: .8rem 0; border-bottom: 1px solid rgba(241,226,200,.14); }
 }
 
 /* Portada */
@@ -110,7 +112,7 @@ p { margin: 0 0 1em; }
 
 /* Rejillas y tarjetas */
 .rejilla { display: grid; gap: 1.4rem; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
-.tarjeta { background: var(--papel-claro); border: 1px solid var(--linea); border-radius: var(--radio); overflow: hidden; box-shadow: var(--sombra); display: flex; flex-direction: column; }
+.tarjeta { background: #fbf6ec url("../img/texturas/lino.webp") 0 0 / 480px repeat; border: 1px solid var(--linea); border-radius: var(--radio); overflow: hidden; box-shadow: var(--sombra); display: flex; flex-direction: column; }
 .tarjeta .cuerpo { padding: 1.1rem 1.2rem 1.3rem; flex: 1; display: flex; flex-direction: column; }
 .tarjeta h3 { margin-bottom: .35rem; }
 .tarjeta p { color: var(--tinta-suave); font-size: .98rem; }
@@ -171,7 +173,7 @@ dialog.ficha::backdrop { background: rgba(18,28,17,.78); }
 .ficha-texto h2 { font-size: 1.9rem; margin-bottom: .1rem; }
 .ficha-texto .cientifico { font-style: italic; color: var(--tinta-suave); font-size: 1.1rem; margin-bottom: 1rem; }
 .ficha-texto h3 { font-size: 1.1rem; color: var(--ocaso); margin: 1.2rem 0 .3rem; }
-.sabias { background: #f1e7d3; border-left: 4px solid var(--corcho); border-radius: 6px; padding: .8rem 1rem; margin-top: 1.2rem; }
+.sabias { background: #e2cca6 url("../img/texturas/kraft.webp") 0 0 / 512px repeat; border-left: 4px solid var(--ocaso); border-radius: 6px; padding: .8rem 1rem; margin-top: 1.2rem; }
 .sabias strong { font-family: "Zilla Slab", serif; color: var(--ocaso); font-size: 1.05rem; }
 .sabias p { margin: .3rem 0 0; font-size: .98rem; }
 .ficha-texto dl { display: grid; grid-template-columns: auto 1fr; gap: .3rem 1rem; font-size: .95rem; margin: 1rem 0 0; }
@@ -191,7 +193,7 @@ dialog.ficha::backdrop { background: rgba(18,28,17,.78); }
 .acciones { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; padding-top: .4rem; }
 .boton-peq { padding: .5rem 1rem; font-size: .92rem; }
 .registro { font-size: .8rem; color: var(--tinta-suave); margin: .8rem 0 0; }
-.aviso-alojamientos, .aviso-borrador { background: #f1e7d3; border-left: 4px solid var(--corcho); padding: 1rem 1.2rem; border-radius: 6px; color: var(--tinta); max-width: 46rem; }
+.aviso-alojamientos, .aviso-borrador { background: #e2cca6 url("../img/texturas/kraft.webp") 0 0 / 512px repeat; border-left: 4px solid var(--ocaso); padding: 1rem 1.2rem; border-radius: 6px; color: var(--tinta); max-width: 46rem; }
 .aviso-borrador { margin-bottom: 1.5rem; }
 
 /* Formulario */
@@ -222,18 +224,28 @@ dialog.ficha::backdrop { background: rgba(18,28,17,.78); }
 .contacto-pie { margin: .2rem 0 0; line-height: 1.7; }
 
 /* Pie */
-.pie-web { position: relative; background: repeating-linear-gradient(180deg, transparent 0 118px, rgba(10,6,2,.55) 118px 120px, rgba(255,236,200,.06) 120px 121px), var(--madera); color: rgba(244,239,227,.82); padding: 3.6rem 0 2rem; font-size: .95rem; }
-.pie-web::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 12px; background: url("../img/texturas/corcho.webp") 0 0 / 256px repeat; box-shadow: 0 2px 4px rgba(10,6,2,.5); }
+.pie-web { position: relative; background: var(--madera); color: var(--crema); padding: calc(30px + 3rem) 0 2rem; font-size: .95rem; }
+.pie-web::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 30px; background: #b07d4b url("../img/texturas/corcho-franja.webp") 0 50% / auto 100% repeat-x; border-block: 3px solid #6b4627; box-shadow: inset 0 2px 4px rgba(0,0,0,.18); box-sizing: border-box; }
 .pie-web .contenedor { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
 @media (max-width: 700px) { .pie-web .contenedor { grid-template-columns: 1fr; } }
-.pie-web a { color: rgba(244,239,227,.85); }
-.pie-web h3 { color: var(--corcho-claro); font-size: 1.15rem; }
+.pie-web a { color: var(--crema); }
+.pie-web a:hover { color: var(--oro-claro); }
+.pie-web h3 { color: var(--oro-claro); font-size: 1.15rem; }
 .pie-web ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .35rem; }
 .pie-web .legal { grid-column: 1 / -1; border-top: 1px solid rgba(220,179,127,.25); padding-top: 1.2rem; font-size: .85rem; }
 .pie-web img { width: 140px; height: auto; margin-bottom: 1rem; }
 
+/* Qué estamos haciendo: franja superior según el estado */
+.tarjeta:has(.estado) { border-top: 6px solid var(--musgo); }
+.tarjeta:has(.estado.preparacion) { border-top-color: var(--corcho); }
+.tablon .tarjeta:has(.estado) { border-top: 0; }
+
+/* Próximamente: tablillas de madera clara */
+.seccion-noche .rejilla .tarjeta { background: #d8b98f url("../img/texturas/tabla-clara.webp") 0 0 / 640px repeat; border: 0; border-bottom: 4px solid #8a6038; border-radius: 3px; color: var(--nogal); box-shadow: 0 6px 16px rgba(0,0,0,.35); }
+.seccion-noche .rejilla .tarjeta p { color: #4a3420; }
+
 /* Tablón de corcho (últimas entradas del diario) */
-.tablon { background: #8a6038 url("../img/texturas/corcho.webp") 0 0 / 512px repeat; border: 16px solid transparent; border-image: url("../img/texturas/madera.webp") 60 round; box-shadow: inset 0 0 0 1px rgba(30,18,8,.4), inset 0 6px 18px rgba(30,18,8,.45), 0 10px 26px rgba(46,32,20,.25); padding: clamp(1.6rem, 4vw, 2.8rem) clamp(1rem, 3vw, 2.4rem); }
+.tablon { background: #8a6038 url("../img/texturas/corcho.webp") 0 0 / 512px repeat; border: 16px solid transparent; border-image: url("../img/texturas/tabla-oscura.webp") 60 round; box-shadow: inset 0 0 0 1px rgba(30,18,8,.4), inset 0 6px 18px rgba(30,18,8,.45), 0 10px 26px rgba(46,32,20,.25); padding: clamp(1.6rem, 4vw, 2.8rem) clamp(1rem, 3vw, 2.4rem); }
 .tablon .rejilla { gap: 2rem 1.8rem; }
 .tablon .tarjeta { position: relative; overflow: visible; border: 0; border-radius: 1px; background: #fbf8ee; box-shadow: 0 1px 1px rgba(30,18,8,.25), 0 10px 18px rgba(30,18,8,.35); transform: rotate(-1.4deg); transition: transform .2s; }
 .tablon .tarjeta:nth-child(2n) { transform: rotate(1.1deg); }
