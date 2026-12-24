@@ -203,6 +203,14 @@ dialog.ficha::backdrop { background: rgba(21,32,54,.7); }
 .redes a:hover { background: var(--ocaso); color: #fff; }
 .redes svg { width: 22px; height: 22px; }
 
+/* Legal y contacto */
+.articulo.legal h2 { font-size: 1.5rem; margin-top: 2.2rem; }
+.articulo.legal p, .articulo.legal li { font-size: 1.05rem; }
+.articulo.legal ul { padding-left: 1.2rem; }
+.actualizado { margin-top: 3rem; font-size: .9rem !important; color: var(--tinta-suave); }
+.datos-contacto { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: .5rem; font-size: 1.1rem; }
+.contacto-pie { margin: .2rem 0 0; line-height: 1.7; }
+
 /* Pie */
 .pie-web { background: var(--noche-2); color: rgba(244,239,227,.75); padding: 3rem 0 2rem; font-size: .95rem; }
 .pie-web .contenedor { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
