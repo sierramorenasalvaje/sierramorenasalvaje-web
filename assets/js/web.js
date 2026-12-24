@@ -58,6 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if ($("#muestra-especies")) muestraEspecies();
   if ($("#diario")) paginaDiario();
   if ($("#catalogo")) paginaCatalogo();
+  if ($("#alojamientos")) paginaAlojamientos();
 });
 
 /* Redes sociales */
@@ -250,4 +251,61 @@ function abrirFicha(e) {
   }));
   history.replaceState(null, "", `#${e.id}`);
   d.showModal();
+}
+
+/* Conoce Villaviciosa: alojamientos */
+const TIPOS_ALOJAMIENTO = { hostal: "Hostal", hotel: "Hotel", "casa-rural": "Casa rural", camping: "Camping", albergue: "Albergue" };
+const ICONO_CASA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg>';
+
+async function paginaAlojamientos() {
+  const borrador = new URLSearchParams(location.search).has("borrador");
+  const todos = (await datos("alojamientos")).sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
+  const lista = todos.filter(a => a.verificado || borrador);
+  const cont = $("#alojamientos"), filtros = $("#filtros-alojamiento");
+  if (borrador) $("#aviso-borrador").hidden = false;
+  if (!lista.length) {
+    filtros.hidden = true;
+    cont.outerHTML = '<p class="aviso-alojamientos">Estamos visitando uno a uno los alojamientos del pueblo para darte información fiable y actualizada. Muy pronto los encontrarás aquí.</p>';
+    return;
+  }
+  let tipo = "todos";
+  const presentes = Object.keys(TIPOS_ALOJAMIENTO).filter(t => lista.some(a => a.tipo === t));
+  if (presentes.length > 1) {
+    filtros.innerHTML = [["todos", "Todos", lista.length], ...presentes.map(t => [t, TIPOS_ALOJAMIENTO[t], lista.filter(a => a.tipo === t).length])]
+      .map(([t, n, c]) => `<button class="filtro" data-tipo="${t}" aria-pressed="${t === "todos"}">${n}<span class="n">${c}</span></button>`).join("");
+    filtros.addEventListener("click", ev => {
+      const b = ev.target.closest(".filtro"); if (!b) return;
+      tipo = b.dataset.tipo;
+      filtros.querySelectorAll(".filtro").forEach(x => x.setAttribute("aria-pressed", x === b));
+      pintar();
+    });
+  } else filtros.hidden = true;
+
+  function pintar() {
+    cont.innerHTML = lista.filter(a => tipo === "todos" || a.tipo === tipo).map(tarjetaAlojamiento).join("");
+  }
+  pintar();
+}
+
+function tarjetaAlojamiento(a) {
+  const maps = a.maps || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(a.nombre + ", Villaviciosa de Córdoba")}`;
+  const tel = a.telefono.replace(/\s+/g, "");
+  const botones = [
+    tel ? `<a class="boton boton-primario boton-peq" href="tel:+34${esc(tel)}">Llamar · ${esc(a.telefono)}</a>` : "",
+    a.web ? `<a class="boton boton-oscuro boton-peq" href="${esc(a.web)}" target="_blank" rel="noopener">Web</a>` : "",
+    `<a class="boton boton-oscuro boton-peq" href="${esc(maps)}" target="_blank" rel="noopener">Cómo llegar</a>`
+  ].join("");
+  return `
+    <article class="tarjeta alojamiento">
+      <div class="imagen">${a.foto ? `<img src="assets/img/alojamientos/${esc(a.foto)}-640.webp" alt="${esc(a.nombre)}" loading="lazy" width="640" height="480">` : `<span class="sin-foto">${ICONO_CASA}<small>Foto próximamente</small></span>`}</div>
+      <div class="cuerpo">
+        ${a.verificado ? "" : '<span class="estado preparacion">Pendiente de verificar</span>'}
+        <h3>${esc(a.nombre)}</h3>
+        <div class="etiquetas" style="margin-bottom:.7rem"><span class="etiqueta grupo">${TIPOS_ALOJAMIENTO[a.tipo] || a.tipo}</span>${a.ubicacion ? `<span class="etiqueta">${esc(a.ubicacion)}</span>` : ""}${a.capacidad ? `<span class="etiqueta">${esc(a.capacidad)}</span>` : ""}</div>
+        ${a.descripcion ? `<p>${esc(a.descripcion)}</p>` : ""}
+        ${a.email ? `<p style="margin:0 0 .8rem"><a href="mailto:${esc(a.email)}">${esc(a.email)}</a></p>` : ""}
+        <div class="acciones">${botones}</div>
+        ${a.registro ? `<p class="registro">Registro de Turismo de Andalucía: ${esc(a.registro)}</p>` : ""}
+      </div>
+    </article>`;
 }

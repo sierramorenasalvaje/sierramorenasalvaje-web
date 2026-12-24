@@ -169,6 +169,21 @@ dialog.ficha::backdrop { background: rgba(21,32,54,.7); }
 .ficha-texto dd { margin: 0; font-weight: 600; }
 .cerrar { position: absolute; top: .6rem; right: .6rem; z-index: 2; width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(21,32,54,.85); color: #fff; font-size: 1.4rem; cursor: pointer; line-height: 1; }
 
+/* Conoce Villaviciosa */
+.subsecciones { display: flex; flex-wrap: wrap; gap: .5rem; }
+.subsecciones a.filtro { text-decoration: none; }
+.filtro.proximamente { opacity: .55; cursor: default; }
+.filtro.proximamente small { font-weight: 400; margin-left: .3rem; }
+.alojamiento .imagen { display: grid; place-items: center; }
+.sin-foto { display: grid; place-items: center; gap: .4rem; color: var(--musgo); }
+.sin-foto svg { width: 56px; height: 56px; }
+.sin-foto small { font-size: .85rem; color: var(--tinta-suave); }
+.acciones { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+.boton-peq { padding: .5rem 1rem; font-size: .92rem; }
+.registro { font-size: .8rem; color: var(--tinta-suave); margin: .8rem 0 0; }
+.aviso-alojamientos, .aviso-borrador { background: #fbf3e9; border-left: 3px solid var(--ocaso); padding: 1rem 1.2rem; border-radius: 6px; color: var(--tinta); max-width: 46rem; }
+.aviso-borrador { margin-bottom: 1.5rem; }
+
 /* Formulario */
 .formulario { display: grid; gap: 1rem; max-width: 34rem; }
 .formulario label { font-weight: 600; font-size: .95rem; display: block; margin-bottom: .3rem; }
