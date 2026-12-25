@@ -83,12 +83,18 @@ function iniciarFormulario() {
     e.preventDefault();
     boton.disabled = true; boton.textContent = "Enviando…";
     try {
-      const r = await fetch(FORMULARIO_ENDPOINT, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } });
+      const d = new FormData(f);
+      // Une las casillas de interés en un solo campo y deja el aviso legible.
+      const intereses = d.getAll("interes"); d.delete("interes");
+      d.append("intereses", intereses.length ? intereses.join(", ") : "Ninguno marcado");
+      d.set("consentimiento", "Sí, acepta la política de privacidad");
+      d.append("_subject", `Mensaje de la web de ${d.get("nombre") || "un visitante"}`);
+      const r = await fetch(FORMULARIO_ENDPOINT, { method: "POST", body: d, headers: { Accept: "application/json" } });
       if (!r.ok) throw new Error();
       f.innerHTML = '<p class="aviso-form">¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>';
     } catch {
       boton.disabled = false; boton.textContent = "Enviar";
-      aviso.hidden = false; aviso.textContent = "No se ha podido enviar. Inténtalo de nuevo en unos minutos.";
+      aviso.hidden = false; aviso.innerHTML = 'No se ha podido enviar. Inténtalo de nuevo en unos minutos o escríbenos a <a href="mailto:contacto@sierramorenasalvaje.es">contacto@sierramorenasalvaje.es</a>.';
     }
   });
 }

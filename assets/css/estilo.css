@@ -268,4 +268,6 @@ dialog.ficha::backdrop { background: rgba(18,28,17,.78); }
 .letrero .tabla::before { left: .7em; }
 .letrero .tabla::after { right: .7em; }
 
+.trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
