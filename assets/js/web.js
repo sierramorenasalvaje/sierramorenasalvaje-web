@@ -79,6 +79,13 @@ function iniciarFormulario() {
     aviso.hidden = false;
     return;
   }
+  // Si marca WhatsApp, el teléfono pasa a ser obligatorio.
+  const tel = $("#telefono"), wa = $("#acepta-whatsapp");
+  const revisarTel = () => {
+    tel.required = wa.checked;
+    tel.setCustomValidity(wa.checked && !tel.value.trim() ? "Para escribirte por WhatsApp necesitamos tu teléfono." : "");
+  };
+  if (tel && wa) { wa.addEventListener("change", revisarTel); tel.addEventListener("input", revisarTel); }
   f.addEventListener("submit", async e => {
     e.preventDefault();
     boton.disabled = true; boton.textContent = "Enviando…";
@@ -87,6 +94,8 @@ function iniciarFormulario() {
       // Une las casillas de interés en un solo campo y deja el aviso legible.
       const intereses = [...f.querySelectorAll('input[name="interes"]:checked')].map(i => i.parentElement.textContent.trim()); d.delete("interes");
       d.append("intereses", intereses.length ? intereses.join(", ") : "Ninguno marcado");
+      d.set("telefono", (d.get("telefono") || "").trim() || "No indicado");
+      d.set("whatsapp", wa && wa.checked ? "Sí, acepta que le escribamos por WhatsApp" : "No");
       d.set("consentimiento", "Sí, acepta la política de privacidad");
       d.append("_subject", `Mensaje de la web de ${d.get("nombre") || "un visitante"}`);
       const r = await fetch(FORMULARIO_ENDPOINT, { method: "POST", body: d, headers: { Accept: "application/json" } });
