@@ -23,7 +23,8 @@
   --radio: 5px;
   --ancho: 1120px;
   --sombra: 0 1px 0 rgba(46,32,20,.08), 0 3px 10px rgba(46,32,20,.08);
-  --madera: #3a2414 url("../img/texturas/tabla-oscura.webp") 0 0 / 640px repeat;
+  --verde-cabecera: #3b5631;
+  --verde-pie: #2f4528;
   --crema: #f6e9d2;
   --oro-claro: #e2b47e;
 }
@@ -54,7 +55,7 @@ p { margin: 0 0 1em; }
 .saltar:focus { left: 1rem; top: 1rem; z-index: 99; background: var(--marfil); padding: .5rem 1rem; }
 
 /* Cabecera */
-.cabecera { position: sticky; top: 0; z-index: 20; background: var(--madera); color: var(--crema); border-bottom: 3px solid #21140a; box-shadow: 0 4px 14px rgba(30,18,8,.35); }
+.cabecera { position: sticky; top: 0; z-index: 20; background: var(--verde-cabecera); color: var(--crema); border-bottom: 3px solid var(--noche); box-shadow: 0 4px 14px rgba(15,25,12,.3); }
 .cabecera .contenedor { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 64px; }
 .marca { display: flex; align-items: center; gap: .6rem; color: var(--crema); text-decoration: none; font-family: "Zilla Slab", serif; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: .95rem; line-height: 1.1; }
 .marca:hover { color: var(--crema); }
@@ -67,7 +68,7 @@ p { margin: 0 0 1em; }
 .boton-menu { margin-left: auto; display: none; background: none; border: 1px solid rgba(241,226,200,.5); color: var(--crema); border-radius: 6px; padding: .4rem .7rem; font: inherit; cursor: pointer; }
 @media (max-width: 820px) {
   .boton-menu { display: block; }
-  .menu { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--madera); padding: .5rem 1.25rem 1rem; border-top: 1px solid rgba(241,226,200,.18); border-bottom: 3px solid #21140a; box-shadow: 0 8px 16px rgba(20,12,4,.35); }
+  .menu { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--verde-cabecera); padding: .5rem 1.25rem 1rem; border-top: 1px solid rgba(241,226,200,.18); border-bottom: 3px solid var(--noche); box-shadow: 0 8px 16px rgba(20,12,4,.35); }
   .menu.abierto { display: flex; }
   .menu a { display: block; padding: .8rem 0; border-bottom: 1px solid rgba(241,226,200,.14); }
 }
@@ -226,7 +227,7 @@ dialog.ficha::backdrop { background: rgba(18,28,17,.78); }
 .contacto-pie { margin: .2rem 0 0; line-height: 1.7; }
 
 /* Pie */
-.pie-web { position: relative; background: var(--madera); color: var(--crema); padding: calc(30px + 3rem) 0 2rem; font-size: .95rem; }
+.pie-web { position: relative; background: var(--verde-pie); color: var(--crema); padding: calc(30px + 3rem) 0 2rem; font-size: .95rem; }
 .pie-web::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 30px; background: #b07d4b url("../img/texturas/corcho-franja.webp") 0 50% / auto 100% repeat-x; border-block: 3px solid #6b4627; box-shadow: inset 0 2px 4px rgba(0,0,0,.18); box-sizing: border-box; }
 .pie-web .contenedor { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
 @media (max-width: 700px) { .pie-web .contenedor { grid-template-columns: 1fr; } }
