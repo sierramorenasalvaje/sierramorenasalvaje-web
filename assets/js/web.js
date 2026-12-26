@@ -2,7 +2,7 @@
 
 // Dirección de Formspree (u otro servicio) para el formulario de contacto.
 // Mientras esté vacía, el formulario se muestra desactivado.
-const FORMULARIO_ENDPOINT = "";
+const FORMULARIO_ENDPOINT = "https://formspree.io/f/xgayrpep";
 
 // Redes sociales: añade la dirección cuando exista la cuenta y aparecerá en la web.
 const REDES = [
@@ -85,7 +85,7 @@ function iniciarFormulario() {
     try {
       const d = new FormData(f);
       // Une las casillas de interés en un solo campo y deja el aviso legible.
-      const intereses = d.getAll("interes"); d.delete("interes");
+      const intereses = [...f.querySelectorAll('input[name="interes"]:checked')].map(i => i.parentElement.textContent.trim()); d.delete("interes");
       d.append("intereses", intereses.length ? intereses.join(", ") : "Ninguno marcado");
       d.set("consentimiento", "Sí, acepta la política de privacidad");
       d.append("_subject", `Mensaje de la web de ${d.get("nombre") || "un visitante"}`);
