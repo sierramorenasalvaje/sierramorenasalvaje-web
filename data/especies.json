@@ -216,5 +216,27 @@
       }
     ],
     "curiosidad": "Hasta los hongos tienen parásitos. Tremella aurantia, un hongo gelatinoso de color amarillo anaranjado, vive a costa de Stereum hirsutum: si ves una masa gelatinosa entre sus repisas, probablemente sea él."
+  },
+  {
+    "id": "lanius-meridionalis",
+    "nombre": "Alcaudón real",
+    "cientifico": "Lanius meridionalis",
+    "grupo": "aves",
+    "familia": "Laniidae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-01",
+    "meses": [
+      12
+    ],
+    "descripcion": "Pájaro del tamaño de un zorzal, gris por encima y blanquecino con un tono rosado en el pecho. Un antifaz negro le cruza los ojos, y las alas y la cola son negras con manchas blancas. Tiene el pico ganchudo de una pequeña rapaz: vigila desde ramas secas, alambradas o matas altas y se lanza sobre insectos grandes, lagartijas, ratones y pajarillos.",
+    "en_la_finca": "Lo vemos en las zonas abiertas de dehesa y matorral, donde los espinos y las aulagas le sirven a la vez de posadero y de despensa. Todavía no tenemos fotografía propia: la imagen de esta ficha es una ilustración hecha para la web.",
+    "fotos": [
+      {
+        "archivo": "lanius-meridionalis-ilustracion",
+        "pie": "Ilustración del alcaudón real junto a su despensa: un saltamontes ensartado en una espina"
+      }
+    ],
+    "curiosidad": "Como sus patas no tienen la fuerza de las de una rapaz, ensarta las presas en espinas o en el alambre de espino para sujetarlas mientras las despedaza, y a veces las deja allí guardadas para más tarde. Esas despensas, con saltamontes o lagartijas clavados, delatan su presencia aunque no se le vea."
   }
 ]
