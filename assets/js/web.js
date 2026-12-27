@@ -33,8 +33,8 @@ const DETECCION = {
   canto: "Por canto o sonido"
 };
 const ETIQUETAS = { proyecto: "Proyecto", curiosidades: "Curiosidades", fauna: "Fauna", flora: "Flora", hongos: "Hongos", aves: "Aves" };
-const imgEntrada = (e, tam = 640) => e.imagen ? img("diario", e.imagen, tam) : `assets/img/marca/portada-${tam > 640 ? 2400 : 1200}.webp`;
-const altEntrada = e => e.pie || "Ilustración de Era Grande: encina bajo el cielo nocturno";
+const imgEntrada = (e, tam = 640) => e.imagen ? img("diario", e.imagen, tam) : `assets/img/marca/dehesa-${tam > 640 ? 2400 : 1200}.webp`;
+const altEntrada = e => e.pie || "Dehesa de encinas de Era Grande";
 const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 
 const $ = (s, c = document) => c.querySelector(s);
