@@ -74,8 +74,8 @@ p { margin: 0 0 1em; }
 }
 
 /* Portada */
-.portada { position: relative; color: var(--marfil); background: var(--noche) url("../img/marca/dehesa-2400.webp") center 20% / cover no-repeat; min-height: min(88vh, 760px); display: grid; align-items: center; text-align: center; overflow: hidden; }
-.portada::after { content: ""; position: absolute; inset: 0; background: url("../img/marca/borde-hierba.svg") center bottom -1px / 100% 56px no-repeat, radial-gradient(ellipse at center, rgba(20,30,18,.55) 0%, rgba(20,30,18,.35) 55%, rgba(20,30,18,.15) 100%), linear-gradient(180deg, rgba(20,30,18,.1) 0%, rgba(20,30,18,.55) 100%); }
+.portada { position: relative; color: var(--marfil); background: var(--noche) url("../img/marca/dehesa-2400.webp") center 62% / cover no-repeat; min-height: min(88vh, 760px); display: grid; align-items: center; text-align: center; overflow: hidden; }
+.portada::after { content: ""; position: absolute; inset: 0; background: url("../img/marca/borde-hierba.svg") center bottom -1px / 100% 56px no-repeat, radial-gradient(ellipse 60% 55% at center 45%, rgba(20,30,18,.55) 0%, rgba(20,30,18,.3) 60%, rgba(20,30,18,0) 100%), linear-gradient(180deg, rgba(20,30,18,.15) 0%, rgba(20,30,18,.05) 70%, rgba(20,30,18,.2) 100%); }
 .portada .contenedor { position: relative; z-index: 1; padding-block: 4rem; }
 .portada img.logo { width: clamp(230px, 30vw, 340px); height: auto; margin: 0 auto 1.6rem; filter: drop-shadow(0 4px 18px rgba(0,0,0,.35)); }
 .portada p.lema { font-size: clamp(1.1rem, 2.2vw, 1.4rem); max-width: 40rem; margin: 0 auto 2rem; text-shadow: 0 2px 12px rgba(0,0,0,.5); }
