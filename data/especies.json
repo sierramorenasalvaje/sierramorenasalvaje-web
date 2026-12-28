@@ -825,6 +825,10 @@
       {
         "archivo": "quercus-faginea-3",
         "pie": "Hojas amarillas y ocres"
+      },
+      {
+        "archivo": "quercus-faginea-extra-1",
+        "pie": "Rodete de cicatrización en la base de una rama seca"
       }
     ],
     "curiosidad": "Es el árbol de las agallas, unas bolas que fabrica cuando una avispilla pone en él sus huevos. Lo contamos en el diario."
@@ -992,5 +996,755 @@
       }
     ],
     "curiosidad": "Sus bayas maduran en otoño e invierno y son alimento de muchas aves."
+  },
+  {
+    "id": "quercus-suber",
+    "nombre": "Alcornoque",
+    "cientifico": "Quercus suber",
+    "grupo": "plantas",
+    "familia": "Fagaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Árbol de hoja perenne, pariente de la encina, cuya corteza es el corcho: una capa gruesa, esponjosa y aislante que lo protege del fuego y de la sequía. Sus bellotas tienen la cúpula cubierta de escamas largas y rizadas.",
+    "en_la_finca": "Hay alcornoques grandes en el monte, varios descorchados, con el tronco oscuro bajo la línea de corte. En diciembre sus bellotas ya están germinando en el suelo.",
+    "fotos": [
+      {
+        "archivo": "quercus-suber",
+        "pie": "Alcornoque descorchado: abajo el tronco sin corcho, arriba el corcho de muchos años"
+      },
+      {
+        "archivo": "quercus-suber-2",
+        "pie": "La línea del último descorche"
+      },
+      {
+        "archivo": "quercus-suber-3",
+        "pie": "Corcho grueso sobre el corte, con galerías de insectos"
+      },
+      {
+        "archivo": "quercus-suber-4",
+        "pie": "Bellotas de alcornoque germinando, con su cúpula de escamas rizadas"
+      },
+      {
+        "archivo": "quercus-suber-5",
+        "pie": "La copa vista desde abajo"
+      }
+    ],
+    "curiosidad": "El alcornoque es el árbol símbolo de Villaviciosa: a sus vecinos se les llama «corchuos» por la tradición del descorche. Tras sacar el corcho, el árbol lo regenera y se puede volver a descorchar a los 9 o 12 años."
+  },
+  {
+    "id": "olea-europaea-sylvestris",
+    "nombre": "Acebuche",
+    "cientifico": "Olea europaea var. sylvestris",
+    "grupo": "plantas",
+    "familia": "Oleaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "El olivo silvestre. Arbusto o arbolillo de hojas opuestas, estrechas y coriáceas, verde grisáceo por el haz y plateadas por el envés. Da aceitunas pequeñas y con poca carne.",
+    "en_la_finca": "Es muy abundante en la finca, sobre todo entre las rocas y en las laderas de monte.",
+    "fotos": [
+      {
+        "archivo": "olea-europaea-sylvestris",
+        "pie": "Acebuche creciendo entre las rocas del monte"
+      },
+      {
+        "archivo": "olea-europaea-sylvestris-2",
+        "pie": "Hojas estrechas, verde grisáceo por encima y plateadas por debajo"
+      },
+      {
+        "archivo": "olea-europaea-sylvestris-3",
+        "pie": "Brotes con la hoja corta y redondeada de la forma juvenil"
+      }
+    ],
+    "curiosidad": "Es el antepasado silvestre del olivo de cultivo. De joven, o cuando el ganado y los ciervos lo ramonean, saca ramas casi espinosas con hojas pequeñas y redondas, una defensa que pierde al crecer."
+  },
+  {
+    "id": "phillyrea-latifolia",
+    "nombre": "Labiérnago negro",
+    "cientifico": "Phillyrea latifolia",
+    "grupo": "plantas",
+    "familia": "Oleaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto o arbolillo perenne de la familia del olivo, con hojas opuestas, coriáceas, verde oscuro y brillantes, de borde finamente aserrado. En otoño da pequeñas drupas negras.",
+    "en_la_finca": "Crece en el monte junto al acebuche, en zonas con algo de sombra.",
+    "fotos": [
+      {
+        "archivo": "phillyrea-latifolia",
+        "pie": "Ramas de labiérnago negro en el monte"
+      },
+      {
+        "archivo": "phillyrea-latifolia-2",
+        "pie": "Hojas coriáceas y brillantes, con el borde finamente dentado"
+      }
+    ],
+    "curiosidad": "Se confunde a menudo con el aladierno. La forma más rápida de separarlos es mirar la ramita: en el labiérnago las hojas salen por pares, una enfrente de otra, y en el aladierno salen alternas."
+  },
+  {
+    "id": "phillyrea-angustifolia",
+    "nombre": "Labiérnago blanco",
+    "cientifico": "Phillyrea angustifolia",
+    "grupo": "plantas",
+    "familia": "Oleaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto perenne de hojas opuestas, largas, muy estrechas y de borde entero, verde oscuro. Da frutillos negros en otoño.",
+    "en_la_finca": "Comparte el matorral con el acebuche y el labiérnago negro.",
+    "fotos": [
+      {
+        "archivo": "phillyrea-angustifolia",
+        "pie": "Hojas largas, estrechas y de borde liso"
+      },
+      {
+        "archivo": "phillyrea-angustifolia-2",
+        "pie": "Ramas de labiérnago blanco"
+      }
+    ],
+    "curiosidad": "En la finca crecen juntos tres parientes del olivo. Para distinguirlos: el acebuche tiene la hoja plateada por debajo, el labiérnago negro la tiene ancha y dentada, y el labiérnago blanco estrecha y lisa."
+  },
+  {
+    "id": "nerium-oleander",
+    "nombre": "Adelfa",
+    "cientifico": "Nerium oleander",
+    "grupo": "plantas",
+    "familia": "Apocynaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto de hojas largas, estrechas y coriáceas, que salen de tres en tres, con el nervio central muy marcado. Florece en verano en rosa y da frutos alargados que sueltan semillas con penacho.",
+    "en_la_finca": "Crece en la orilla del arroyo, como en los adelfares típicos de los cauces de Sierra Morena.",
+    "fotos": [
+      {
+        "archivo": "nerium-oleander",
+        "pie": "Frutos alargados unidos de dos en dos y hojas con nervios paralelos"
+      },
+      {
+        "archivo": "nerium-oleander-2",
+        "pie": "Adelfa a la orilla del arroyo"
+      }
+    ],
+    "curiosidad": "Es una de las plantas más tóxicas del monte mediterráneo, entera y también seca o quemada. Aun así, florece todo el verano junto al agua cuando casi todo está seco."
+  },
+  {
+    "id": "crataegus-monogyna",
+    "nombre": "Majuelo o espino albar",
+    "cientifico": "Crataegus monogyna",
+    "grupo": "plantas",
+    "familia": "Rosaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto o arbolillo de hoja caduca, con espinas cortas y rectas. En primavera se cubre de flores blancas y en otoño da las majuelas, frutos rojos de un solo hueso.",
+    "en_la_finca": "En diciembre está sin hojas pero cargado de majuelas, con las ramas cubiertas de líquenes colgantes.",
+    "fotos": [
+      {
+        "archivo": "crataegus-monogyna",
+        "pie": "Majuelas rojas en las ramas desnudas de diciembre"
+      },
+      {
+        "archivo": "crataegus-monogyna-2",
+        "pie": "Ramas espinosas con frutos"
+      },
+      {
+        "archivo": "crataegus-monogyna-3",
+        "pie": "El majuelo en el monte, cubierto de líquenes"
+      }
+    ],
+    "curiosidad": "Sus frutos aguantan en la rama todo el invierno y son despensa de zorzales, mirlos y currucas. Sus espinas son las que usa el alcaudón para clavar sus presas."
+  },
+  {
+    "id": "salvia-rosmarinus",
+    "nombre": "Romero",
+    "cientifico": "Salvia rosmarinus (Rosmarinus officinalis)",
+    "grupo": "plantas",
+    "familia": "Lamiaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Mata aromática de hojas estrechas como agujas, con el borde vuelto hacia abajo y el envés blanquecino. Sus flores, azul pálido, tienen dos labios.",
+    "en_la_finca": "Estaba en flor el 28 de diciembre.",
+    "fotos": [
+      {
+        "archivo": "salvia-rosmarinus",
+        "pie": "Romero en flor en diciembre"
+      },
+      {
+        "archivo": "salvia-rosmarinus-2",
+        "pie": "Mata de romero en el monte"
+      }
+    ],
+    "curiosidad": "Florece casi todo el año, también en pleno invierno, por eso es clave para las abejas cuando hay pocas flores. Desde 2017 se incluye en el género de las salvias."
+  },
+  {
+    "id": "foeniculum-vulgare",
+    "nombre": "Hinojo",
+    "cientifico": "Foeniculum vulgare",
+    "grupo": "plantas",
+    "familia": "Apiaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Planta perenne de hojas divididas en filamentos muy finos y tallos lisos de color verde azulado. Florece en umbelas amarillas y huele intensamente a anís.",
+    "en_la_finca": "Crece en los bordes del monte; se reconoce al momento por el olor.",
+    "fotos": [
+      {
+        "archivo": "foeniculum-vulgare",
+        "pie": "Hojas divididas en filamentos finísimos"
+      },
+      {
+        "archivo": "foeniculum-vulgare-2",
+        "pie": "Varas secas del año pasado"
+      }
+    ],
+    "curiosidad": "Es la planta de la que comen las orugas de la mariposa macaón. Ojo: tiene parientes muy tóxicos, como la cicuta, que no huelen a anís."
+  },
+  {
+    "id": "phlomis-sp",
+    "nombre": "Matagallo",
+    "cientifico": "Phlomis sp. (probablemente P. purpurea)",
+    "grupo": "plantas",
+    "familia": "Lamiaceae",
+    "identificacion": "genero",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto de hojas lanceoladas, gruesas y afelpadas, verde grisáceo por encima y blanquecinas por debajo. Sus flores salen en pisos escalonados a lo largo del tallo.",
+    "en_la_finca": "Forma matas en el monte. En invierno conserva las varas secas con los cálices de la floración.",
+    "fotos": [
+      {
+        "archivo": "phlomis-sp",
+        "pie": "Mata de matagallo con las varas secas de la floración"
+      },
+      {
+        "archivo": "phlomis-sp-2",
+        "pie": "Los cálices secos, escalonados a lo largo del tallo"
+      },
+      {
+        "archivo": "phlomis-sp-3",
+        "pie": "Hojas afelpadas"
+      }
+    ],
+    "curiosidad": "En la primavera sabremos la especie: si las flores son rosa púrpura, será Phlomis purpurea, la más común sobre suelos silíceos."
+  },
+  {
+    "id": "asparagus-albus",
+    "nombre": "Esparraguera blanca",
+    "cientifico": "Asparagus albus",
+    "grupo": "plantas",
+    "familia": "Asparagaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Mata de tallos blanquecinos, con una espina corta bajo cada ramillete de cladodios, los tallitos verdes que hacen de hojas. Los cladodios son blandos y no pinchan.",
+    "en_la_finca": "Crece mezclada con la esparraguera triguera en el monte.",
+    "fotos": [
+      {
+        "archivo": "asparagus-albus",
+        "pie": "Esparraguera blanca en el monte"
+      },
+      {
+        "archivo": "asparagus-albus-2",
+        "pie": "Tallos blanquecinos con espinas bajo cada ramillete"
+      }
+    ],
+    "curiosidad": "Hace lo contrario que la mayoría de las plantas: pierde los cladodios en verano para ahorrar agua y los recupera con las lluvias de otoño."
+  },
+  {
+    "id": "pistacia-lentiscus",
+    "nombre": "Lentisco",
+    "cientifico": "Pistacia lentiscus",
+    "grupo": "plantas",
+    "familia": "Anacardiaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto perenne y aromático, de hojas compuestas por varios pares de folíolos sin folíolo terminal, sobre un raquis rojizo.",
+    "en_la_finca": "Forma matas densas entre las rocas del monte, verdes en pleno invierno.",
+    "fotos": [
+      {
+        "archivo": "pistacia-lentiscus",
+        "pie": "Hojas compuestas, sin folíolo terminal"
+      },
+      {
+        "archivo": "pistacia-lentiscus-2",
+        "pie": "Mata de lentisco entre rocas"
+      }
+    ],
+    "curiosidad": "De su resina se obtiene la almáciga, una goma aromática que se masca como chicle desde la Antigüedad."
+  },
+  {
+    "id": "pinus-pinea",
+    "nombre": "Pino piñonero",
+    "cientifico": "Pinus pinea",
+    "grupo": "plantas",
+    "familia": "Pinaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Pino de acículas flexibles y verde claro, en pares. De adulto forma una copa ancha en sombrilla. Sus piñas son redondeadas y pesadas, con piñones grandes y comestibles.",
+    "en_la_finca": "Hay algún ejemplar joven en el monte. Bajo ellos salen níscalos.",
+    "fotos": [
+      {
+        "archivo": "pinus-pinea",
+        "pie": "Pino piñonero joven en el monte"
+      }
+    ],
+    "curiosidad": "Sus piñas tardan unos tres años en madurar, así que en el mismo árbol conviven piñas de varias edades."
+  },
+  {
+    "id": "scirpoides-holoschoenus",
+    "nombre": "Junco churrero",
+    "cientifico": "Scirpoides holoschoenus",
+    "grupo": "plantas",
+    "familia": "Cyperaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Planta perenne en macollas densas de tallos cilíndricos, rígidos y verde grisáceo. Sus flores forman cabezuelas esféricas que salen a un lado del tallo.",
+    "en_la_finca": "Forma junqueras en los rezumaderos y en la orilla de la charca. Identificación visual.",
+    "fotos": [
+      {
+        "archivo": "scirpoides-holoschoenus",
+        "pie": "Cabezuelas esféricas que salen a un lado del tallo"
+      },
+      {
+        "archivo": "scirpoides-holoschoenus-2",
+        "pie": "Macolla de junco churrero en un rezumadero"
+      },
+      {
+        "archivo": "scirpoides-holoschoenus-3",
+        "pie": "Junquera en la ladera"
+      },
+      {
+        "archivo": "scirpoides-holoschoenus-extra-1",
+        "pie": "Junquera fotografiada el 27 de diciembre"
+      }
+    ],
+    "curiosidad": "Su nombre viene de que antes se usaba para ensartar los churros y llevarlos a casa. También servía para atar y para cestería."
+  },
+  {
+    "id": "quercus-x-morisii",
+    "nombre": "Mesto",
+    "cientifico": "Quercus × morisii (encina × alcornoque)",
+    "grupo": "plantas",
+    "familia": "Fagaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Híbrido natural entre la encina y el alcornoque. Tiene la hoja más grande, clara y lustrosa que la encina, con el envés afieltrado, y una corteza intermedia entre las dos.",
+    "en_la_finca": "Un árbol que llamó la atención por su verde más claro entre las encinas. Tenía flores masculinas en diciembre y no encontramos bellotas bajo él. ¿Lo confirmas? La prueba sería ver si su corteza cede un poco al apretarla y cómo es la cúpula de sus bellotas.",
+    "fotos": [
+      {
+        "archivo": "quercus-x-morisii",
+        "pie": "El mesto, de verde más claro que las encinas de alrededor"
+      },
+      {
+        "archivo": "quercus-x-morisii-2",
+        "pie": "Haz de las hojas"
+      },
+      {
+        "archivo": "quercus-x-morisii-3",
+        "pie": "Envés afieltrado y gris, como el de la encina"
+      },
+      {
+        "archivo": "quercus-x-morisii-4",
+        "pie": "Amentos en pleno diciembre"
+      },
+      {
+        "archivo": "quercus-x-morisii-5",
+        "pie": "Corteza agrietada pero sin corcho, cubierta de líquenes"
+      }
+    ],
+    "curiosidad": "Los híbridos de encina y alcornoque no son raros donde conviven las dos especies, pero suelen ser poco fértiles y dar pocas bellotas o ninguna."
+  },
+  {
+    "id": "lactarius-zugazae",
+    "nombre": "Lactario de las encinas",
+    "cientifico": "Lactarius zugazae",
+    "grupo": "hongos",
+    "familia": "Russulaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Seta de sombrero rosa parduzco, mate y algo hundido, con láminas apretadas de color crema rosado. Al cortarla suelta un látex blanco y escaso que no cambia de color.",
+    "en_la_finca": "Sale en grupos bajo las encinas de la dehesa. Identificación visual.",
+    "fotos": [
+      {
+        "archivo": "lactarius-zugazae",
+        "pie": "Grupo de lactarios bajo las encinas"
+      },
+      {
+        "archivo": "lactarius-zugazae-2",
+        "pie": "Láminas apretadas con gotas de látex blanco"
+      },
+      {
+        "archivo": "lactarius-zugazae-3",
+        "pie": "Un ejemplar viejo, de unos 12 a 15 cm"
+      }
+    ],
+    "curiosidad": "Se agusana con mucha facilidad y no tiene interés culinario. Su pariente el níscalo se distingue enseguida: su látex es naranja zanahoria."
+  },
+  {
+    "id": "volvopluteus-gloiocephalus",
+    "nombre": "Volvaria de los pastos",
+    "cientifico": "Volvopluteus gloiocephalus",
+    "grupo": "hongos",
+    "familia": "Pluteaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Seta de sombrero crema a grisáceo, con láminas libres que pasan de blancas a rosas al madurar. Tiene una volva membranosa en la base del pie y no tiene anillo.",
+    "en_la_finca": "Sale en los pastizales, en suelos ricos en materia orgánica. Identificación visual.",
+    "fotos": [
+      {
+        "archivo": "volvopluteus-gloiocephalus",
+        "pie": "Volvaria entre la hierba del pastizal"
+      },
+      {
+        "archivo": "volvopluteus-gloiocephalus-2",
+        "pie": "Láminas rosas y libres, que no tocan el pie"
+      },
+      {
+        "archivo": "volvopluteus-gloiocephalus-3",
+        "pie": "Pie blanco con restos de volva en la base"
+      }
+    ],
+    "curiosidad": "Como las amanitas, tiene volva. La diferencia está en el color de sus esporas: rosas en la volvaria y blancas en las amanitas. Por eso no se debe recoger para comer basándose en fotos."
+  },
+  {
+    "id": "lactarius-deliciosus",
+    "nombre": "Níscalo",
+    "cientifico": "Lactarius deliciosus",
+    "grupo": "hongos",
+    "familia": "Russulaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Seta de sombrero anaranjado con anillos concéntricos y el centro hundido. Al cortarla suelta un látex naranja zanahoria y se mancha de verde con el roce y la edad.",
+    "en_la_finca": "Sale entre la pinocha, junto a los pinos. Respetamos los ejemplares pequeños y, si se recoge alguno, se corta con navaja sin arrancar, para no dañar el micelio.",
+    "fotos": [
+      {
+        "archivo": "lactarius-deliciosus",
+        "pie": "Láminas y pie cortado con el látex naranja zanahoria"
+      },
+      {
+        "archivo": "lactarius-deliciosus-2",
+        "pie": "Sombrero anaranjado con zonas concéntricas"
+      },
+      {
+        "archivo": "lactarius-deliciosus-3",
+        "pie": "Manchas verdes en las zonas rozadas o viejas"
+      }
+    ],
+    "curiosidad": "Comer níscalos tiñe la orina de rojo anaranjado. Es inofensivo, aunque ha dado más de un susto."
+  },
+  {
+    "id": "lycoperdon-umbrinum",
+    "nombre": "Pedo de lobo",
+    "cientifico": "Lycoperdon umbrinum",
+    "grupo": "hongos",
+    "familia": "Lycoperdaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Hongo en forma de bola parda de 3 a 4 cm, cubierta de pinchos finos y oscuros. Al madurar se abre un poro en la punta y el interior se convierte en una masa de esporas.",
+    "en_la_finca": "Varios ejemplares en el pastizal junto a los pinos. Identificación visual; se parece mucho a Lycoperdon nigrescens, que huele a gas al partirlo.",
+    "fotos": [
+      {
+        "archivo": "lycoperdon-umbrinum",
+        "pie": "La red que dejan los pinchos al caerse"
+      },
+      {
+        "archivo": "lycoperdon-umbrinum-2",
+        "pie": "El poro por donde salen las esporas"
+      },
+      {
+        "archivo": "lycoperdon-umbrinum-3",
+        "pie": "Interior maduro, convertido en polvo de esporas"
+      }
+    ],
+    "curiosidad": "Su nombre viene del griego: lykos es lobo y perdon, pedo, por la nube de esporas que suelta al pisarlo. Un solo ejemplar puede liberar millones."
+  },
+  {
+    "id": "evernia-prunastri",
+    "nombre": "Musgo de roble",
+    "cientifico": "Evernia prunastri",
+    "grupo": "liquenes",
+    "familia": "Parmeliaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Liquen de ramas planas que se dividen como cuernos de ciervo, verde amarillento por encima y blanquecino por debajo.",
+    "en_la_finca": "Cuelga de las ramas de encinas, majuelos y quejigos.",
+    "fotos": [
+      {
+        "archivo": "evernia-prunastri",
+        "pie": "Musgo de roble (a la derecha) junto a la barba de capuchino, en una ramita"
+      },
+      {
+        "archivo": "evernia-prunastri-2",
+        "pie": "Sobre la corteza"
+      }
+    ],
+    "curiosidad": "Se cosecha para perfumería: fija los aromas y da notas amaderadas. Además es un buen indicador de aire limpio."
+  },
+  {
+    "id": "usnea-dasopoga",
+    "nombre": "Barba de capuchino",
+    "cientifico": "Usnea dasopoga (U. filipendula)",
+    "grupo": "liquenes",
+    "familia": "Parmeliaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Liquen de filamentos finos, redondeados y muy enredados, de color verde grisáceo, que cuelga como una barba. Dentro tiene un cordón blanco y elástico.",
+    "en_la_finca": "En las ramas del monte, junto al musgo de roble. Identificación visual.",
+    "fotos": [
+      {
+        "archivo": "usnea-dasopoga",
+        "pie": "Mechones de barba de capuchino sobre la corteza"
+      },
+      {
+        "archivo": "usnea-dasopoga-2",
+        "pie": "Filamentos finos y enredados"
+      }
+    ],
+    "curiosidad": "Solo vive donde el aire es limpio: desaparece con la contaminación. Que abunde en la finca es una buena noticia."
+  },
+  {
+    "id": "physconia-distorta",
+    "nombre": "Liquen pardo escarchado",
+    "cientifico": "Physconia distorta",
+    "grupo": "liquenes",
+    "familia": "Physciaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Liquen foliáceo pardo, de lóbulos estrechos y muy recortados, con las puntas escarchadas de blanco. Tiene muchos apotecios, discos con el centro gris azulado.",
+    "en_la_finca": "Tapiza la corteza de los árboles viejos junto al musgo. Identificación visual.",
+    "fotos": [
+      {
+        "archivo": "physconia-distorta",
+        "pie": "Rosetas pardas con apotecios de centro gris azulado"
+      },
+      {
+        "archivo": "physconia-distorta-2",
+        "pie": "Lóbulos estrechos con las puntas escarchadas"
+      }
+    ],
+    "curiosidad": "Ese aspecto escarchado se debe a la pruina, un polvillo blanco que cubre las puntas de los lóbulos."
+  },
+  {
+    "id": "flavoparmelia-caperata",
+    "nombre": "Liquen verde amarillento",
+    "cientifico": "Flavoparmelia caperata",
+    "grupo": "liquenes",
+    "familia": "Parmeliaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Uno de los líquenes foliáceos más grandes: lóbulos anchos y redondeados de color verde amarillento pálido, con el centro arrugado.",
+    "en_la_finca": "Sobre la corteza de encinas y quejigos. Identificación visual.",
+    "fotos": [
+      {
+        "archivo": "flavoparmelia-caperata",
+        "pie": "Lóbulos grandes y redondeados sobre la corteza"
+      },
+      {
+        "archivo": "flavoparmelia-caperata-2",
+        "pie": "Centro arrugado"
+      }
+    ],
+    "curiosidad": "Su color se lo da el ácido úsnico, la misma sustancia que tienen las barbas de capuchino."
+  },
+  {
+    "id": "parmelina-sp",
+    "nombre": "Liquen gris azulado",
+    "cientifico": "Parmelina sp.",
+    "grupo": "liquenes",
+    "familia": "Parmeliaceae",
+    "identificacion": "genero",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Liquen foliáceo de lóbulos anchos y redondeados, de borde festoneado y color gris azulado claro. En el centro tiene pequeñas excrecencias con las que se reproduce.",
+    "en_la_finca": "Sobre la corteza de los árboles viejos, junto a otros líquenes.",
+    "fotos": [
+      {
+        "archivo": "parmelina-sp",
+        "pie": "Lóbulos anchos y festoneados, gris azulado"
+      },
+      {
+        "archivo": "parmelina-sp-2",
+        "pie": "Junto al liquen pardo escarchado y al verde amarillento"
+      }
+    ],
+    "curiosidad": "Para saber la especie hay que mirar con lupa la forma de las excrecencias del centro."
+  },
+  {
+    "id": "xanthoria-parietina",
+    "nombre": "Liquen amarillo",
+    "cientifico": "Xanthoria parietina",
+    "grupo": "liquenes",
+    "familia": "Teloschistaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Liquen foliáceo de color amarillo naranja intenso, con lóbulos pequeños y muchos apotecios naranjas en forma de platillo.",
+    "en_la_finca": "Sobre ramitas, junto a los líquenes grises.",
+    "fotos": [
+      {
+        "archivo": "xanthoria-parietina",
+        "pie": "Lóbulos amarillos y apotecios naranjas"
+      },
+      {
+        "archivo": "xanthoria-parietina-2",
+        "pie": "En una ramita, junto a líquenes grises"
+      }
+    ],
+    "curiosidad": "A diferencia de otros líquenes, tolera bien el nitrógeno, así que abunda donde ha habido ganado o aves. Con una gota de lejía se vuelve rojo púrpura al instante."
+  },
+  {
+    "id": "vulpes-vulpes",
+    "nombre": "Zorro",
+    "cientifico": "Vulpes vulpes",
+    "grupo": "mamiferos",
+    "familia": "Canidae",
+    "identificacion": "confirmada",
+    "deteccion": "rastro",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Carnívoro de tamaño mediano, de pelaje rojizo y cola larga y poblada. Come de todo: roedores, conejos, insectos, fruta y carroña.",
+    "en_la_finca": "Detectado por sus excrementos, que deja sobre rocas en sitios visibles para marcar el territorio.",
+    "fotos": [
+      {
+        "archivo": "vulpes-vulpes",
+        "pie": "Excremento de zorro sobre una roca junto a la senda"
+      },
+      {
+        "archivo": "vulpes-vulpes-2",
+        "pie": "Lleno de élitros de escarabajo"
+      }
+    ],
+    "curiosidad": "En invierno su dieta se llena de escarabajos: el excremento que encontramos estaba repleto de sus alas duras."
+  },
+  {
+    "id": "cervus-elaphus",
+    "nombre": "Ciervo",
+    "cientifico": "Cervus elaphus",
+    "grupo": "mamiferos",
+    "familia": "Cervidae",
+    "identificacion": "probable",
+    "deteccion": "rastro",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "El mayor herbívoro de Sierra Morena. Los machos llevan cuernas que mudan cada año y que berrean en otoño en la época de celo.",
+    "en_la_finca": "Detectado por sus excrementos: negros, brillantes y en forma de bala.",
+    "fotos": [
+      {
+        "archivo": "cervus-elaphus",
+        "pie": "Excrementos frescos de ciervo entre la hierba"
+      }
+    ],
+    "curiosidad": "Las cuernas se caen al final del invierno y vuelven a crecer cada año; mientras crecen están cubiertas de una piel llamada «terciopelo»."
+  },
+  {
+    "id": "salamandra-salamandra",
+    "nombre": "Salamandra común",
+    "cientifico": "Salamandra salamandra (probablemente subsp. morenica)",
+    "grupo": "anfibios",
+    "familia": "Salamandridae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-28",
+    "meses": [
+      12
+    ],
+    "descripcion": "Anfibio de piel negra brillante con manchas amarillas y, en las poblaciones del sur, también rojas. Es terrestre y nocturno, y sale con la lluvia.",
+    "en_la_finca": "La encontramos muerta en un abrevadero en desuso lleno de agua de lluvia, del que no pudo salir. Hemos puesto ramas de escape y pondremos rampas para que no vuelva a pasar.",
+    "fotos": [
+      {
+        "archivo": "salamandra-salamandra",
+        "pie": "Salamandra encontrada muerta en un abrevadero"
+      }
+    ],
+    "curiosidad": "En Sierra Morena vive una subespecie propia, la salamandra de Sierra Morena (morenica). Las hembras no ponen huevos: paren larvas directamente en el agua."
   }
 ]

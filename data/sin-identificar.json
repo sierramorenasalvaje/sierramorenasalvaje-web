@@ -111,29 +111,6 @@
     ]
   },
   {
-    "id": "liquen-barbudo",
-    "apodo": "Liquen barbudo",
-    "grupo": "liquenes",
-    "fecha": "2026-12-27",
-    "lo_que_sabemos": "Liquen de color gris verdoso que cuelga en mechones de las ramas muertas, como si fueran barbas.",
-    "sospecha": "Usnea (barbas de capuchino), Ramalina o Evernia.",
-    "nos_falta": "Estirar un filamento: si dentro tiene un cordón blanco y elástico, es Usnea.",
-    "fotos": [
-      {
-        "archivo": "liquen-barbudo-01",
-        "pie": "Mechones colgando de una rama muerta"
-      },
-      {
-        "archivo": "liquen-barbudo-02",
-        "pie": "Liquen cubriendo ramas secas"
-      },
-      {
-        "archivo": "liquen-barbudo-03",
-        "pie": "Vista de cerca"
-      }
-    ]
-  },
-  {
     "id": "seta-blanca-grande",
     "apodo": "Seta blanca grande",
     "grupo": "hongos",
@@ -264,6 +241,59 @@
       {
         "archivo": "hojas-rojas-02",
         "pie": "Vista general"
+      }
+    ]
+  },
+  {
+    "id": "helecho-roca",
+    "apodo": "Helecho pequeño de las grietas",
+    "grupo": "plantas",
+    "fecha": "2026-12-28",
+    "lo_que_sabemos": "Helecho pequeño y delicado, de verde claro casi amarillento, con las frondas divididas en lóbulos redondeados sobre un pecíolo fino y oscuro. Crece en una grieta umbría y húmeda de roca silícea, en pleno invierno.",
+    "sospecha": "Quizá Anogramma leptophylla, un helecho anual de invierno, o algún Asplenium.",
+    "nos_falta": "Una foto del envés de una fronda: si los esporangios van en líneas sin membrana que los cubra, sería Anogramma.",
+    "fotos": [
+      {
+        "archivo": "helecho-roca-01",
+        "pie": "Frondas finas y de verde claro en una grieta umbría"
+      },
+      {
+        "archivo": "helecho-roca-02",
+        "pie": "El helecho junto a una selaginela y ombligo de Venus"
+      }
+    ]
+  },
+  {
+    "id": "lirio-invierno",
+    "apodo": "Lirio sin flor",
+    "grupo": "plantas",
+    "fecha": "2026-12-28",
+    "lo_que_sabemos": "Planta bulbosa de hojas anchas, en cinta, verde intenso y algo acanaladas, que ha brotado con las lluvias. Todavía no tiene flor.",
+    "sospecha": "Un lirio (Iris). Podría ser el lirio de invierno (Iris planifolia), que florece entre enero y febrero.",
+    "nos_falta": "La flor. Volveremos a fotografiarla cuando florezca.",
+    "fotos": [
+      {
+        "archivo": "lirio-invierno-01",
+        "pie": "Hojas anchas en cinta, con nervios paralelos"
+      },
+      {
+        "archivo": "lirio-invierno-02",
+        "pie": "Otra mata en el monte"
+      }
+    ]
+  },
+  {
+    "id": "selaginela",
+    "apodo": "Selaginela de las rocas",
+    "grupo": "plantas",
+    "fecha": "2026-12-28",
+    "lo_que_sabemos": "Planta rastrera de hojitas escamosas, verdes y rojizas, que tapiza la roca como si fuera un musgo, en una grieta sombría.",
+    "sospecha": "Una selaginela, probablemente Selaginella denticulata: un pariente de los helechos de un linaje antiquísimo.",
+    "nos_falta": "Una foto de cerca de un tallo, para ver bien cómo se disponen las hojitas.",
+    "fotos": [
+      {
+        "archivo": "selaginela-01",
+        "pie": "Tapiz de hojitas escamosas, verdes y rojizas, sobre la roca"
       }
     ]
   }

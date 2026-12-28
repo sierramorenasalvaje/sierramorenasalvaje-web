@@ -92,5 +92,47 @@
       "flora",
       "hongos"
     ]
+  },
+  {
+    "id": "2026-12-28-alcornoques-liquenes-niscalos",
+    "fecha": "2026-12-28",
+    "titulo": "Alcornoques, líquenes, níscalos y un árbol que no cuadraba",
+    "imagen": "charca-diciembre",
+    "pie": "La charca de Era Grande en diciembre, rodeada de encinar",
+    "resumen": "Tercera visita de documentación: 27 especies nuevas, un probable híbrido de encina y alcornoque y una mala noticia en un abrevadero.",
+    "cuerpo": [
+      "Al día siguiente volvimos a la finca para recorrer otra zona. Empezamos por los alcornoques: varios están descorchados, con el tronco oscuro bajo la línea de corte y el corcho de muchos años en las ramas. Bajo ellos, las bellotas ya están germinando. El alcornoque es el árbol símbolo de Villaviciosa, así que tenía que tener su ficha.",
+      "En el monte que los rodea aparecieron los tres parientes del olivo: el acebuche, muy abundante, y los labiérnagos negro y blanco. También lentisco, romero en flor, matagallo, esparraguera blanca, hinojo, majuelos cargados de fruto y adelfas en la orilla del arroyo Martín.",
+      "La sorpresa fue un árbol que no cuadraba: entre las encinas, uno de verde más claro, con la hoja más grande y lustrosa, la corteza sin corcho y flores en pleno diciembre. Todo apunta a un mesto, el híbrido natural de encina y alcornoque. Lo hemos subido al catálogo como identificación probable y lo seguiremos de cerca.",
+      "Los troncos y las ramas están cubiertos de líquenes: barbas de capuchino, musgo de roble y varios foliáceos que tapizan la corteza. Muchos de ellos solo viven donde el aire es limpio. Entre las setas, el lactario de las encinas, la volvaria de los pastos, pedos de lobo y, bajo los pinos, níscalos.",
+      "También encontramos rastros de fauna: un excremento de zorro lleno de restos de escarabajos sobre una roca y excrementos frescos de ciervo.",
+      "Y una mala noticia: en un abrevadero en desuso, lleno con el agua de la lluvia, encontramos una salamandra ahogada. Las salamandras nadan mal y no pueden salir de un pilón de paredes lisas. Dejamos unas ramas de escape provisionales y pondremos rampas fijas para que no vuelva a ocurrir.",
+      "Terminamos en la charca, que en diciembre está llena. Las piedras junto a la junquera están cubiertas de excrementos de pájaros: es su zona preferida para beber, y desde allí planearemos el hide. Con esta visita el catálogo llega a 64 especies."
+    ],
+    "etiquetas": [
+      "fauna",
+      "flora",
+      "hongos"
+    ]
+  },
+  {
+    "id": "2026-12-28-alcornoque-muerto",
+    "fecha": "2026-12-28",
+    "titulo": "El ciclo de la vida en un alcornoque seco",
+    "imagen": "alcornoque-muerto-antes-despues",
+    "pie": "El mismo alcornoque muerto en febrero de 2025 y en diciembre de 2026",
+    "resumen": "Fotografiamos el mismo alcornoque muerto con casi dos años de diferencia: la madera se deshace y los hongos ya lo están colonizando.",
+    "cuerpo": [
+      "En febrero de 2025 fotografiamos este alcornoque muerto, en plena descomposición. En diciembre de 2026 volvimos a hacerle una foto. Lejos de ser el final, un árbol muerto es el comienzo de una nueva vida para el monte.",
+      "El alcornoque es una especie clave en los bosques mediterráneos, y en especial en Sierra Morena. Además de corcho, protege el suelo de la erosión, fija carbono y da cobijo y alimento a muchísimas especies. Cuando muere, su función continúa.",
+      "Hongos, bacterias e insectos que comen madera, como escarabajos y termitas, la van descomponiendo y liberan sus nutrientes al suelo. Esa materia orgánica lo hace más fértil y ayuda a crecer a nuevas plantas. Mientras tanto, el tronco hueco sirve de refugio a pequeños mamíferos, aves, reptiles y anfibios.",
+      "En las dos fotos se ve cómo avanza ese proceso. En 2025 el tocón estaba casi limpio. Hoy está colonizado por decenas de pequeños hongos en repisa que suben por la madera, y la parte de arriba está más agrietada y deshecha.",
+      "Nada se pierde en la naturaleza, todo se transforma. Por eso en la finca dejamos los árboles muertos donde caen. La próxima vez que veas un árbol caído, recuerda que está cumpliendo una función vital. Seguiremos fotografiándolo cada año desde el mismo sitio."
+    ],
+    "etiquetas": [
+      "curiosidades",
+      "flora",
+      "hongos"
+    ]
   }
 ]
