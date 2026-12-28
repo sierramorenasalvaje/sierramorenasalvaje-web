@@ -1,0 +1,270 @@
+[
+  {
+    "id": "crucifera-amarilla",
+    "apodo": "Crucífera amarilla",
+    "grupo": "plantas",
+    "fecha": "2026-12-27",
+    "lo_que_sabemos": "Florece en pleno diciembre y llena de amarillo los claros de pasto de la dehesa. Tiene flores de cuatro pétalos en cruz agrupadas en racimo y frutos largos y finos. Estaba llena de abejas.",
+    "sospecha": "Una crucífera, de la familia de la mostaza: quizá Brassica barrelieri, algún jaramago (Diplotaxis) o el rabanillo (Raphanus raphanistrum).",
+    "nos_falta": "Fotos de las hojas de la base de la planta y de un fruto maduro entero.",
+    "fotos": [
+      {
+        "archivo": "crucifera-amarilla-01",
+        "pie": "Flores de cuatro pétalos en racimo y un fruto largo y fino"
+      },
+      {
+        "archivo": "crucifera-amarilla-02",
+        "pie": "Una abeja de la miel visitando las flores"
+      },
+      {
+        "archivo": "crucifera-amarilla-03",
+        "pie": "Claro de pasto cubierto de flores amarillas"
+      }
+    ]
+  },
+  {
+    "id": "seta-roja-pastizal",
+    "apodo": "Seta roja de pastizal",
+    "grupo": "hongos",
+    "fecha": "2026-12-27",
+    "lo_que_sabemos": "Seta pequeña de color rojo anaranjado muy vivo, con el sombrero irregular y ondulado y aspecto de cera. Crecía sola en un claro de pasto corto entre encinas.",
+    "sospecha": "Alguno de los Hygrocybe rojos de pastizal.",
+    "nos_falta": "Fotos de las láminas y del pie, y saber si el sombrero es viscoso al tacto.",
+    "fotos": [
+      {
+        "archivo": "seta-roja-pastizal-01",
+        "pie": "Seta roja en un claro de pasto corto"
+      },
+      {
+        "archivo": "seta-roja-pastizal-02",
+        "pie": "Vista del sombrero"
+      },
+      {
+        "archivo": "seta-roja-pastizal-03",
+        "pie": "El ejemplar con la dehesa al fondo"
+      }
+    ]
+  },
+  {
+    "id": "lactario-rojizo",
+    "apodo": "Lactario rojizo",
+    "grupo": "hongos",
+    "fecha": "2026-12-27",
+    "lo_que_sabemos": "Sombrero mate de color pardo rojizo o ladrillo, con el centro algo hundido, y láminas apretadas de color crema anaranjado. Salió entre la hojarasca, bajo las encinas.",
+    "sospecha": "Un Lactarius del grupo de L. atlanticus, L. rufulus, L. cimicarius o L. quietus.",
+    "nos_falta": "Saber si suelta leche al cortarlo, de qué color es y si cambia, y a qué huele.",
+    "fotos": [
+      {
+        "archivo": "lactario-rojizo-01",
+        "pie": "Sombrero pardo rojizo entre la hojarasca"
+      },
+      {
+        "archivo": "lactario-rojizo-02",
+        "pie": "Láminas de color crema anaranjado"
+      },
+      {
+        "archivo": "lactario-rojizo-03",
+        "pie": "Otro ejemplar"
+      }
+    ]
+  },
+  {
+    "id": "rusula-rosada",
+    "apodo": "Rúsula rosada",
+    "grupo": "hongos",
+    "fecha": "2026-12-27",
+    "lo_que_sabemos": "Sombrero rosado a rojo vinoso, láminas de color crema y pie blanco y grueso. Salió entre pinocha, junto a un tocón.",
+    "sospecha": "Una Russula. Hay decenas de especies rojas o rosadas y muchas se separan por detalles como el color de la esporada.",
+    "nos_falta": "El color de la esporada.",
+    "fotos": [
+      {
+        "archivo": "rusula-rosada-01",
+        "pie": "Láminas crema y pie blanco y grueso"
+      },
+      {
+        "archivo": "rusula-rosada-02",
+        "pie": "Sombrero rosado a rojo vinoso"
+      }
+    ]
+  },
+  {
+    "id": "hongo-repisa-tocon",
+    "apodo": "Hongo en repisa sobre tocón",
+    "grupo": "hongos",
+    "fecha": "2026-12-27",
+    "lo_que_sabemos": "Hongo sin pie que sale en forma de repisa de un tocón muy viejo y ennegrecido. Es grueso, de color crema a anaranjado pálido y con el borde redondeado.",
+    "sospecha": "Quizá un poliporo azufrado (Laetiporus sulphureus) ya pasado, pero no lo tenemos claro.",
+    "nos_falta": "Una foto de la cara de abajo y saber de qué árbol es el tocón.",
+    "fotos": [
+      {
+        "archivo": "hongo-repisa-tocon-01",
+        "pie": "Repisa anaranjada sobre un tocón ennegrecido"
+      },
+      {
+        "archivo": "hongo-repisa-tocon-02",
+        "pie": "Vista de cerca"
+      },
+      {
+        "archivo": "hongo-repisa-tocon-03",
+        "pie": "El tocón entero"
+      }
+    ]
+  },
+  {
+    "id": "liquen-barbudo",
+    "apodo": "Liquen barbudo",
+    "grupo": "liquenes",
+    "fecha": "2026-12-27",
+    "lo_que_sabemos": "Liquen de color gris verdoso que cuelga en mechones de las ramas muertas, como si fueran barbas.",
+    "sospecha": "Usnea (barbas de capuchino), Ramalina o Evernia.",
+    "nos_falta": "Estirar un filamento: si dentro tiene un cordón blanco y elástico, es Usnea.",
+    "fotos": [
+      {
+        "archivo": "liquen-barbudo-01",
+        "pie": "Mechones colgando de una rama muerta"
+      },
+      {
+        "archivo": "liquen-barbudo-02",
+        "pie": "Liquen cubriendo ramas secas"
+      },
+      {
+        "archivo": "liquen-barbudo-03",
+        "pie": "Vista de cerca"
+      }
+    ]
+  },
+  {
+    "id": "seta-blanca-grande",
+    "apodo": "Seta blanca grande",
+    "grupo": "hongos",
+    "fecha": "2026-12-27",
+    "lo_que_sabemos": "Seta robusta de sombrero blanquecino a crema, con láminas apretadas de color crema y pie grueso y corto. Crecía en el pastizal.",
+    "sospecha": "No tenemos ninguna clara.",
+    "nos_falta": "El color de la esporada y el olor.",
+    "fotos": [
+      {
+        "archivo": "seta-blanca-grande-01",
+        "pie": "Seta robusta en el pastizal"
+      },
+      {
+        "archivo": "seta-blanca-grande-02",
+        "pie": "Láminas de color crema y pie grueso"
+      },
+      {
+        "archivo": "seta-blanca-grande-03",
+        "pie": "Vista lateral"
+      }
+    ]
+  },
+  {
+    "id": "seta-blanca-hojarasca",
+    "apodo": "Seta blanca de la hojarasca",
+    "grupo": "hongos",
+    "fecha": "2026-12-27",
+    "lo_que_sabemos": "Seta blanca de arriba abajo: sombrero, láminas y pie. Las láminas son anchas y algo separadas. Salió entre la hojarasca de encina.",
+    "sospecha": "Quizá un Hygrophorus o un Clitocybe blanco.",
+    "nos_falta": "El olor y si el pie tiene anillo o volva en la base.",
+    "fotos": [
+      {
+        "archivo": "seta-blanca-hojarasca-01",
+        "pie": "Láminas blancas y pie liso"
+      },
+      {
+        "archivo": "seta-blanca-hojarasca-02",
+        "pie": "La seta entre las hojas de encina"
+      },
+      {
+        "archivo": "seta-blanca-hojarasca-03",
+        "pie": "Vista del sombrero"
+      }
+    ]
+  },
+  {
+    "id": "seta-parda",
+    "apodo": "Seta parda de la hojarasca",
+    "grupo": "hongos",
+    "fecha": "2026-12-27",
+    "lo_que_sabemos": "Sombrero pardo anaranjado, láminas de color canela y pie claro con fibrillas. Crecía en grupo entre la hojarasca, bajo las encinas.",
+    "sospecha": "Un Cortinarius o un Hebeloma.",
+    "nos_falta": "El color de la esporada y el olor.",
+    "fotos": [
+      {
+        "archivo": "seta-parda-01",
+        "pie": "Sombrero pardo anaranjado"
+      },
+      {
+        "archivo": "seta-parda-02",
+        "pie": "Láminas de color canela y pie claro con fibrillas"
+      },
+      {
+        "archivo": "seta-parda-03",
+        "pie": "Varios ejemplares"
+      }
+    ]
+  },
+  {
+    "id": "seta-pequena-musgo",
+    "apodo": "Seta pequeña del musgo",
+    "grupo": "hongos",
+    "fecha": "2026-12-27",
+    "lo_que_sabemos": "Seta pequeña y frágil, de sombrero acampanado color beige y pie muy largo y fino. Crecía sobre un cojín de musgo.",
+    "sospecha": "Algún Mycena, Galerina o Psathyrella.",
+    "nos_falta": "Fotos más de cerca del sombrero y de la base del pie.",
+    "fotos": [
+      {
+        "archivo": "seta-pequena-musgo-01",
+        "pie": "Seta sobre un cojín de musgo"
+      },
+      {
+        "archivo": "seta-pequena-musgo-02",
+        "pie": "Láminas y pie muy largo y fino"
+      },
+      {
+        "archivo": "seta-pequena-musgo-03",
+        "pie": "Vista del sombrero"
+      }
+    ]
+  },
+  {
+    "id": "hoja-lobulada",
+    "apodo": "Planta de hoja lobulada",
+    "grupo": "plantas",
+    "fecha": "2026-12-27",
+    "lo_que_sabemos": "Hojas palmeadas con lóbulos dentados, parecidas a las de la parra, sobre tallos finos entre el pasto.",
+    "sospecha": "Puede que sea nueza (Bryonia dioica), una trepadora.",
+    "nos_falta": "Ver si tiene zarcillos, flores o frutos.",
+    "fotos": [
+      {
+        "archivo": "hoja-lobulada-01",
+        "pie": "Hoja palmeada con lóbulos dentados"
+      },
+      {
+        "archivo": "hoja-lobulada-02",
+        "pie": "La planta entre el pasto"
+      },
+      {
+        "archivo": "hoja-lobulada-03",
+        "pie": "Vista general"
+      }
+    ]
+  },
+  {
+    "id": "hojas-rojas",
+    "apodo": "Arbusto de hojas rojas",
+    "grupo": "plantas",
+    "fecha": "2026-12-27",
+    "lo_que_sabemos": "Mata pequeña con las hojas de un rojo intenso en diciembre, entre el matorral.",
+    "sospecha": "Quizá una cornicabra joven (Pistacia terebinthus), que enrojece en otoño.",
+    "nos_falta": "Fotos de cerca de una hoja entera y del tallo.",
+    "fotos": [
+      {
+        "archivo": "hojas-rojas-01",
+        "pie": "Hojas de un rojo intenso entre el matorral"
+      },
+      {
+        "archivo": "hojas-rojas-02",
+        "pie": "Vista general"
+      }
+    ]
+  }
+]

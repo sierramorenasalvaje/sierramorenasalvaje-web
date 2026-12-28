@@ -58,6 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if ($("#muestra-especies")) muestraEspecies();
   if ($("#diario")) paginaDiario();
   if ($("#catalogo")) paginaCatalogo();
+  if ($("#dudas")) paginaDudas();
   if ($("#alojamientos")) paginaAlojamientos();
 });
 
@@ -265,6 +266,97 @@ function abrirFicha(e) {
     d.querySelectorAll(".ficha-miniaturas button").forEach(x => x.setAttribute("aria-current", x === b));
   }));
   history.replaceState(null, "", `#${e.id}`);
+  d.showModal();
+}
+
+/* Fauna y flora: especies sin identificar */
+async function paginaDudas() {
+  const dudas = await datos("sin-identificar");
+  const cont = $("#dudas");
+  if (!dudas.length) { $("#sin-identificar").hidden = true; const a = $(".aviso-dudas"); if (a) a.hidden = true; return; }
+  cont.innerHTML = dudas.map(e => `
+    <button class="tarjeta especie duda" data-id="${esc(e.id)}" aria-label="Ver ${esc(e.apodo)} y proponer una identificación">
+      <span class="imagen"><img src="${img("sin-identificar", e.fotos[0].archivo)}" alt="${esc(e.fotos[0].pie)}" loading="lazy"></span>
+      <span class="cuerpo">
+        <h3>${esc(e.apodo)}</h3>
+        <p class="sospecha">${esc(e.sospecha)}</p>
+        <span class="etiquetas">
+          <span class="etiqueta grupo">${GRUPOS[e.grupo] || e.grupo}</span>
+          <span class="etiqueta interrogante">¿Sabes qué es?</span>
+        </span>
+      </span>
+    </button>`).join("");
+  cont.querySelectorAll(".duda").forEach(b => b.addEventListener("click", () => abrirDuda(dudas.find(e => e.id === b.dataset.id))));
+  const inicial = dudas.find(e => `duda-${e.id}` === location.hash.slice(1));
+  if (inicial) abrirDuda(inicial);
+}
+
+function abrirDuda(e) {
+  const d = $("#ficha");
+  const [a, m] = e.fecha.split("-").map(Number);
+  d.innerHTML = `
+    <button class="cerrar" aria-label="Cerrar">×</button>
+    <div class="ficha-interior">
+      <div class="ficha-fotos">
+        <img id="ficha-foto" src="${img("sin-identificar", e.fotos[0].archivo, 1600)}" alt="${esc(e.fotos[0].pie)}">
+        <span class="pie" id="ficha-pie">${esc(e.fotos[0].pie)}</span>
+        ${e.fotos.length > 1 ? `<div class="ficha-miniaturas">${e.fotos.map((f, i) => `<button data-i="${i}" aria-current="${i === 0}" aria-label="${esc(f.pie)}"><img src="${img("sin-identificar", f.archivo)}" alt=""></button>`).join("")}</div>` : ""}
+      </div>
+      <div class="ficha-texto">
+        <span class="etiqueta interrogante">Sin identificar</span>
+        <h2>${esc(e.apodo)}</h2>
+        <span class="etiqueta grupo">${GRUPOS[e.grupo] || e.grupo}</span>
+        <h3>Lo que sabemos</h3><p>${esc(e.lo_que_sabemos)}</p>
+        <h3>Lo que sospechamos</h3><p>${esc(e.sospecha)}</p>
+        ${e.nos_falta ? `<h3>Lo que nos falta</h3><p>${esc(e.nos_falta)}</p>` : ""}
+        <p class="dato-fecha">Fotografiada en ${MESES[m - 1]} de ${a}.</p>
+        <form class="form-identificar" novalidate>
+          <h3>¿Sabes qué es?</h3>
+          <div><label for="propuesta">Tu propuesta</label><textarea id="propuesta" name="propuesta" required placeholder="Nombre de la especie y, si puedes, en qué te fijas"></textarea></div>
+          <div class="dos-campos">
+            <div><label for="id-nombre">Nombre <span class="opcional">(opcional)</span></label><input type="text" id="id-nombre" name="nombre" autocomplete="name"></div>
+            <div><label for="id-email">Correo <span class="opcional">(opcional, para responderte)</span></label><input type="email" id="id-email" name="email" autocomplete="email"></div>
+          </div>
+          <label class="consentimiento"><input type="checkbox" name="citar"> <span>Si se confirma, podéis poner mi nombre en la ficha</span></label>
+          <p class="trampa" aria-hidden="true"><label>No rellenar este campo <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+          <label class="consentimiento"><input type="checkbox" name="consentimiento" required> <span>Acepto que mis datos se usen solo para revisar mi propuesta y responderme, según la <a href="privacidad.html">política de privacidad</a>.</span></label>
+          <p class="aviso-form" role="status" hidden></p>
+          <div><button class="boton boton-primario" type="submit">Enviar propuesta</button></div>
+        </form>
+      </div>
+    </div>`;
+  d.querySelector(".cerrar").addEventListener("click", () => d.close());
+  d.querySelectorAll(".ficha-miniaturas button").forEach(b => b.addEventListener("click", () => {
+    const f = e.fotos[b.dataset.i];
+    $("#ficha-foto").src = img("sin-identificar", f.archivo, 1600); $("#ficha-foto").alt = f.pie; $("#ficha-pie").textContent = f.pie;
+    d.querySelectorAll(".ficha-miniaturas button").forEach(x => x.setAttribute("aria-current", x === b));
+  }));
+  const f = d.querySelector(".form-identificar"), aviso = f.querySelector(".aviso-form"), boton = f.querySelector("button[type=submit]");
+  f.addEventListener("submit", async ev => {
+    ev.preventDefault();
+    const avisar = t => { aviso.hidden = false; aviso.innerHTML = t; };
+    if (!f.propuesta.value.trim()) { avisar("Escribe tu propuesta antes de enviarla."); f.propuesta.focus(); return; }
+    if (f.email.value && !f.email.checkValidity()) { avisar("Revisa el correo: no parece una dirección válida."); f.email.focus(); return; }
+    if (!f.consentimiento.checked) { avisar("Para enviarla, marca la casilla de la política de privacidad."); return; }
+    boton.disabled = true; boton.textContent = "Enviando…"; aviso.hidden = true;
+    try {
+      const datosForm = new FormData(f);
+      datosForm.set("especie", `${e.apodo} (${e.id})`);
+      datosForm.set("nombre", f.nombre.value.trim() || "No indicado");
+      datosForm.set("email", f.email.value.trim() || "No indicado");
+      datosForm.set("citar", f.citar.checked ? "Sí, se puede citar su nombre" : "No");
+      datosForm.set("consentimiento", "Sí, acepta la política de privacidad");
+      datosForm.append("_subject", `Propuesta de identificación: ${e.apodo}`);
+      if (!f.email.value.trim()) datosForm.delete("email");
+      const r = await fetch(FORMULARIO_ENDPOINT, { method: "POST", body: datosForm, headers: { Accept: "application/json" } });
+      if (!r.ok) throw new Error();
+      f.innerHTML = '<h3>¡Gracias!</h3><p class="aviso-form">Hemos recibido tu propuesta. La revisaremos y, si se confirma, la pasaremos al catálogo.</p>';
+    } catch {
+      boton.disabled = false; boton.textContent = "Enviar propuesta";
+      avisar('No se ha podido enviar. Inténtalo de nuevo en unos minutos o escríbenos a <a href="mailto:contacto@sierramorenasalvaje.es">contacto@sierramorenasalvaje.es</a>.');
+    }
+  });
+  history.replaceState(null, "", `#duda-${e.id}`);
   d.showModal();
 }
 

@@ -14,8 +14,8 @@
 <link rel="icon" type="image/png" href="assets/img/marca/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/img/marca/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/zilla-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/estilo.css?v=16">
-<script src="assets/js/web.js?v=13" defer></script>
+<link rel="stylesheet" href="assets/css/estilo.css?v=17">
+<script src="assets/js/web.js?v=14" defer></script>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -34,6 +34,17 @@
     <div class="filtros" id="filtros" aria-label="Filtrar por grupo"></div>
     <div class="buscador"><input type="search" id="buscar" placeholder="Buscar por nombre común o científico" aria-label="Buscar especie"><span class="contador" id="contador"></span></div>
     <div class="rejilla" id="catalogo"></div>
+    <p class="aviso-dudas"><a href="#sin-identificar">Ver también las que aún no sabemos identificar</a></p>
+  </div>
+</section>
+<section class="seccion seccion-alterna" id="sin-identificar">
+  <div class="contenedor">
+    <div class="cabeza-seccion">
+      <span class="antetitulo">Sin identificar</span>
+      <h2>¿Nos ayudas a ponerles nombre?</h2>
+      <p>Estas son las que hemos fotografiado en la finca pero todavía no sabemos qué son. Si reconoces alguna o tienes una pista, ábrela y cuéntanoslo. Cuando se confirme, pasará al catálogo y, si quieres, con tu nombre.</p>
+    </div>
+    <div class="rejilla" id="dudas"></div>
   </div>
 </section>
 <dialog class="ficha" id="ficha" aria-label="Ficha de especie"></dialog>
