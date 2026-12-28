@@ -87,6 +87,14 @@
       {
         "archivo": "umbilicus-rupestris",
         "pie": "Su hábitat en la finca: roquedos cubiertos de musgo"
+      },
+      {
+        "archivo": "umbilicus-rupestris-2026-12-27-1",
+        "pie": "Ombligo de Venus entre el musgo"
+      },
+      {
+        "archivo": "umbilicus-rupestris-2026-12-27-2",
+        "pie": "Hojas redondas sobre una roca con musgo"
       }
     ],
     "curiosidad": "Es pariente de las plantas crasas de jardín. Guarda agua en sus hojas carnosas y en un pequeño tubérculo bajo tierra: en verano la parte aérea se seca y desaparece, y con las primeras lluvias de otoño vuelve a brotar desde la roca."
@@ -107,6 +115,10 @@
     "en_la_finca": "Es la especie arbórea dominante. Las encinas del llano elevado, además, frenan el resplandor de las luces de Córdoba.",
     "fotos": [
       {
+        "archivo": "quercus-ilex-ballota-2026-12-27-1",
+        "pie": "Encina entre rocas y pasto verde"
+      },
+      {
         "archivo": "quercus-ilex",
         "pie": "Encinas en un llano elevado de la finca"
       }
@@ -126,7 +138,7 @@
       12
     ],
     "descripcion": "Gran mamífero omnívoro y de hábitos sobre todo nocturnos. Se revuelca en el barro para refrescarse y librarse de parásitos, y después se frota contra los troncos.",
-    "en_la_finca": "Detectado por sus rastros: una baña (charca de barro donde se revuelca) y un rascadero en un tronco cercano. Será uno de los primeros puntos de fototrampeo.",
+    "en_la_finca": "Detectado por sus rastros: una baña, la charca de barro donde se revuelca, y varios rascaderos en la base de los madroños cercanos, con la corteza gastada y llena de barro. Será uno de los primeros puntos de fototrampeo.",
     "fotos": [
       {
         "archivo": "sus-scrofa-bana",
@@ -135,6 +147,14 @@
       {
         "archivo": "sus-scrofa-rascadero",
         "pie": "Tronco usado como rascadero, con restos de barro"
+      },
+      {
+        "archivo": "sus-scrofa-2026-12-27-1",
+        "pie": "Madroño usado como rascadero: la flecha marca la zona gastada y con barro"
+      },
+      {
+        "archivo": "sus-scrofa-2026-12-27-2",
+        "pie": "Base de un madroño gastada por los jabalíes"
       }
     ],
     "curiosidad": "El jabalí apenas puede sudar, así que se revuelca en el barro para refrescarse. La capa de lodo, además, le protege del sol y de garrapatas y otros parásitos, que se desprenden después cuando se frota contra el rascadero."
@@ -171,7 +191,7 @@
     "cientifico": "Asparagus acutifolius",
     "grupo": "plantas",
     "familia": "Asparagaceae",
-    "identificacion": "probable",
+    "identificacion": "confirmada",
     "deteccion": "foto",
     "primera_observacion": "2026-12-19",
     "meses": [
@@ -187,6 +207,10 @@
       {
         "archivo": "asparagus-acutifolius",
         "pie": "El brote entre el matorral, con las encinas al fondo"
+      },
+      {
+        "archivo": "asparagus-acutifolius-2026-12-27-1",
+        "pie": "Esparraguera triguera en el monte"
       }
     ],
     "curiosidad": "Lo que parecen hojas no lo son: son pequeños tallos modificados (cladodios) que hacen la fotosíntesis. Las hojas verdaderas son unas escamas diminutas, algunas convertidas en espinas."
@@ -216,5 +240,757 @@
       }
     ],
     "curiosidad": "Hasta los hongos tienen parásitos. Tremella aurantia, un hongo gelatinoso de color amarillo anaranjado, vive a costa de Stereum hirsutum: si ves una masa gelatinosa entre sus repisas, probablemente sea él."
+  },
+  {
+    "id": "apis-mellifera",
+    "nombre": "Abeja de la miel",
+    "cientifico": "Apis mellifera",
+    "grupo": "invertebrados",
+    "familia": "Apidae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Abeja de algo más de un centímetro, de cuerpo pardo con bandas más claras en el abdomen y pelo dorado en el tórax. Las obreras transportan el polen en las corbículas, unas cestillas de pelos en las patas traseras.",
+    "en_la_finca": "La vimos el 27 de diciembre a mediodía, con sol, pecoreando en gran número sobre una crucífera amarilla que florecía en los claros de pasto. Llevaban las corbículas cargadas de polen.",
+    "fotos": [
+      {
+        "archivo": "apis-mellifera",
+        "pie": "Abeja con las corbículas de las patas traseras cargadas de polen"
+      },
+      {
+        "archivo": "apis-mellifera-2",
+        "pie": "Abeja pecoreando entre las flores del pasto"
+      }
+    ],
+    "curiosidad": "Las colmenas no hibernan. En invierno las abejas se apiñan en un racimo y hacen vibrar los músculos del vuelo para mantener el centro caliente, y los días templados salen a por polen y agua."
+  },
+  {
+    "id": "rhamnus-alaternus",
+    "nombre": "Aladierno",
+    "cientifico": "Rhamnus alaternus",
+    "grupo": "plantas",
+    "familia": "Rhamnaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto o arbolillo de hoja perenne, con hojas coriáceas, brillantes y de borde ligeramente dentado. Da flores pequeñas y amarillentas a finales de invierno y frutos carnosos que pasan del rojo al negro.",
+    "en_la_finca": "Crece entre el matorral del monte. Algunas hojas y tallos tenían pústulas de color naranja: es la roya Puccinia coronata, que también está en el catálogo.",
+    "fotos": [
+      {
+        "archivo": "rhamnus-alaternus",
+        "pie": "Hojas coriáceas y brillantes de aladierno"
+      },
+      {
+        "archivo": "rhamnus-alaternus-2",
+        "pie": "Ramas de aladierno en el monte"
+      }
+    ],
+    "curiosidad": "También se le llama ladierna. Sus frutos los comen currucas, zorzales y otros pájaros, que después dispersan las semillas por el monte."
+  },
+  {
+    "id": "populus-alba",
+    "nombre": "Álamo blanco",
+    "cientifico": "Populus alba",
+    "grupo": "plantas",
+    "familia": "Salicaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Árbol de hoja caduca, de corteza blanquecina y lisa que se agrieta con la edad. El envés de sus hojas está cubierto de una pelusa blanca que hace brillar el árbol con el viento.",
+    "en_la_finca": "En diciembre estaban ya sin hojas, con los troncos blancos destacando sobre el verde del monte.",
+    "fotos": [
+      {
+        "archivo": "populus-alba",
+        "pie": "Álamos blancos sin hoja en diciembre"
+      },
+      {
+        "archivo": "populus-alba-2",
+        "pie": "Copa del álamo contra el cielo"
+      }
+    ],
+    "curiosidad": "Echa muchos brotes de raíz, así que un grupo de álamos puede ser en realidad un solo individuo con muchos troncos."
+  },
+  {
+    "id": "genista-hirsuta",
+    "nombre": "Aulaga",
+    "cientifico": "Genista hirsuta",
+    "grupo": "plantas",
+    "familia": "Fabaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Mata espinosa y muy ramificada, de hasta un metro, con los tallos cubiertos de pelos. En primavera se llena de flores amarillas con forma de mariposa.",
+    "en_la_finca": "Forma matas redondeadas en los claros del monte. En diciembre está sin flor.",
+    "fotos": [
+      {
+        "archivo": "genista-hirsuta",
+        "pie": "Mata de aulaga en un claro del monte"
+      },
+      {
+        "archivo": "genista-hirsuta-2",
+        "pie": "Aulaga entre el pasto"
+      }
+    ],
+    "curiosidad": "Como otras leguminosas, tiene en las raíces unos nódulos con bacterias que fijan el nitrógeno del aire y enriquecen el suelo."
+  },
+  {
+    "id": "drimia-maritima",
+    "nombre": "Cebolla albarrana",
+    "cientifico": "Drimia maritima",
+    "grupo": "plantas",
+    "familia": "Asparagaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Planta de bulbo enorme, a veces del tamaño de un melón. En otoño saca una roseta de hojas anchas, carnosas y brillantes que se secan con el calor. Florece a finales de verano, antes de que salgan las hojas, con una vara larga de flores blancas.",
+    "en_la_finca": "Sus rosetas verdes destacan en los pastos de la dehesa en pleno invierno.",
+    "fotos": [
+      {
+        "archivo": "drimia-maritima",
+        "pie": "Roseta de hojas anchas y brillantes"
+      },
+      {
+        "archivo": "drimia-maritima-2",
+        "pie": "Cebollas albarranas en el pasto de la dehesa"
+      }
+    ],
+    "curiosidad": "Es muy tóxica y el ganado no la come. Se ha usado durante siglos como raticida."
+  },
+  {
+    "id": "cortinarius-hinnuleus",
+    "nombre": "Cortinario leonado",
+    "cientifico": "Cortinarius hinnuleus",
+    "grupo": "hongos",
+    "familia": "Cortinariaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Seta de sombrero pardo leonado, cónico de joven y luego extendido con un pequeño mamelón. Tiene láminas espaciadas de color ocre a canela y un pie fibroso con restos de la cortina, el velo que protege las láminas en los ejemplares jóvenes.",
+    "en_la_finca": "Un grupo entre la hojarasca de encina. Identificación visual.",
+    "fotos": [
+      {
+        "archivo": "cortinarius-hinnuleus",
+        "pie": "Grupo de cortinarios entre la hojarasca"
+      },
+      {
+        "archivo": "cortinarius-hinnuleus-2",
+        "pie": "Láminas de color canela"
+      },
+      {
+        "archivo": "cortinarius-hinnuleus-3",
+        "pie": "Sombreros pardo leonados"
+      }
+    ],
+    "curiosidad": "Cortinarius es el género de setas con más especies de Europa. Muchas solo se distinguen al microscopio y algunas son mortales."
+  },
+  {
+    "id": "quercus-coccifera",
+    "nombre": "Coscoja",
+    "cientifico": "Quercus coccifera",
+    "grupo": "plantas",
+    "familia": "Fagaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto denso de hojas pequeñas, rígidas, brillantes por las dos caras y con el borde espinoso. La cúpula de sus bellotas está cubierta de escamas punzantes.",
+    "en_la_finca": "Forma parte del matorral del monte.",
+    "fotos": [
+      {
+        "archivo": "quercus-coccifera",
+        "pie": "Hojas espinosas y bellotas de coscoja"
+      },
+      {
+        "archivo": "quercus-coccifera-2",
+        "pie": "Ramas de coscoja"
+      },
+      {
+        "archivo": "quercus-coccifera-3",
+        "pie": "Coscoja en el matorral"
+      }
+    ],
+    "curiosidad": "En ella vive la cochinilla del quermes, con la que antiguamente se teñían las telas de rojo."
+  },
+  {
+    "id": "digitalis-sp",
+    "nombre": "Dedalera",
+    "cientifico": "Digitalis sp.",
+    "grupo": "plantas",
+    "familia": "Plantaginaceae",
+    "identificacion": "genero",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Planta de roseta con hojas grandes, rugosas y vellosas. En primavera saca una vara alta con flores colgantes en forma de dedal.",
+    "en_la_finca": "Encontramos varias rosetas al pie de las rocas y varas secas de la primavera pasada. Cuando florezca podremos saber la especie.",
+    "fotos": [
+      {
+        "archivo": "digitalis-sp",
+        "pie": "Roseta de hojas grandes y rugosas"
+      },
+      {
+        "archivo": "digitalis-sp-2",
+        "pie": "Roseta al pie de las rocas"
+      },
+      {
+        "archivo": "digitalis-sp-3",
+        "pie": "Varas secas de la floración pasada"
+      }
+    ],
+    "curiosidad": "Toda la planta es muy tóxica. De ella se obtuvo la digitalina, un medicamento para el corazón."
+  },
+  {
+    "id": "viburnum-tinus",
+    "nombre": "Durillo",
+    "cientifico": "Viburnum tinus",
+    "grupo": "plantas",
+    "familia": "Viburnaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto de hoja perenne, con hojas ovaladas, enteras y algo brillantes. Florece en invierno con ramilletes de flores blancas o rosadas y da frutos de un azul metálico.",
+    "en_la_finca": "Crece en el monte, entre otros arbustos.",
+    "fotos": [
+      {
+        "archivo": "viburnum-tinus",
+        "pie": "Durillo en el monte"
+      },
+      {
+        "archivo": "viburnum-tinus-2",
+        "pie": "Hojas ovaladas de durillo"
+      }
+    ],
+    "curiosidad": "Es de las pocas plantas que florecen en pleno invierno, así que es una fuente de néctar importante para los insectos en los días templados."
+  },
+  {
+    "id": "arisarum-sp",
+    "nombre": "Frailillos",
+    "cientifico": "Arisarum sp.",
+    "grupo": "plantas",
+    "familia": "Araceae",
+    "identificacion": "genero",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Planta pequeña de hojas en forma de corazón o de flecha, con pecíolos largos. Su flor es una capucha rayada de púrpura que recuerda a la cabeza de un fraile.",
+    "en_la_finca": "Brotaba al pie de las rocas, todavía sin flor.",
+    "fotos": [
+      {
+        "archivo": "arisarum-sp",
+        "pie": "Frailillos al pie de las rocas"
+      },
+      {
+        "archivo": "arisarum-sp-2",
+        "pie": "Hojas en forma de corazón"
+      }
+    ],
+    "curiosidad": "Es pariente del aro y de las calas. En Andalucía hay dos especies muy parecidas que se distinguen por la forma de la capucha."
+  },
+  {
+    "id": "fraxinus-angustifolia",
+    "nombre": "Fresno",
+    "cientifico": "Fraxinus angustifolia",
+    "grupo": "plantas",
+    "familia": "Oleaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Árbol de hoja caduca, con hojas compuestas de varios folíolos estrechos y dentados. Su corteza es gris y se agrieta en cuadros con la edad.",
+    "en_la_finca": "Algunos tienen el tronco grueso y retorcido de los fresnos trasmochos, que se podaban para dar ramón al ganado.",
+    "fotos": [
+      {
+        "archivo": "fraxinus-angustifolia",
+        "pie": "Tronco grueso y retorcido de un fresno viejo"
+      },
+      {
+        "archivo": "fraxinus-angustifolia-2",
+        "pie": "Fresno sin hojas en invierno"
+      },
+      {
+        "archivo": "fraxinus-angustifolia-3",
+        "pie": "Brotes en la base del tronco"
+      }
+    ],
+    "curiosidad": "El ramón de fresno, sus ramas con hoja, ha sido durante siglos un forraje de verano para el ganado cuando se secan los pastos."
+  },
+  {
+    "id": "astragalus-lusitanicus",
+    "nombre": "Garbancillo",
+    "cientifico": "Astragalus lusitanicus",
+    "grupo": "plantas",
+    "familia": "Fabaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Mata de hojas grandes compuestas por muchos folíolos ovalados. A finales de invierno da racimos de flores blancas, y sus frutos son legumbres hinchadas.",
+    "en_la_finca": "Crece entre las rocas del monte.",
+    "fotos": [
+      {
+        "archivo": "astragalus-lusitanicus",
+        "pie": "Hojas compuestas de garbancillo"
+      },
+      {
+        "archivo": "astragalus-lusitanicus-2",
+        "pie": "Garbancillo entre las rocas"
+      }
+    ],
+    "curiosidad": "Es muy tóxico para el ganado. Vive sobre todo en el suroeste de la península Ibérica y el norte de África."
+  },
+  {
+    "id": "hedera-helix",
+    "nombre": "Hiedra",
+    "cientifico": "Hedera helix",
+    "grupo": "plantas",
+    "familia": "Araliaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Trepadora de hoja perenne que se sujeta con raíces adventicias. Tiene hojas brillantes, lobuladas en los tallos jóvenes y enteras en los que florecen.",
+    "en_la_finca": "Cubre troncos y rocas en las zonas más umbrías, y algún árbol entero.",
+    "fotos": [
+      {
+        "archivo": "hedera-helix",
+        "pie": "Hojas brillantes de hiedra"
+      },
+      {
+        "archivo": "hedera-helix-2",
+        "pie": "Hiedra cubriendo un árbol entero"
+      }
+    ],
+    "curiosidad": "Florece en otoño y madura sus frutos a finales de invierno, cuando escasea el alimento. Es una despensa clave para insectos y aves."
+  },
+  {
+    "id": "messor-sp",
+    "nombre": "Hormiga granívora",
+    "cientifico": "Messor sp.",
+    "grupo": "invertebrados",
+    "familia": "Formicidae",
+    "identificacion": "genero",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Hormigas negras o pardo rojizas que se alimentan de semillas. Las obreras más grandes tienen una cabeza enorme con la que parten los granos.",
+    "en_la_finca": "Encontramos varios hormigueros en el pasto, con la entrada rodeada de un cráter de tierra y cascarillas de semillas.",
+    "fotos": [
+      {
+        "archivo": "messor-sp",
+        "pie": "Hormigueros con cráteres de tierra y cascarillas de semillas"
+      }
+    ],
+    "curiosidad": "Guardan las semillas en graneros bajo tierra y pueden mover miles al día, así que influyen en qué plantas crecen en el pasto."
+  },
+  {
+    "id": "cistus-albidus",
+    "nombre": "Jara blanca",
+    "cientifico": "Cistus albidus",
+    "grupo": "plantas",
+    "familia": "Cistaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Mata de hojas blanquecinas y aterciopeladas, sin rabillo. Tiene flores grandes de color rosa, con el centro amarillo y los pétalos arrugados.",
+    "en_la_finca": "Tenía alguna flor abierta en pleno diciembre.",
+    "fotos": [
+      {
+        "archivo": "cistus-albidus",
+        "pie": "Jara blanca con una flor rosa abierta en diciembre"
+      }
+    ],
+    "curiosidad": "Cada flor dura solo un día, pero la mata abre flores nuevas cada mañana durante semanas."
+  },
+  {
+    "id": "cistus-ladanifer",
+    "nombre": "Jara pringosa",
+    "cientifico": "Cistus ladanifer",
+    "grupo": "plantas",
+    "familia": "Cistaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto de hojas estrechas, oscuras y pegajosas por la resina, llamada ládano, que huele intensamente con el calor. Sus flores son grandes y blancas, a menudo con una mancha púrpura en la base de cada pétalo.",
+    "en_la_finca": "Forma manchas en las laderas del monte.",
+    "fotos": [
+      {
+        "archivo": "cistus-ladanifer",
+        "pie": "Jara pringosa en la ladera"
+      }
+    ],
+    "curiosidad": "El ládano se usa en perfumería. La jara coloniza rápido el suelo tras los incendios o cuando se abandona el pasto."
+  },
+  {
+    "id": "laccaria-laccata",
+    "nombre": "Lacaria lacada",
+    "cientifico": "Laccaria laccata",
+    "grupo": "hongos",
+    "familia": "Hydnangiaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Seta pequeña de color anaranjado a rosado, con láminas gruesas y espaciadas del mismo tono y pie fibroso.",
+    "en_la_finca": "Un grupo entre la hojarasca. Identificación visual.",
+    "fotos": [
+      {
+        "archivo": "laccaria-laccata",
+        "pie": "Lacarias anaranjadas entre la hojarasca"
+      },
+      {
+        "archivo": "laccaria-laccata-2",
+        "pie": "Grupo de lacarias"
+      },
+      {
+        "archivo": "laccaria-laccata-3",
+        "pie": "Otro grupo"
+      }
+    ],
+    "curiosidad": "Cambia mucho de color con la humedad: empapada es anaranjada y al secarse se vuelve casi crema. En inglés la llaman «la engañosa»."
+  },
+  {
+    "id": "arbutus-unedo",
+    "nombre": "Madroño",
+    "cientifico": "Arbutus unedo",
+    "grupo": "plantas",
+    "familia": "Ericaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto o arbolillo de hoja perenne, con hojas dentadas y brillantes y corteza rojiza que se desprende en tiras. En otoño florece y fructifica a la vez: flores blancas en forma de campanilla y frutos redondos y rugosos que pasan del amarillo al rojo.",
+    "en_la_finca": "Hay madroños grandes en el monte, con fruto maduro en diciembre. Algunos, junto a la baña, tienen la base del tronco gastada y llena de barro: son rascaderos de jabalí.",
+    "fotos": [
+      {
+        "archivo": "arbutus-unedo",
+        "pie": "Madroños maduros en diciembre"
+      },
+      {
+        "archivo": "arbutus-unedo-2",
+        "pie": "Ramas con frutos"
+      },
+      {
+        "archivo": "arbutus-unedo-3",
+        "pie": "Un madroño grande en el monte"
+      }
+    ],
+    "curiosidad": "Su fruto tarda casi un año en madurar, por eso en otoño conviven en la misma rama las flores nuevas y los madroños del año anterior."
+  },
+  {
+    "id": "calendula-arvensis",
+    "nombre": "Maravilla silvestre",
+    "cientifico": "Calendula arvensis",
+    "grupo": "plantas",
+    "familia": "Asteraceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Hierba anual de hojas alargadas y algo pegajosas, con capítulos de flores amarillas o anaranjadas. Florece casi todo el año.",
+    "en_la_finca": "Estaba en flor en los pastos el 27 de diciembre.",
+    "fotos": [
+      {
+        "archivo": "calendula-arvensis",
+        "pie": "Flor de maravilla silvestre"
+      },
+      {
+        "archivo": "calendula-arvensis-2",
+        "pie": "Maravillas en el pasto"
+      }
+    ],
+    "curiosidad": "Sus flores se abren con el sol y se cierran al atardecer o cuando se nubla."
+  },
+  {
+    "id": "sarcophaga-sp",
+    "nombre": "Mosca de la carne",
+    "cientifico": "Sarcophaga sp.",
+    "grupo": "invertebrados",
+    "familia": "Sarcophagidae",
+    "identificacion": "genero",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Mosca grande y gris, con tres bandas negras en el tórax y el abdomen ajedrezado de gris y negro, un dibujo que cambia según la luz. Tiene los ojos rojizos.",
+    "en_la_finca": "La fotografiamos posada al sol sobre una naranja. Por el dibujo podría ser Sarcophaga argyrostoma, pero las especies del género solo se separan con lupa.",
+    "fotos": [
+      {
+        "archivo": "sarcophaga-sp",
+        "pie": "Tórax con bandas negras y abdomen ajedrezado"
+      },
+      {
+        "archivo": "sarcophaga-sp-2",
+        "pie": "Posada al sol sobre una naranja"
+      }
+    ],
+    "curiosidad": "No pone huevos: las hembras depositan larvas vivas directamente sobre la carroña. Por eso son de las primeras en llegar a un animal muerto y se usan en entomología forense."
+  },
+  {
+    "id": "urtica-sp",
+    "nombre": "Ortiga",
+    "cientifico": "Urtica sp.",
+    "grupo": "plantas",
+    "familia": "Urticaceae",
+    "identificacion": "genero",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Hierba de hojas opuestas y dentadas, cubiertas de pelos urticantes que pican al rozarlos.",
+    "en_la_finca": "Forma pequeños rodales entre la hierba.",
+    "fotos": [
+      {
+        "archivo": "urtica-sp",
+        "pie": "Hojas dentadas de ortiga"
+      },
+      {
+        "archivo": "urtica-sp-2",
+        "pie": "Ortigas entre la hierba"
+      }
+    ],
+    "curiosidad": "Cada pelo es una ampolla con la punta de vidrio que se rompe al tocarla y suelta sustancias irritantes. Es el alimento de las orugas de mariposas como la vanesa atalanta."
+  },
+  {
+    "id": "quercus-faginea",
+    "nombre": "Quejigo",
+    "cientifico": "Quercus faginea",
+    "grupo": "plantas",
+    "familia": "Fagaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Roble de hojas dentadas, con el envés grisáceo, que se secan en otoño pero en buena parte siguen en el árbol hasta la primavera. Su corteza es gris y agrietada.",
+    "en_la_finca": "En diciembre los quejigos se distinguen desde lejos entre las encinas por el tono amarillo y ocre de sus hojas.",
+    "fotos": [
+      {
+        "archivo": "quercus-faginea",
+        "pie": "Quejigo con las hojas secas en diciembre"
+      },
+      {
+        "archivo": "quercus-faginea-2",
+        "pie": "Copa de quejigo"
+      },
+      {
+        "archivo": "quercus-faginea-3",
+        "pie": "Hojas amarillas y ocres"
+      }
+    ],
+    "curiosidad": "Es el árbol de las agallas, unas bolas que fabrica cuando una avispilla pone en él sus huevos. Lo contamos en el diario."
+  },
+  {
+    "id": "rosa-sp",
+    "nombre": "Rosal silvestre",
+    "cientifico": "Rosa sp.",
+    "grupo": "plantas",
+    "familia": "Rosaceae",
+    "identificacion": "genero",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto de tallos arqueados con aguijones curvos, hojas compuestas de folíolos dentados y flores de cinco pétalos, rosadas o blancas, en primavera. Sus frutos son los escaramujos.",
+    "en_la_finca": "En diciembre tenía las hojas amarillas.",
+    "fotos": [
+      {
+        "archivo": "rosa-sp",
+        "pie": "Rosal silvestre con las hojas amarillas"
+      },
+      {
+        "archivo": "rosa-sp-2",
+        "pie": "Tallo con aguijones curvos"
+      }
+    ],
+    "curiosidad": "Los escaramujos tienen mucha vitamina C y aguantan en la planta buena parte del invierno, cuando los aprovechan los pájaros."
+  },
+  {
+    "id": "puccinia-coronata",
+    "nombre": "Roya coronada",
+    "cientifico": "Puccinia coronata",
+    "grupo": "hongos",
+    "familia": "Pucciniaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Hongo parásito que forma pústulas granulosas de color naranja vivo en hojas y tallos.",
+    "en_la_finca": "La encontramos sobre el aladierno. Identificación visual.",
+    "fotos": [
+      {
+        "archivo": "puccinia-coronata",
+        "pie": "Pústulas naranjas de roya sobre el aladierno"
+      },
+      {
+        "archivo": "puccinia-coronata-2",
+        "pie": "Ramas de aladierno con roya"
+      }
+    ],
+    "curiosidad": "Necesita dos plantas para completar su ciclo: una fase la pasa en el aladierno y otras arbustos parecidos, y otra en gramíneas como la avena, donde causa la roya coronada de los cereales."
+  },
+  {
+    "id": "tricholoma-sulphureum",
+    "nombre": "Tricoloma azufrado",
+    "cientifico": "Tricholoma sulphureum",
+    "grupo": "hongos",
+    "familia": "Tricholomataceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Seta de color amarillo azufre de arriba abajo, con láminas gruesas y espaciadas. Tiene un olor fuerte y desagradable, como a gas.",
+    "en_la_finca": "Ejemplares sueltos entre la hojarasca y el musgo. Identificación visual.",
+    "fotos": [
+      {
+        "archivo": "tricholoma-sulphureum",
+        "pie": "Tricoloma azufrado entre la hojarasca y el musgo"
+      },
+      {
+        "archivo": "tricholoma-sulphureum-2",
+        "pie": "Vista lateral"
+      },
+      {
+        "archivo": "tricholoma-sulphureum-3",
+        "pie": "Otro ejemplar"
+      }
+    ],
+    "curiosidad": "No es comestible. Se confunde con la seta de los caballeros (Tricholoma equestre), que tiene las láminas más apretadas, no huele a gas y hoy tampoco se considera segura."
+  },
+  {
+    "id": "tubaria-furfuracea",
+    "nombre": "Tubaria",
+    "cientifico": "Tubaria furfuracea",
+    "grupo": "hongos",
+    "familia": "Tubariaceae",
+    "identificacion": "probable",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Seta pequeña de color canela, con el borde del sombrero estriado y salpicado de restos blancos del velo, láminas del mismo tono y pie fino.",
+    "en_la_finca": "Un grupo entre las piedras y restos de madera. Identificación visual.",
+    "fotos": [
+      {
+        "archivo": "tubaria-furfuracea",
+        "pie": "Grupo de tubarias entre las piedras"
+      },
+      {
+        "archivo": "tubaria-furfuracea-2",
+        "pie": "Láminas de color canela"
+      },
+      {
+        "archivo": "tubaria-furfuracea-3",
+        "pie": "Otro grupo"
+      }
+    ],
+    "curiosidad": "Es de las pocas setas que salen en pleno invierno, incluso después de las heladas."
+  },
+  {
+    "id": "rubus-ulmifolius",
+    "nombre": "Zarzamora",
+    "cientifico": "Rubus ulmifolius",
+    "grupo": "plantas",
+    "familia": "Rosaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Arbusto de tallos largos y arqueados, armados de aguijones, con hojas de tres a cinco folíolos, verdes por encima y blanquecinos por debajo. Sus moras maduran a finales de verano.",
+    "en_la_finca": "Forma zarzales en los bordes del monte.",
+    "fotos": [
+      {
+        "archivo": "rubus-ulmifolius",
+        "pie": "Hojas de zarzamora"
+      },
+      {
+        "archivo": "rubus-ulmifolius-2",
+        "pie": "Zarzal"
+      }
+    ],
+    "curiosidad": "Los zarzales son refugio para muchos animales: conejos, pájaros que anidan dentro y polinizadores que aprovechan sus flores."
+  },
+  {
+    "id": "smilax-aspera",
+    "nombre": "Zarzaparrilla",
+    "cientifico": "Smilax aspera",
+    "grupo": "plantas",
+    "familia": "Smilacaceae",
+    "identificacion": "confirmada",
+    "deteccion": "foto",
+    "primera_observacion": "2026-12-27",
+    "meses": [
+      12
+    ],
+    "descripcion": "Trepadora de tallos espinosos y hojas brillantes en forma de corazón o de flecha, a menudo con manchas claras. Se sujeta con zarcillos y da racimos de bayas rojas.",
+    "en_la_finca": "Trepa por los arbustos del monte.",
+    "fotos": [
+      {
+        "archivo": "smilax-aspera",
+        "pie": "Hojas en forma de corazón de zarzaparrilla"
+      },
+      {
+        "archivo": "smilax-aspera-2",
+        "pie": "Zarzaparrilla trepando por el matorral"
+      }
+    ],
+    "curiosidad": "Sus bayas maduran en otoño e invierno y son alimento de muchas aves."
   }
 ]
