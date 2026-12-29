@@ -178,9 +178,14 @@
         ]
       }
     ],
-    "nota": "Es una instalación en servicio: solo se ve desde fuera.",
+    "nota": "Es una instalación en servicio y está vallada: solo se ve desde fuera.",
     "fuentes": "Aguas de Córdoba (EMPROACSA); SINAC, Ministerio de Sanidad.",
-    "fotos": [],
+    "fotos": [
+      {
+        "archivo": "depositos-de-agua-01",
+        "pie": "Los tres depósitos, vistos desde fuera del recinto"
+      }
+    ],
     "publicado": false
   },
   {
