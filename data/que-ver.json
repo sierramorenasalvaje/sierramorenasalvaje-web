@@ -703,12 +703,13 @@
     "acceso": "libre",
     "lugar": "",
     "maps": "https://maps.app.goo.gl/3m2SjjjLXW9Kp2KTA",
-    "resumen": "Un punto alto junto a los depósitos del pueblo, desde el que se ve muy bien Villaviciosa.",
+    "resumen": "Un punto alto junto a los depósitos del pueblo, con Villaviciosa entera a tus pies. Al atardecer es espectacular.",
     "secciones": [
       {
         "titulo": "Por qué subir",
         "texto": [
-          "Por las vistas. Los depósitos están en alto, y desde sus alrededores se contempla muy bien el pueblo."
+          "Por las vistas. Los depósitos están en alto, y desde sus alrededores se contempla todo el pueblo, con sus tejados rojos y sus casas blancas encajadas entre los cerros de la sierra.",
+          "El mejor momento es el atardecer: el sol se esconde detrás de los cerros, el cielo se tiñe de naranja y, en los días claros, se distinguen al fondo las sierras más lejanas."
         ]
       },
       {
@@ -721,6 +722,10 @@
     "nota": "El recinto de los depósitos está vallado y no se puede entrar. Las vistas se disfrutan desde fuera.",
     "fuentes": "Aguas de Córdoba (EMPROACSA); SINAC, Ministerio de Sanidad.",
     "fotos": [
+      {
+        "archivo": "depositos-de-agua-02",
+        "pie": "Villaviciosa al atardecer, vista desde los depósitos"
+      },
       {
         "archivo": "depositos-de-agua-01",
         "pie": "Los tres depósitos, vistos desde fuera del recinto"
