@@ -301,9 +301,14 @@
         ]
       }
     ],
-    "nota": "Es un lugar de duelo y de memoria. Te pedimos que lo visites con respeto.",
+    "nota": "Es un lugar de duelo y de memoria. Te pedimos que lo visites con respeto, dentro del horario de apertura del cementerio.",
     "fuentes": "J. A. Jiménez Cubero, Censo y mapa de fosas de la guerrilla antifranquista en Andalucía (2018 y 2024); Desaparición Forzada de Andalucía; RTVE, Mapa de Fosas.",
-    "fotos": [],
+    "fotos": [
+      {
+        "archivo": "fosas-del-cementerio-01",
+        "pie": "Entrada del Cementerio de San José, construido en 1923"
+      }
+    ],
     "publicado": false
   },
   {
