@@ -281,17 +281,17 @@
   },
   {
     "id": "parque-periurbano",
-    "nombre": "Parque periurbano Los Posteros",
+    "nombre": "Parque periurbano",
     "categoria": "parque",
     "acceso": "libre",
     "lugar": "A las afueras del pueblo",
     "maps": "https://maps.app.goo.gl/QXMWREoah1jJ387Z7",
-    "resumen": "Un área recreativa en pleno monte, con mesas a la sombra de pinos, encinas y alcornoques, y una zona de juegos para los niños.",
+    "resumen": "Un área recreativa pública en pleno monte, con mesas a la sombra de pinos, encinas y alcornoques, y una zona de juegos para los niños.",
     "secciones": [
       {
         "titulo": "Cómo es",
         "texto": [
-          "Es un merendero en el monte, a un paso del pueblo. Los pinos piñoneros dan sombra a las mesas de madera, y entre ellos crecen encinas y alcornoques. Algunos alcornoques muestran el tronco rojizo de haber sido descorchados, como manda la tradición de un pueblo al que llaman de los «corchuos».",
+          "Es un merendero público en el monte, a un paso del pueblo, al que todo el mundo en Villaviciosa conoce como el parque periurbano. Los pinos piñoneros dan sombra a las mesas de madera, y entre ellos crecen encinas y alcornoques. Algunos alcornoques muestran el tronco rojizo de haber sido descorchados, como manda la tradición de un pueblo al que llaman de los «corchuos».",
           "Unas grandes piedras de la sierra marcan el aparcamiento y separan los paseos de las zonas de mesas. Al fondo, la ladera de matorral y rocas sube hacia el monte."
         ]
       },
@@ -303,7 +303,7 @@
       }
     ],
     "nota": "Los coches se quedan fuera de la barrera. Llévate tu basura de vuelta y no enciendas fuego: estás en pleno monte.",
-    "fuentes": "Cartel del Ayuntamiento de Villaviciosa de Córdoba a la entrada; visita y fotografías de Era Grande – Sierra Morena Salvaje (diciembre de 2026).",
+    "fuentes": "Visita y fotografías de Era Grande – Sierra Morena Salvaje (diciembre de 2026).",
     "fotos": [
       {
         "archivo": "parque-periurbano-01",
