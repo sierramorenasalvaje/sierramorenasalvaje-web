@@ -79,19 +79,32 @@
       {
         "titulo": "Cómo es",
         "texto": [
-          "Está más abajo que el Charco del Pilar. Es un pilón corrido de hormigón, dividido en tres compartimentos, con remate de baldosa de barro y un camino de acceso adoquinado."
+          "Está más abajo que el Charco del Pilar. Es un pilón largo y corrido, de hormigón, dividido en tramos y rematado con ladrillo visto, delante de una explanada empedrada."
         ]
       },
       {
         "titulo": "Hoy",
         "texto": [
-          "Está seco. Al perder su función de abrevadero, el espacio se ha reformado y se han colocado asientos para quienes pasean por la zona. Junto a él hay una placa ilustrada de la artista Clara Gómez Campos."
+          "Está seco. Al perder su función de abrevadero se reformó: unos tramos conservan la pila y otros se han convertido en bancos, para descanso de quienes pasean por la zona. En un extremo tiene una placa ilustrada de la artista Clara Gómez Campos."
         ]
       }
     ],
     "nota": "",
     "fuentes": "",
-    "fotos": [],
+    "fotos": [
+      {
+        "archivo": "abrevadero-de-la-verbena-01",
+        "pie": "El abrevadero, con el pinar al fondo"
+      },
+      {
+        "archivo": "abrevadero-de-la-verbena-02",
+        "pie": "Los antiguos pilones, convertidos en asientos de ladrillo"
+      },
+      {
+        "archivo": "abrevadero-de-la-verbena-03",
+        "pie": "Placa ilustrada de la artista Clara Gómez Campos"
+      }
+    ],
     "publicado": false
   },
   {
