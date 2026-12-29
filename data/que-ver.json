@@ -407,7 +407,7 @@
     "categoria": "historia",
     "acceso": "libre",
     "lugar": "Casco urbano",
-    "maps": "",
+    "maps": "https://maps.app.goo.gl/SqcZzYnJEVot6TgS8",
     "resumen": "Un rincón del pueblo que recrea cómo se vivía antes en Villaviciosa, entre casas encaladas y calles empedradas.",
     "secciones": [
       {
@@ -423,9 +423,9 @@
     "publicado": false,
     "pendiente": [
       "Fotos propias (la de referencia no es nuestra y no se puede publicar)",
-      "Dirección exacta y punto en Maps",
       "Si se visita por dentro: horario, quién abre (Ayuntamiento, asociación) y si es gratis",
-      "Qué objetos y estancias tiene; desde cuándo existe y quién lo montó"
+      "Qué objetos y estancias tiene; desde cuándo existe y quién lo montó",
+      "Dirección exacta (calle) para el campo «lugar»"
     ]
   },
   {
