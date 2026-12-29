@@ -43,6 +43,12 @@
     "resumen": "Aquí se lavaba la ropa a mano y se compartían las noticias, las penas y las risas del pueblo.",
     "secciones": [
       {
+        "titulo": "Cómo es",
+        "texto": [
+          "El agua sale de un caño y baja por un canal de piedra hasta tres pilas seguidas, separadas por muretes de ladrillo. A los lados siguen en su sitio las piedras inclinadas sobre las que se restregaba la ropa."
+        ]
+      },
+      {
         "titulo": "Su historia",
         "texto": [
           "Durante generaciones, este lavadero y la fuente que lo acompaña fueron un punto de encuentro esencial para los vecinos, antes de que llegara el agua corriente a las casas.",
@@ -62,9 +68,22 @@
         ]
       }
     ],
-    "nota": "",
+    "nota": "Es agua de manantial y no hemos comprobado si es potable. No te recomendamos beberla.",
     "fuentes": "Catálogo de Manantiales y Fuentes de Andalucía.",
-    "fotos": [],
+    "fotos": [
+      {
+        "archivo": "lavadero-charco-del-pilar-01",
+        "pie": "Las tres pilas, con las piedras inclinadas donde se restregaba la ropa"
+      },
+      {
+        "archivo": "lavadero-charco-del-pilar-02",
+        "pie": "El canal que lleva el agua desde el caño hasta las pilas"
+      },
+      {
+        "archivo": "lavadero-charco-del-pilar-03",
+        "pie": "El lavadero visto desde abajo, con la fuente al fondo"
+      }
+    ],
     "publicado": false
   },
   {
