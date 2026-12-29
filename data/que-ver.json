@@ -845,36 +845,71 @@
   },
   {
     "id": "ermita-virgen-de-villaviciosa",
-    "nombre": "Ermita de Nuestra Señora de Villaviciosa",
+    "nombre": "Santuario de Nuestra Señora de Villaviciosa",
     "categoria": "historia",
     "acceso": "libre",
-    "lugar": "Casco urbano",
+    "lugar": "Plaza de Andalucía",
     "maps": "",
-    "resumen": "La ermita de la Virgen que dio nombre y origen al pueblo, levantada en el siglo XVIII y renovada en 1992.",
+    "resumen": "La ermita de la Virgen que dio nombre y origen al pueblo, con su leyenda contada en azulejos a la entrada.",
     "secciones": [
       {
-        "titulo": "Su historia",
+        "titulo": "Cómo es",
         "texto": [
-          "El pueblo nació en el siglo XVI alrededor de una primera ermita dedicada a la Virgen de Villaviciosa, construida hacia 1530 donde hoy está la parroquia de San José. Cuando el obispado y el cabildo de Córdoba se intercambiaron los solares en el último tercio del siglo XVIII, el cabildo construyó la ermita actual. Más tarde se le añadieron construcciones en los muros laterales que llegaron a usarse como cárcel.",
-          "La tradición cuenta que fue un pastor quien trajo la imagen de la Virgen desde Portugal."
+          "Es un templo pequeño, encalado y con las molduras pintadas de amarillo albero. Lo corona una espadaña de tres cuerpos con tres campanas, rematada por una cruz y una veleta. Sobre la puerta, en una hornacina, un azulejo de la Virgen preside la fachada.",
+          "Se entra por una escalinata de granito, rodeada por un pequeño atrio con paneles de cerámica pintada."
         ]
       },
       {
-        "titulo": "Hoy",
+        "titulo": "Su historia",
         "texto": [
-          "Se renovó en 1992."
+          "El pueblo nació en el siglo XVI alrededor de una primera ermita dedicada a la Virgen de Villaviciosa, construida hacia 1530 donde hoy está la parroquia de San José. Cuando el obispado y el cabildo de Córdoba se intercambiaron los solares en el último tercio del siglo XVIII, el cabildo construyó la ermita actual. Más tarde se le añadieron construcciones en los muros laterales que llegaron a usarse como cárcel. Se renovó en 1992."
+        ]
+      },
+      {
+        "titulo": "La leyenda, en azulejos",
+        "texto": [
+          "Los paneles del atrio, pintados por M. Torrico en 1997, cuentan en imágenes y versos la leyenda que explica el nombre del pueblo. La imagen de la Virgen apareció entre las cepas de una viña en Vila Viçosa, en Portugal. Un vaquero llamado Hernando, al verla sola en su ermita, se la llevó en su zurrón y la dejó en el hueco de una encina, en el paraje de las Gamonosas. Los portugueses lo persiguieron, lo apresaron junto a la encina y se lo llevaron encadenado a Portugal.",
+          "Los paneles siguientes cuentan cómo termina la historia. Te dejamos descubrirlo allí, siguiendo los azulejos uno a uno.",
+          "La encina con la Virgen en su hueco aparece también en el escudo de la Hermandad, junto a la puerta."
         ]
       }
     ],
     "nota": "",
-    "fuentes": "Ayuntamiento de Villaviciosa de Córdoba, «Qué visitar»; Diputación de Córdoba, «Imágenes del Valle del Guadiato y Alto Guadalquivir» (2010).",
-    "fotos": [],
-    "publicado": false,
+    "fuentes": "Ayuntamiento de Villaviciosa de Córdoba, «Qué visitar»; Diputación de Córdoba, «Imágenes del Valle del Guadiato y Alto Guadalquivir» (2010); paneles cerámicos del atrio (M. Torrico, 1997).",
+    "fotos": [
+      {
+        "archivo": "ermita-virgen-de-villaviciosa-01",
+        "pie": "La fachada del santuario, en la plaza de Andalucía"
+      },
+      {
+        "archivo": "ermita-virgen-de-villaviciosa-02",
+        "pie": "La espadaña de tres campanas y el muro lateral"
+      },
+      {
+        "archivo": "ermita-virgen-de-villaviciosa-03",
+        "pie": "La entrada, con los paneles de azulejos que rodean la escalinata"
+      },
+      {
+        "archivo": "ermita-virgen-de-villaviciosa-04",
+        "pie": "La leyenda, 1: la Virgen aparece entre las cepas de una viña en Vila Viçosa"
+      },
+      {
+        "archivo": "ermita-virgen-de-villaviciosa-05",
+        "pie": "La leyenda, 2: el vaquero Hernando la deja en el hueco de una encina"
+      },
+      {
+        "archivo": "ermita-virgen-de-villaviciosa-06",
+        "pie": "La leyenda, 3: los portugueses apresan a Hernando junto a la encina"
+      },
+      {
+        "archivo": "ermita-virgen-de-villaviciosa-07",
+        "pie": "Escudo de la Hermandad, con la Virgen en la encina"
+      }
+    ],
+    "publicado": true,
     "pendiente": [
-      "Fotos de la fachada y del interior",
-      "Dirección exacta y punto en Maps",
-      "Horario o cuándo se abre (fiestas de la Virgen)",
-      "Comprobar la leyenda del pastor y la Virgen de Portugal con alguna fuente local"
+      "Punto en Maps",
+      "Horario de apertura"
     ]
   },
   {
