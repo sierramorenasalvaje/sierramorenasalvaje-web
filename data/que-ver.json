@@ -84,7 +84,7 @@
         "pie": "El lavadero visto desde abajo, con la fuente al fondo"
       }
     ],
-    "publicado": false
+    "publicado": true
   },
   {
     "id": "abrevadero-de-la-verbena",
@@ -124,7 +124,7 @@
         "pie": "Placa ilustrada de la artista Clara Gómez Campos"
       }
     ],
-    "publicado": false
+    "publicado": true
   },
   {
     "id": "fuente-de-tapon",
@@ -175,7 +175,7 @@
         "pie": "El agua que rebosa, camino del arroyo"
       }
     ],
-    "publicado": false
+    "publicado": true
   },
   {
     "id": "fuente-de-la-escalera",
@@ -227,7 +227,7 @@
         "pie": "Placa ilustrada de la artista Clara Gómez Campos"
       }
     ],
-    "publicado": false
+    "publicado": true
   },
   {
     "id": "lavadero-de-piedra-blanquilla",
@@ -282,7 +282,7 @@
         "pie": "Placa ilustrada de la artista Clara Gómez Campos"
       }
     ],
-    "publicado": false
+    "publicado": true
   },
   {
     "id": "edificio-de-la-tercia",
@@ -320,7 +320,7 @@
         "pie": "Panel del Plan Turístico Sierra Morena, en español e inglés"
       }
     ],
-    "publicado": false
+    "publicado": true
   },
   {
     "id": "molino-de-la-tolva",
@@ -434,7 +434,7 @@
         "pie": "Otra vista del mismo lugar. No consta que estas cruces correspondan a las víctimas"
       }
     ],
-    "publicado": false
+    "publicado": true
   },
   {
     "id": "mirador-puerto-de-las-estrellas",
@@ -497,7 +497,7 @@
         "pie": "Cartel de entrada"
       }
     ],
-    "publicado": false
+    "publicado": true
   },
   {
     "id": "depositos-de-agua",
@@ -529,7 +529,7 @@
         "pie": "Los tres depósitos, vistos desde fuera del recinto"
       }
     ],
-    "publicado": false
+    "publicado": true
   },
   {
     "id": "embalse-de-puente-nuevo",
@@ -627,6 +627,6 @@
         "pie": "El panel, con el mapa del recorrido"
       }
     ],
-    "publicado": false
+    "publicado": true
   }
 ]
