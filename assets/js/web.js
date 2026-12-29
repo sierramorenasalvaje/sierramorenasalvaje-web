@@ -56,6 +56,7 @@ document.addEventListener("DOMContentLoaded", () => {
   iniciarFormulario();
   if ($("#ultimas-entradas")) ultimasEntradas();
   if ($("#muestra-especies")) muestraEspecies();
+  else if ($("#total-especies")) datos("especies").then(e => { $("#total-especies").textContent = e.length; });
   if ($("#diario")) paginaDiario();
   if ($("#catalogo")) paginaCatalogo();
   if ($("#dudas")) paginaDudas();

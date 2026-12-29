@@ -304,3 +304,9 @@ dialog.ficha::backdrop { background: rgba(18,28,17,.78); }
 @media (max-width: 520px) { .dos-campos { grid-template-columns: 1fr; } }
 .tarjeta .imagen.ancha { aspect-ratio: 3 / 2; }
 .etiqueta.acceso-temporada { background: #e6e0c4; color: #4f4a1c; }
+/* Página del proyecto: fases */
+.fases { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.6rem; max-width: 46rem; }
+.fases li { border-left: 3px solid var(--corcho); padding: .2rem 0 .2rem 1.4rem; }
+.fases h3 { margin: .45rem 0 .35rem; }
+.fases p { color: var(--tinta-suave); margin: 0; }
+.seccion-noche .boton-primario, .seccion-noche .boton-primario:hover { color: var(--nogal); }
