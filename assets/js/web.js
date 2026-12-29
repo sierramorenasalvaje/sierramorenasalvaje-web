@@ -419,14 +419,15 @@ function tarjetaAlojamiento(a) {
 }
 
 /* Conoce Villaviciosa: qué ver (solo se publican los lugares con "publicado": true) */
-const CATEGORIAS_LUGAR = { agua: "Fuentes y agua", historia: "Historia", memoria: "Memoria histórica", cielo: "Cielo y paisaje", ruta: "Ruta" };
-const ACCESO_LUGAR = { libre: "Acceso libre", exterior: "Solo por fuera", privado: "Finca privada, sin acceso", pie: "Solo a pie" };
+const CATEGORIAS_LUGAR = { agua: "Fuentes y agua", historia: "Historia", memoria: "Memoria histórica", cielo: "Cielo y paisaje", naturaleza: "Naturaleza", ruta: "Ruta" };
+const ACCESO_LUGAR = { libre: "Acceso libre", exterior: "Solo por fuera", privado: "Finca privada, sin acceso", pie: "Solo a pie", temporada: "De temporada" };
 const ICONOS_LUGAR = {
   agua: '<path d="M12 3.5c3.4 4 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.1-6 5.5-10z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/>',
   historia: '<path d="M4 20V8h3v2h3V8h4v2h3V8h3v12z"/><path d="M10 20v-4a2 2 0 0 1 4 0v4"/>',
   memoria: '<path d="M12 21V9"/><path d="M12 9c-3 0-5-2-5-5 3 0 5 2 5 5zM12 13c3 0 5-2 5-5-3 0-5 2-5 5z"/>',
   ruta: '<path d="M6 20c6 0 12-2 12-5s-10-2-10-6 5-5 8-5"/><circle cx="6" cy="20" r="1"/>',
-  cielo: '<path d="M3 19l6-9 4 6 2-3 6 6z"/><path d="M17 4v4M15 6h4"/>'
+  cielo: '<path d="M3 19l6-9 4 6 2-3 6 6z"/><path d="M17 4v4M15 6h4"/>',
+  naturaleza: '<path d="M4 11a8 8 0 0 1 16 0z"/><path d="M10 11v7a2 2 0 0 0 4 0v-7"/>'
 };
 const iconoLugar = c => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONOS_LUGAR[c] || ""}</svg>`;
 
@@ -499,7 +500,7 @@ function abrirLugar(l) {
         ${l.nota ? `<div class="sabias"><p style="margin:0">${esc(l.nota)}</p></div>` : ""}
         ${l.datos ? `<dl>${l.datos.map(([t, v]) => `<dt>${esc(t)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""}
         ${l.secciones.map(s => `<h3>${esc(s.titulo)}</h3>${s.texto.map(t => `<p>${esc(t)}</p>`).join("")}`).join("")}
-        <div class="acciones" style="margin-top:1.2rem"><a class="boton boton-oscuro boton-peq" href="${esc(l.maps)}" target="_blank" rel="noopener">${l.acceso === "privado" ? "Ver en Google Maps" : "Cómo llegar"}</a></div>
+        <div class="acciones" style="margin-top:1.2rem">${l.maps ? `<a class="boton boton-oscuro boton-peq" href="${esc(l.maps)}" target="_blank" rel="noopener">${l.acceso === "privado" ? "Ver en Google Maps" : "Cómo llegar"}</a>` : ""}${(l.enlaces || []).map(e => `<a class="boton boton-oscuro boton-peq" href="${esc(e.url)}"${/^https?:/.test(e.url) ? ' target="_blank" rel="noopener"' : ""}${e.descarga ? " download" : ""}>${esc(e.texto)}</a>`).join("")}</div>
         ${l.fuentes ? `<p class="registro">Fuentes: ${esc(l.fuentes)}</p>` : ""}
       </div>
     </div>`;

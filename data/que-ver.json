@@ -565,6 +565,93 @@
     "publicado": false
   },
   {
+    "id": "temporada-de-setas",
+    "nombre": "Temporada de setas",
+    "categoria": "naturaleza",
+    "acceso": "temporada",
+    "lugar": "Montes públicos del término y de la provincia",
+    "resumen": "De otoño a primavera, los montes de Villaviciosa se llenan de setas. Te contamos dónde se pueden recoger, cuántas y cómo hacerlo sin dañar el monte.",
+    "nota": "Come solo setas que conozcas con total seguridad. Hay especies mortales que se confunden con otras comestibles. Si tienes dudas, consulta a una asociación micológica antes de comerlas.",
+    "datos": [
+      [
+        "Temporada 2026-2027",
+        "Hasta el 31 de mayo de 2027"
+      ],
+      [
+        "Cantidad",
+        "Hasta 5 kg por persona y día, solo para consumo propio"
+      ],
+      [
+        "Horario",
+        "De la salida a la puesta del sol"
+      ],
+      [
+        "Montes públicos de la Junta",
+        "Gratis, avisando antes al Ayuntamiento"
+      ],
+      [
+        "Fincas privadas",
+        "Solo con permiso del propietario"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Dónde se pueden recoger",
+        "texto": [
+          "En los montes públicos. Descarga el mapa (archivo KMZ) para ver sus límites en Google Earth o en una app de mapas del móvil y saber en todo momento dónde estás.",
+          "Fuera de ellos, casi todo el término son fincas privadas y cotos de caza, donde hace falta el permiso del propietario. Era Grande también es una finca privada: allí no recogemos, solo fotografiamos las setas para el catálogo."
+        ]
+      },
+      {
+        "titulo": "Antes de ir",
+        "texto": [
+          "Avisa al Ayuntamiento de Villaviciosa de Córdoba (Plaza de Andalucía, 1) antes de entrar en un monte público del término.",
+          "La temporada de setas coincide con la de caza, y el acceso a un monte se puede cerrar algunos días por monterías o trabajos forestales. Pregunta antes de salir."
+        ]
+      },
+      {
+        "titulo": "Cómo recogerlas",
+        "texto": [
+          "Lleva una cesta de mimbre o un recipiente con aire, para que las esporas vayan cayendo por el camino. Corta las setas con navaja y no uses rastrillos ni azadas: está prohibido remover el suelo, porque se daña el micelio y dejan de salir.",
+          "Deja en el monte las setas pequeñas, las pasadas, las que no conozcas y las que no vayas a comer. También cumplen su papel. Y no dejes basura ni hagas ruido que moleste a la fauna."
+        ]
+      },
+      {
+        "titulo": "Las setas de Era Grande",
+        "texto": [
+          "En nuestro catálogo de Fauna y flora puedes ver las setas que hemos fotografiado en la finca, del níscalo al lactario de las encinas, cada una con su nivel de identificación."
+        ]
+      }
+    ],
+    "enlaces": [
+      {
+        "texto": "Mapa de montes públicos (KMZ)",
+        "url": "PENDIENTE",
+        "descarga": true
+      },
+      {
+        "texto": "Normas de la Junta",
+        "url": "https://www.juntadeandalucia.es/medioambiente/portal/areas-tematicas/biodiversidad-y-vegetacion/hongos/participacion-y-educacion-micologica/recoleccion-medio-natural"
+      },
+      {
+        "texto": "Setas de Era Grande",
+        "url": "fauna-y-flora.html"
+      }
+    ],
+    "fuentes": "Resolución de 22 de septiembre de 2026, de la Delegación Territorial de Sostenibilidad y Medio Ambiente en Córdoba, relativa a la recogida de setas en terrenos forestales de la provincia; Portal Ambiental de Andalucía.",
+    "fotos": [
+      {
+        "archivo": "temporada-de-setas-01",
+        "pie": "Níscalo fotografiado en Era Grande en diciembre de 2026"
+      },
+      {
+        "archivo": "temporada-de-setas-02",
+        "pie": "El látex naranja del níscalo"
+      }
+    ],
+    "publicado": false
+  },
+  {
     "id": "sendero-de-la-cepera",
     "nombre": "Sendero de La Cepera",
     "categoria": "ruta",
