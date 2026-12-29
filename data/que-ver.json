@@ -1,0 +1,408 @@
+[
+  {
+    "id": "pilar-de-la-verbena",
+    "nombre": "Pilar de la Verbena",
+    "categoria": "agua",
+    "acceso": "libre",
+    "lugar": "Parque de la Verbena",
+    "maps": "https://maps.app.goo.gl/Xf7qsAtpYE3C5GfAA",
+    "resumen": "La fuente del Parque de la Verbena, con sus dos caños siempre corriendo. Dicen que quien bebe de su agua vuelve al pueblo.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Un pilar central de hierro fundido, rematado en una esfera, vierte el agua por dos caños hacia sendas pilas circulares. A cada lado tiene un abrevadero ovalado de 3,50 × 1,10 metros."
+        ]
+      },
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "El manantial se aprovecha desde antiguo: ya lo citaba Pascual Madoz en su diccionario geográfico del siglo XIX. Todo apunta a que la fuente que vemos hoy responde a unas obras hidráulicas de hacia 1933, durante la Segunda República. En un lateral de la pilastra aún se lee la inscripción de su restauración de 1979.",
+          "En una época en la que caballos, burros y mulos eran el transporte habitual, servía a la vez para calmar la sed de las personas y la de los animales."
+        ]
+      },
+      {
+        "titulo": "Hoy",
+        "texto": [
+          "Mana con generosidad todo el año, incluso en pleno verano, y sigue siendo parada habitual de vecinos y visitantes."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "Catálogo de Manantiales y Fuentes de Andalucía; Diccionario de Pascual Madoz.",
+    "fotos": [],
+    "publicado": false
+  },
+  {
+    "id": "lavadero-charco-del-pilar",
+    "nombre": "Lavadero Charco del Pilar",
+    "categoria": "agua",
+    "acceso": "libre",
+    "lugar": "Junto al Parque de la Verbena",
+    "maps": "https://maps.app.goo.gl/Nnde1WYYdzAcSMja7",
+    "resumen": "Aquí se lavaba la ropa a mano y se compartían las noticias, las penas y las risas del pueblo.",
+    "secciones": [
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "Durante generaciones, este lavadero y la fuente que lo acompaña fueron un punto de encuentro esencial para los vecinos, antes de que llegara el agua corriente a las casas.",
+          "Las mujeres llegaban con los barreños, restregaban la ropa sobre las pilas de piedra y ladrillo y la tendían sobre juncos, paredes o cuerdas improvisadas. En el pueblo a eso se le llamaba «tender al repechete». El lavadero era, a su manera, la red social de la época."
+        ]
+      },
+      {
+        "titulo": "El agua",
+        "texto": [
+          "Procede de un manantial que aflora entre rocas graníticas y alimenta el Arroyo del Pueblo. Su caudal es muy bajo, pero constante."
+        ]
+      },
+      {
+        "titulo": "Hoy",
+        "texto": [
+          "Ha sido restaurado, con sus muros de ladrillo y su caño, y tiene una placa ilustrada de la artista Clara Gómez Campos que representa a las lavanderas trabajando."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "Catálogo de Manantiales y Fuentes de Andalucía.",
+    "fotos": [],
+    "publicado": false
+  },
+  {
+    "id": "abrevadero-de-la-verbena",
+    "nombre": "Abrevadero de la Verbena",
+    "categoria": "agua",
+    "acceso": "libre",
+    "lugar": "Junto al Parque de la Verbena",
+    "maps": "https://maps.app.goo.gl/Yk9rHAgddnysXyU5A",
+    "resumen": "Un antiguo pilón para el ganado, hoy convertido en un rincón de descanso.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Está más abajo que el Charco del Pilar. Es un pilón corrido de hormigón, dividido en tres compartimentos, con remate de baldosa de barro y un camino de acceso adoquinado."
+        ]
+      },
+      {
+        "titulo": "Hoy",
+        "texto": [
+          "Está seco. Al perder su función de abrevadero, el espacio se ha reformado y se han colocado asientos para quienes pasean por la zona. Junto a él hay una placa ilustrada de la artista Clara Gómez Campos."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "",
+    "fotos": [],
+    "publicado": false
+  },
+  {
+    "id": "fuente-de-la-escalera",
+    "nombre": "Fuente de la Escalera",
+    "categoria": "agua",
+    "acceso": "libre",
+    "lugar": "",
+    "maps": "https://maps.app.goo.gl/6iLLZMcbPRo7WQzk9",
+    "resumen": "El manantial que abasteció de agua al pueblo durante generaciones y que no se seca nunca.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Nace a 705 metros de altitud, con un caudal pequeño pero constante. Lo protege una construcción abovedada y encalada con puerta metálica, a la que se llega por un camino pavimentado con barandilla de madera."
+        ]
+      },
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "Fue la fuente tradicional del pueblo hasta que la relevó la del Huerto Rosa, canalizada durante la Segunda República para alimentar los «chorros»: las fuentes públicas repartidas por calles como Manuel Arribas, La Erilla, La Ermita o García Lorca. Se construyeron en los años 30 y dejaron de usarse hacia los 70, cuando el agua corriente llegó a las casas."
+        ]
+      },
+      {
+        "titulo": "Hoy",
+        "texto": [
+          "Está bien conservada y se puede visitar sin dificultad. Junto a la puerta hay una placa ilustrada de la artista Clara Gómez Campos."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "R. Córdoba de la Llave (Universidad de Córdoba), Catálogo de Manantiales y Fuentes de Andalucía, 2013.",
+    "fotos": [],
+    "publicado": false
+  },
+  {
+    "id": "lavadero-de-piedra-blanquilla",
+    "nombre": "Lavadero de Piedra Blanquilla",
+    "categoria": "agua",
+    "acceso": "libre",
+    "lugar": "Camino a Espiel",
+    "maps": "https://maps.app.goo.gl/ta7zGc2ztBRWaKh47",
+    "resumen": "Un pilar y un lavadero de granito rosa en plena sierra, junto al nacimiento del arroyo Charcos Hondos.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Un pequeño pilar rematado con una esfera de granito lleva el agua, por un canalillo de ladrillo, hasta un lavadero cubierto con dieciséis puestos inclinados, tallados en microgranito rosa.",
+          "Su nombre viene de las piedras blancas del terreno, asociadas a una antigua mina de barita cercana."
+        ]
+      },
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "Daba agua a las personas, servía de abrevadero para el ganado y era el lugar donde las mujeres del pueblo lavaban la ropa. No se sabe cuándo se construyó: como tantos pilares rurales, es fruto de sucesivas reparaciones. El empedrado del acceso es de los años noventa y la cubierta se añadió después."
+        ]
+      },
+      {
+        "titulo": "Hoy",
+        "texto": [
+          "Se conserva muy bien y tiene una placa ilustrada de la artista Clara Gómez Campos. Es una parada muy recomendable para entender cómo se vivía en la sierra antes del agua corriente."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "R. Córdoba de la Llave (Universidad de Córdoba), «Pilar de Peñas Blanquillas», Catálogo de Manantiales y Fuentes de Andalucía, 2013.",
+    "fotos": [],
+    "publicado": false
+  },
+  {
+    "id": "depositos-de-agua",
+    "nombre": "Depósitos de agua potable",
+    "categoria": "agua",
+    "acceso": "exterior",
+    "lugar": "",
+    "maps": "https://maps.app.goo.gl/3m2SjjjLXW9Kp2KTA",
+    "resumen": "Los tres depósitos elevados desde los que el agua baja por gravedad hasta las casas del pueblo.",
+    "secciones": [
+      {
+        "titulo": "Qué son",
+        "texto": [
+          "Tres depósitos de regulación y almacenamiento que reciben el agua ya potabilizada y la reparten por el núcleo urbano. Al estar en alto, el agua llega al pueblo sin bombeo adicional.",
+          "Son el último capítulo de una historia que empezó en las fuentes, los pilares y los lavaderos."
+        ]
+      }
+    ],
+    "nota": "Es una instalación en servicio: solo se ve desde fuera.",
+    "fuentes": "Aguas de Córdoba (EMPROACSA); SINAC, Ministerio de Sanidad.",
+    "fotos": [],
+    "publicado": false
+  },
+  {
+    "id": "edificio-de-la-tercia",
+    "nombre": "Edificio de la Tercia",
+    "categoria": "historia",
+    "acceso": "exterior",
+    "lugar": "Calle La Erilla",
+    "maps": "https://maps.app.goo.gl/ydcDYGFQdTNZzgwm6",
+    "resumen": "Un almacén de grano barroco del siglo XVIII donde se guardaban los diezmos de la Iglesia.",
+    "secciones": [
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "Se construyó en la segunda mitad del siglo XVIII, en estilo barroco. Una «tercia» era el edificio donde se custodiaba la tercia real, la parte de los diezmos eclesiásticos que percibía la Corona. La tradición local lo relaciona con los monjes del cercano enclave de la Escribanía.",
+          "Según el panel informativo, durante la Guerra Civil sirvió como cárcel."
+        ]
+      },
+      {
+        "titulo": "Cómo es por dentro",
+        "texto": [
+          "Tiene dos plantas: la inferior, con tres naves cubiertas con bóveda de crucería, y la superior, con una única nave muy amplia y bóveda de cañón."
+        ]
+      }
+    ],
+    "nota": "Es una propiedad privada: no se visita por dentro y solo se puede ver desde la calle.",
+    "fuentes": "Panel informativo del Ayuntamiento y del Plan Turístico Sierra Morena.",
+    "fotos": [],
+    "publicado": false
+  },
+  {
+    "id": "molino-de-la-tolva",
+    "nombre": "Molino de la Tolva",
+    "categoria": "historia",
+    "acceso": "privado",
+    "lugar": "Paraje de la Vegosa",
+    "maps": "https://maps.app.goo.gl/sN5beFvxtFiWZF3r8",
+    "resumen": "Las ruinas de un molino harinero de agua, de un tipo poco frecuente en la comarca.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Está en el paraje de la Vegosa, junto al arroyo de las Veguillas, que muchos llaman arroyo de la Tolva por este molino. Es de piedra, del tipo «molino de cubo», y aprovechaba el desnivel del arroyo para mover la piedra de moler. Es uno de los tres molinos históricos catalogados por el Ayuntamiento, junto con el de los Pilones y el de la Apretura."
+        ]
+      },
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "El Catastro de Ensenada registró en 1752 catorce molinos harineros de agua en el término de Espiel, al que entonces pertenecía Villaviciosa. Hacia 1845-1850, el Diccionario de Madoz recoge seis en Villaviciosa. Este aparece en el mapa topográfico de 1898, con unas ruinas señaladas a su lado.",
+          "El Ayuntamiento atribuye su origen a época medieval, aunque no hemos encontrado una fuente que lo confirme."
+        ]
+      }
+    ],
+    "nota": "Está en ruinas dentro de una finca privada, sin camino público de acceso. Hoy no se puede visitar.",
+    "fuentes": "Ayuntamiento de Villaviciosa de Córdoba; Archivo General de Simancas, Catastro de Ensenada (1752); Diccionario de Pascual Madoz; Instituto Geográfico Nacional, MTN 1:50.000, hoja 901 (1898).",
+    "fotos": [],
+    "publicado": false
+  },
+  {
+    "id": "cabeza-de-vaca",
+    "nombre": "Recinto fortificado de Cabeza de Vaca",
+    "categoria": "historia",
+    "acceso": "privado",
+    "lugar": "Paraje de la Vegosa",
+    "maps": "https://maps.app.goo.gl/VyYFSawLkU5es2Hy9",
+    "resumen": "Una fortificación medieval de grandes bloques de cuarcita que domina el valle de la Vegosa.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Ocupa unos 1.200 metros cuadrados en lo alto del cerro. Está levantado con gruesos bloques irregulares de cuarcita, hoy en su mayoría desprendidos y cubiertos de maleza, y con otros más pequeños de arenisca. También se le conoce como Castillejo de la Vaca."
+        ]
+      },
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "El Instituto Andaluz del Patrimonio Histórico lo clasifica como asentamiento con murallas de la Edad Media, de época árabe."
+        ]
+      },
+      {
+        "titulo": "Protección",
+        "texto": [
+          "Está inscrito como Bien de Interés Cultural, con la categoría de Monumento (BOE de 29 de junio de 1985)."
+        ]
+      }
+    ],
+    "nota": "Está dentro de una finca privada, sin camino ni señalización. Hoy no se puede visitar.",
+    "fuentes": "IAPH, Guía Digital del Patrimonio Cultural de Andalucía, «Cerro de Cabeza de Vaca» (01140730007); J. Bernier Luque (1981); A. Martínez Castro, Inventario de fortificaciones del medio rural. Norte de Córdoba (2005); Instituto Geográfico Nacional.",
+    "fotos": [],
+    "publicado": false
+  },
+  {
+    "id": "fosas-del-cementerio",
+    "nombre": "Fosas del cementerio",
+    "categoria": "memoria",
+    "acceso": "libre",
+    "lugar": "Cementerio Municipal San José",
+    "maps": "https://maps.app.goo.gl/kb48qymnt3zBHzmt8",
+    "resumen": "Entre 1940 y 1950 fueron enterradas aquí, en fosas comunes, 27 víctimas de la represión franquista.",
+    "secciones": [
+      {
+        "titulo": "Qué ocurrió",
+        "texto": [
+          "No es una fosa única: hay al menos ocho enterramientos repartidos por el recinto. Son 26 hombres y una mujer, y ninguno ha sido exhumado.",
+          "La sierra de Villaviciosa fue zona de actuación de la 3ª Agrupación del Ejército Guerrillero de Andalucía. Según las investigaciones publicadas, este cementerio reúne el mayor número de guerrilleros antifranquistas enterrados de la provincia. Muchos no eran vecinos del pueblo: venían de Villanueva de Córdoba, Espiel, Bujalance, Belalcázar, Hinojosa del Duque y otros lugares."
+        ]
+      },
+      {
+        "titulo": "El 11 de junio de 1947",
+        "texto": [
+          "Ese día, cercados por la Guardia Civil en la Umbría de la Huesa, murieron Julián Caballero Vacas, antiguo alcalde de Villanueva de Córdoba y jefe político de la Agrupación, su compañera María Josefa López Garrido, Librado Pérez Díaz y Melchor Ranchal Risquez. En una sola jornada desapareció casi toda su dirección."
+        ]
+      },
+      {
+        "titulo": "Sus nombres",
+        "texto": [
+          "La relación de las 27 personas, con la edad y el oficio de quienes se conocen, está en nuestra reseña de Google Maps."
+        ]
+      }
+    ],
+    "nota": "Es un lugar de duelo y de memoria. Te pedimos que lo visites con respeto.",
+    "fuentes": "J. A. Jiménez Cubero, Censo y mapa de fosas de la guerrilla antifranquista en Andalucía (2018 y 2024); Desaparición Forzada de Andalucía; RTVE, Mapa de Fosas.",
+    "fotos": [],
+    "publicado": false
+  },
+  {
+    "id": "mirador-puerto-de-las-estrellas",
+    "nombre": "Mirador Puerto de las Estrellas",
+    "categoria": "cielo",
+    "acceso": "libre",
+    "lugar": "",
+    "maps": "https://maps.app.goo.gl/TfS7J4MVArXjVTUw6",
+    "resumen": "Una plataforma circular con vistas al pueblo y uno de los mejores sitios para ver caer la tarde.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Tiene una rosa de los vientos, las fases de la Luna y mobiliario de madera. Desde el centro de la plataforma, tres columnas blancas marcan por dónde se pone el Sol en los solsticios y en los equinoccios."
+        ]
+      },
+      {
+        "titulo": "El sitio",
+        "texto": [
+          "Está en un paso de la sierra, a unos 750 metros de altitud. Toma el nombre del cercano Cerro de las Estrellas, de 814 metros. Se construyó entre noviembre de 2023 y febrero de 2024."
+        ]
+      },
+      {
+        "titulo": "Cuándo ir",
+        "texto": [
+          "Al atardecer. De noche se ve muy cerca el pueblo iluminado, y esa luz resta oscuridad al cielo."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "Víctorycarol Arquitectos; AstroÁndalus; cartel de la obra; Instituto Geográfico Nacional.",
+    "fotos": [],
+    "publicado": false
+  },
+  {
+    "id": "punto-de-observacion-astronomica",
+    "nombre": "Punto de Observación Astronómica",
+    "categoria": "cielo",
+    "acceso": "libre",
+    "lugar": "Junto al Parque de la Verbena",
+    "maps": "https://maps.app.goo.gl/nLsgqkAZp9cTmQKx8",
+    "resumen": "Una tumbona de madera y un panel para empezar a reconocer el cielo, a un paso del pueblo.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Forma parte de la red «Cielos de Sierra Morena». Tiene una tumbona de madera, para una sola persona, y un panel que explica las fases de la Luna y cómo encontrar la Estrella Polar."
+        ]
+      },
+      {
+        "titulo": "Reserva Starlight",
+        "texto": [
+          "La Sierra Morena cordobesa está certificada como Reserva y Destino Turístico Starlight por la calidad de su cielo. El sello corresponde a todo el territorio, no a este punto en concreto."
+        ]
+      },
+      {
+        "titulo": "Ten en cuenta",
+        "texto": [
+          "Hay farolas muy cerca que alumbran directamente la zona. Para ver bien las estrellas conviene alejarse de las luces del pueblo."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "Panel interpretativo de la red Cielos de Sierra Morena.",
+    "fotos": [],
+    "publicado": false
+  },
+  {
+    "id": "embalse-de-puente-nuevo",
+    "nombre": "Embalse de Puente Nuevo",
+    "categoria": "cielo",
+    "acceso": "libre",
+    "lugar": "Carretera A-3075",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Embalse%20de%20Puente%20Nuevo%2C%20Villaviciosa%20de%20C%C3%B3rdoba",
+    "resumen": "Más de 2.000 hectáreas de agua entre montes, un clásico de la pesca en el norte de Córdoba.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Está sobre el río Guadiato, entre los términos de Villaviciosa de Córdoba, Espiel y Belmez. Puede almacenar unos 282 hectómetros cúbicos y su orilla mide cerca de 92 kilómetros."
+        ]
+      },
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "La presa se construyó entre 1956 y 1973. El agua cubrió parte del trazado original del ferrocarril Córdoba-Almorchón, incluida la antigua estación de Alhondiguilla. En 1966 se inauguró a su lado la central térmica de Puente Nuevo, que quemaba el carbón de la cuenca minera de Peñarroya, Belmez y Espiel."
+        ]
+      },
+      {
+        "titulo": "Pesca",
+        "texto": [
+          "Es un lugar de referencia para pescadores, con lucio, black bass, carpa y pez gato. Para pescar necesitas licencia y conviene consultar antes la normativa vigente."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "",
+    "fotos": [],
+    "publicado": false
+  }
+]

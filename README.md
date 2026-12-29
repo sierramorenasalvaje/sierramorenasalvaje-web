@@ -30,6 +30,11 @@ Web estática, sin dependencias, publicada con GitHub Pages.
 
 Preparar la imagen con `--carpeta diario` y añadir la entrada a `data/diario.json`.
 
+## Añadir un lugar a «Qué ver»
+
+Preparar las fotos con `--carpeta lugares`, añadirlas en `fotos` (`archivo` y `pie`) dentro de `data/que-ver.json` y poner `publicado` en `true`.
+Las fichas sin publicar solo se ven en `conoce-villaviciosa.html?borrador`.
+
 ## Normas de publicación
 
 - **Nunca** publicar coordenadas ni descripciones que permitan localizar nidos, refugios, madrigueras, bañas o puntos sensibles.

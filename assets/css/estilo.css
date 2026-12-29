@@ -196,6 +196,15 @@ dialog.ficha::backdrop { background: rgba(18,28,17,.78); }
 .registro { font-size: .8rem; color: var(--tinta-suave); margin: .8rem 0 0; }
 .aviso-alojamientos, .aviso-borrador { background: #e2cca6 url("../img/texturas/kraft.webp") 0 0 / 512px repeat; border-left: 4px solid var(--ocaso); padding: 1rem 1.2rem; border-radius: 6px; color: var(--tinta); max-width: 46rem; }
 .aviso-borrador { margin-bottom: 1.5rem; }
+.apartado { margin-top: 2.5rem; scroll-margin-top: 90px; }
+#que-ver { margin-bottom: 4rem; }
+#que-ver .cabeza-seccion { margin-bottom: 1.5rem; }
+.lugar .imagen { display: grid; place-items: center; }
+.lugar .etiquetas { margin-top: auto; }
+.etiqueta.acceso-privado { background: #efd9c9; color: #7a2f16; }
+.etiqueta.acceso-exterior { background: #f1e3bd; color: #5f4310; }
+.ficha-interior.sin-fotos { grid-template-columns: 1fr; }
+.ficha-interior.sin-fotos h2 { padding-right: 3rem; }
 
 /* Formulario */
 .formulario { display: grid; gap: 1rem; max-width: 34rem; }

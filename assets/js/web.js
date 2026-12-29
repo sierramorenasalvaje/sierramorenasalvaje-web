@@ -59,6 +59,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if ($("#diario")) paginaDiario();
   if ($("#catalogo")) paginaCatalogo();
   if ($("#dudas")) paginaDudas();
+  if ($("#lugares")) paginaLugares();
   if ($("#alojamientos")) paginaAlojamientos();
 });
 
@@ -415,4 +416,90 @@ function tarjetaAlojamiento(a) {
         ${a.registro ? `<p class="registro">Registro de Turismo de Andalucía: ${esc(a.registro)}</p>` : ""}
       </div>
     </article>`;
+}
+
+/* Conoce Villaviciosa: qué ver (solo se publican los lugares con "publicado": true) */
+const CATEGORIAS_LUGAR = { agua: "Fuentes y agua", historia: "Historia", memoria: "Memoria histórica", cielo: "Cielo y paisaje" };
+const ACCESO_LUGAR = { libre: "Acceso libre", exterior: "Solo por fuera", privado: "Finca privada, sin acceso" };
+const ICONOS_LUGAR = {
+  agua: '<path d="M12 3.5c3.4 4 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.1-6 5.5-10z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/>',
+  historia: '<path d="M4 20V8h3v2h3V8h4v2h3V8h3v12z"/><path d="M10 20v-4a2 2 0 0 1 4 0v4"/>',
+  memoria: '<path d="M12 21V9"/><path d="M12 9c-3 0-5-2-5-5 3 0 5 2 5 5zM12 13c3 0 5-2 5-5-3 0-5 2-5 5z"/>',
+  cielo: '<path d="M3 19l6-9 4 6 2-3 6 6z"/><path d="M17 4v4M15 6h4"/>'
+};
+const iconoLugar = c => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONOS_LUGAR[c] || ""}</svg>`;
+
+async function paginaLugares() {
+  const borrador = new URLSearchParams(location.search).has("borrador");
+  const lista = (await datos("que-ver")).filter(l => l.publicado || borrador);
+  if (borrador) $("#aviso-borrador").hidden = false;
+  if (!lista.length) return;
+  $("#que-ver").hidden = false;
+  $("#enlace-que-ver").outerHTML = '<a class="filtro" href="#que-ver">Qué ver</a>';
+  const cont = $("#lugares"), filtros = $("#filtros-que-ver");
+  const presentes = Object.keys(CATEGORIAS_LUGAR).filter(c => lista.some(l => l.categoria === c));
+  filtros.innerHTML = [["todos", "Todos", lista.length], ...presentes.map(c => [c, CATEGORIAS_LUGAR[c], lista.filter(l => l.categoria === c).length])]
+    .map(([c, t, n]) => `<button class="filtro" data-c="${c}" aria-pressed="${c === "todos"}">${t}<span class="n">${n}</span></button>`).join("");
+  const pintar = cat => {
+    cont.innerHTML = lista.filter(l => cat === "todos" || l.categoria === cat).map(tarjetaLugar).join("");
+  };
+  filtros.addEventListener("click", ev => {
+    const b = ev.target.closest(".filtro"); if (!b) return;
+    filtros.querySelectorAll(".filtro").forEach(x => x.setAttribute("aria-pressed", x === b));
+    pintar(b.dataset.c);
+  });
+  cont.addEventListener("click", ev => {
+    const b = ev.target.closest(".especie"); if (b) abrirLugar(lista.find(l => l.id === b.dataset.id));
+  });
+  pintar("todos");
+  const d = $("#ficha");
+  d.addEventListener("click", ev => { if (ev.target === d) d.close(); });
+  d.addEventListener("close", () => history.replaceState(null, "", location.pathname + location.search));
+  const inicial = lista.find(l => l.id === location.hash.slice(1));
+  if (inicial) abrirLugar(inicial);
+}
+
+function tarjetaLugar(l) {
+  return `
+    <button class="tarjeta especie lugar" data-id="${esc(l.id)}" aria-label="Ver ficha de ${esc(l.nombre)}">
+      <span class="imagen">${l.fotos.length ? `<img src="${img("lugares", l.fotos[0].archivo)}" alt="${esc(l.fotos[0].pie)}" loading="lazy" width="640" height="480">` : `<span class="sin-foto">${iconoLugar(l.categoria)}<small>Foto próximamente</small></span>`}</span>
+      <span class="cuerpo">
+        <h3>${esc(l.nombre)}</h3>
+        <p>${esc(l.resumen)}</p>
+        <span class="etiquetas">
+          <span class="etiqueta grupo">${CATEGORIAS_LUGAR[l.categoria]}</span>
+          <span class="etiqueta acceso-${l.acceso}">${ACCESO_LUGAR[l.acceso]}</span>
+        </span>
+      </span>
+    </button>`;
+}
+
+function abrirLugar(l) {
+  const d = $("#ficha"), f0 = l.fotos[0];
+  d.innerHTML = `
+    <button class="cerrar" aria-label="Cerrar ficha">×</button>
+    <div class="ficha-interior${f0 ? "" : " sin-fotos"}">
+      ${f0 ? `<div class="ficha-fotos">
+        <img id="ficha-foto" src="${img("lugares", f0.archivo, 1600)}" alt="${esc(f0.pie)}">
+        <span class="pie" id="ficha-pie">${esc(f0.pie)}</span>
+        ${l.fotos.length > 1 ? `<div class="ficha-miniaturas">${l.fotos.map((f, i) => `<button data-i="${i}" aria-current="${i === 0}" aria-label="${esc(f.pie)}"><img src="${img("lugares", f.archivo)}" alt=""></button>`).join("")}</div>` : ""}
+      </div>` : ""}
+      <div class="ficha-texto">
+        <h2>${esc(l.nombre)}</h2>
+        ${l.lugar ? `<p class="cientifico">${esc(l.lugar)}</p>` : ""}
+        <span class="etiquetas"><span class="etiqueta grupo">${CATEGORIAS_LUGAR[l.categoria]}</span> <span class="etiqueta acceso-${l.acceso}">${ACCESO_LUGAR[l.acceso]}</span></span>
+        ${l.nota ? `<div class="sabias"><p style="margin:0">${esc(l.nota)}</p></div>` : ""}
+        ${l.secciones.map(s => `<h3>${esc(s.titulo)}</h3>${s.texto.map(t => `<p>${esc(t)}</p>`).join("")}`).join("")}
+        <div class="acciones" style="margin-top:1.2rem"><a class="boton boton-oscuro boton-peq" href="${esc(l.maps)}" target="_blank" rel="noopener">${l.acceso === "privado" ? "Ver en Google Maps" : "Cómo llegar"}</a></div>
+        ${l.fuentes ? `<p class="registro">Fuentes: ${esc(l.fuentes)}</p>` : ""}
+      </div>
+    </div>`;
+  d.querySelector(".cerrar").addEventListener("click", () => d.close());
+  d.querySelectorAll(".ficha-miniaturas button").forEach(b => b.addEventListener("click", () => {
+    const f = l.fotos[b.dataset.i];
+    $("#ficha-foto").src = img("lugares", f.archivo, 1600); $("#ficha-foto").alt = f.pie; $("#ficha-pie").textContent = f.pie;
+    d.querySelectorAll(".ficha-miniaturas button").forEach(x => x.setAttribute("aria-current", x === b));
+  }));
+  history.replaceState(null, "", `${location.search}#${l.id}`);
+  d.showModal();
 }

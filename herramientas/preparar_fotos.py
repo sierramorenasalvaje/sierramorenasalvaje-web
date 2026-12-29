@@ -1,7 +1,7 @@
 """Prepara fotos para la web: recorta, redimensiona, convierte a WebP y elimina los metadatos (incluida la ubicación GPS).
 
 Uso:
-    python herramientas/preparar_fotos.py FOTO NOMBRE --carpeta especies|diario [--recortar-marca]
+    python herramientas/preparar_fotos.py FOTO NOMBRE --carpeta especies|diario|lugares [--recortar-marca]
 
 Genera assets/img/<carpeta>/<NOMBRE>-1600.webp y <NOMBRE>-640.webp.
 --recortar-marca quita la franja inferior con la marca de agua del móvil.
@@ -19,7 +19,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("foto")
     p.add_argument("nombre")
-    p.add_argument("--carpeta", choices=["especies", "diario"], required=True)
+    p.add_argument("--carpeta", choices=["especies", "diario", "lugares"], required=True)
     p.add_argument("--recortar-marca", action="store_true")
     a = p.parse_args()
 
