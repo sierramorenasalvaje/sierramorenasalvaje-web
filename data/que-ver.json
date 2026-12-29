@@ -186,7 +186,12 @@
     ],
     "nota": "Es una propiedad privada: no se visita por dentro y solo se puede ver desde la calle.",
     "fuentes": "Panel informativo del Ayuntamiento y del Plan Turístico Sierra Morena.",
-    "fotos": [],
+    "fotos": [
+      {
+        "archivo": "edificio-de-la-tercia-01",
+        "pie": "Placa del Ayuntamiento en la fachada"
+      }
+    ],
     "publicado": false
   },
   {
