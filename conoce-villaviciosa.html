@@ -16,8 +16,8 @@
 <link rel="icon" type="image/png" href="assets/img/marca/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/img/marca/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/zilla-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/estilo.css?v=18">
-<script src="assets/js/web.js?v=15" defer></script>
+<link rel="stylesheet" href="assets/css/estilo.css?v=19">
+<script src="assets/js/web.js?v=16" defer></script>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -36,7 +36,7 @@
     <nav class="subsecciones" aria-label="Apartados de Conoce Villaviciosa">
       <span id="enlace-que-ver" class="filtro proximamente">Qué ver <small>pronto</small></span>
       <a class="filtro" href="#donde-dormir">Dónde dormir</a>
-      <span class="filtro proximamente">Rutas <small>pronto</small></span>
+      <span id="enlace-rutas" class="filtro proximamente">Rutas <small>pronto</small></span>
       <span class="filtro proximamente">Dónde comer <small>pronto</small></span>
     </nav>
     <p class="aviso-borrador" id="aviso-borrador" style="margin-top:1.5rem" hidden>Vista de borrador: se muestran también las fichas pendientes de revisar. Los visitantes no las ven.</p>
@@ -48,6 +48,14 @@
       </div>
       <div class="filtros" id="filtros-que-ver" aria-label="Filtrar por categoría"></div>
       <div class="rejilla" id="lugares"></div>
+    </div>
+    <div id="rutas" class="apartado" hidden>
+      <div class="cabeza-seccion">
+        <span class="antetitulo">Rutas</span>
+        <h2>Para recorrer a pie</h2>
+        <p>Senderos de Villaviciosa, con sus datos y lo que conviene saber antes de salir.</p>
+      </div>
+      <div class="rejilla" id="lista-rutas"></div>
     </div>
     <div id="donde-dormir" class="cabeza-seccion apartado">
       <span class="antetitulo">Dónde dormir</span>

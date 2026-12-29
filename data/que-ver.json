@@ -442,5 +442,70 @@
     "fuentes": "",
     "fotos": [],
     "publicado": false
+  },
+  {
+    "id": "sendero-de-la-cepera",
+    "nombre": "Sendero de La Cepera",
+    "categoria": "ruta",
+    "acceso": "pie",
+    "lugar": "Desde el Parque de la Verbena",
+    "maps": "https://maps.app.goo.gl/PrGhtqMv3XsuHJnk7",
+    "resumen": "Una vuelta a pie entre pinares, muros de piedra y granito rosa, que empieza y acaba en el pueblo.",
+    "datos": [
+      [
+        "Recorrido",
+        "Circular"
+      ],
+      [
+        "Distancia",
+        "9,65 km"
+      ],
+      [
+        "Subida acumulada",
+        "283 m"
+      ],
+      [
+        "Altitud",
+        "Entre 588 y 776 m"
+      ],
+      [
+        "Tiempo a pie",
+        "Unas 3 horas (estimado)"
+      ],
+      [
+        "Señalización",
+        "En los dos sentidos"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "El recorrido",
+        "texto": [
+          "Sale del Parque de la Verbena y entra en un pinar de pino piñonero, siguiendo un tramo de la Vereda de Trassierra. Cruza la Cañada del Arroyo de los Rasillos y continúa entre muros de piedra hasta la Casa de la Cepera.",
+          "Después sigue 1,3 kilómetros por una pista entre cultivos y se desvía a la izquierda por el Camino de Navaserrano, que pronto se convierte en senda. Sube por la Sierra de las Tonadas, en un pinar sobre granito rosa, hasta el punto más alto, junto a unas antenas, donde es posible ver alguna rapaz en vuelo.",
+          "La vuelta entra en el pueblo por la gasolinera, pasa junto al polideportivo y llega al Parque de la Verbena por el Camino de los Melonares, entre huertas."
+        ]
+      },
+      {
+        "titulo": "Antes de salir",
+        "texto": [
+          "Lleva agua de casa: la de la fuente de la Verbena no es apta para el consumo. Gran parte del recorrido coincide con el sendero homologado SL-A 75, Camino de la Cepera.",
+          "El gráfico de alturas del panel no cuadra con los datos de esta ruta. Fíate de la distancia y de las altitudes escritas."
+        ]
+      }
+    ],
+    "nota": "No la recomendamos en bicicleta. Está señalizada como ruta BTT, pero tiene tramos que no se pueden hacer montado. A pie es una gran ruta.",
+    "fuentes": "Panel informativo de la ruta (Junta de Andalucía y Sierra Morena Cordobesa); experiencia propia sobre el terreno. El tiempo a pie es una estimación nuestra.",
+    "fotos": [
+      {
+        "archivo": "sendero-de-la-cepera-01",
+        "pie": "Panel de inicio, en el Parque de la Verbena"
+      },
+      {
+        "archivo": "sendero-de-la-cepera-02",
+        "pie": "El panel, con el mapa del recorrido"
+      }
+    ],
+    "publicado": false
   }
 ]

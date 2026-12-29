@@ -419,20 +419,35 @@ function tarjetaAlojamiento(a) {
 }
 
 /* Conoce Villaviciosa: qué ver (solo se publican los lugares con "publicado": true) */
-const CATEGORIAS_LUGAR = { agua: "Fuentes y agua", historia: "Historia", memoria: "Memoria histórica", cielo: "Cielo y paisaje" };
-const ACCESO_LUGAR = { libre: "Acceso libre", exterior: "Solo por fuera", privado: "Finca privada, sin acceso" };
+const CATEGORIAS_LUGAR = { agua: "Fuentes y agua", historia: "Historia", memoria: "Memoria histórica", cielo: "Cielo y paisaje", ruta: "Ruta" };
+const ACCESO_LUGAR = { libre: "Acceso libre", exterior: "Solo por fuera", privado: "Finca privada, sin acceso", pie: "Solo a pie" };
 const ICONOS_LUGAR = {
   agua: '<path d="M12 3.5c3.4 4 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.1-6 5.5-10z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/>',
   historia: '<path d="M4 20V8h3v2h3V8h4v2h3V8h3v12z"/><path d="M10 20v-4a2 2 0 0 1 4 0v4"/>',
   memoria: '<path d="M12 21V9"/><path d="M12 9c-3 0-5-2-5-5 3 0 5 2 5 5zM12 13c3 0 5-2 5-5-3 0-5 2-5 5z"/>',
+  ruta: '<path d="M6 20c6 0 12-2 12-5s-10-2-10-6 5-5 8-5"/><circle cx="6" cy="20" r="1"/>',
   cielo: '<path d="M3 19l6-9 4 6 2-3 6 6z"/><path d="M17 4v4M15 6h4"/>'
 };
 const iconoLugar = c => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONOS_LUGAR[c] || ""}</svg>`;
 
 async function paginaLugares() {
   const borrador = new URLSearchParams(location.search).has("borrador");
-  const lista = (await datos("que-ver")).filter(l => l.publicado || borrador);
+  const visibles = (await datos("que-ver")).filter(l => l.publicado || borrador);
   if (borrador) $("#aviso-borrador").hidden = false;
+  const d = $("#ficha");
+  d.addEventListener("click", ev => { if (ev.target === d) d.close(); });
+  d.addEventListener("close", () => history.replaceState(null, "", location.pathname + location.search));
+  const alAbrir = ev => { const b = ev.target.closest(".especie"); if (b) abrirLugar(visibles.find(l => l.id === b.dataset.id)); };
+  const inicial = visibles.find(l => l.id === location.hash.slice(1));
+  if (inicial) abrirLugar(inicial);
+  const rutas = visibles.filter(l => l.categoria === "ruta");
+  if (rutas.length) {
+    $("#rutas").hidden = false;
+    $("#enlace-rutas").outerHTML = '<a class="filtro" href="#rutas">Rutas</a>';
+    $("#lista-rutas").innerHTML = rutas.map(tarjetaLugar).join("");
+    $("#lista-rutas").addEventListener("click", alAbrir);
+  }
+  const lista = visibles.filter(l => l.categoria !== "ruta");
   if (!lista.length) return;
   $("#que-ver").hidden = false;
   $("#enlace-que-ver").outerHTML = '<a class="filtro" href="#que-ver">Qué ver</a>';
@@ -448,15 +463,8 @@ async function paginaLugares() {
     filtros.querySelectorAll(".filtro").forEach(x => x.setAttribute("aria-pressed", x === b));
     pintar(b.dataset.c);
   });
-  cont.addEventListener("click", ev => {
-    const b = ev.target.closest(".especie"); if (b) abrirLugar(lista.find(l => l.id === b.dataset.id));
-  });
+  cont.addEventListener("click", alAbrir);
   pintar("todos");
-  const d = $("#ficha");
-  d.addEventListener("click", ev => { if (ev.target === d) d.close(); });
-  d.addEventListener("close", () => history.replaceState(null, "", location.pathname + location.search));
-  const inicial = lista.find(l => l.id === location.hash.slice(1));
-  if (inicial) abrirLugar(inicial);
 }
 
 function tarjetaLugar(l) {
@@ -489,6 +497,7 @@ function abrirLugar(l) {
         ${l.lugar ? `<p class="cientifico">${esc(l.lugar)}</p>` : ""}
         <span class="etiquetas"><span class="etiqueta grupo">${CATEGORIAS_LUGAR[l.categoria]}</span> <span class="etiqueta acceso-${l.acceso}">${ACCESO_LUGAR[l.acceso]}</span></span>
         ${l.nota ? `<div class="sabias"><p style="margin:0">${esc(l.nota)}</p></div>` : ""}
+        ${l.datos ? `<dl>${l.datos.map(([t, v]) => `<dt>${esc(t)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""}
         ${l.secciones.map(s => `<h3>${esc(s.titulo)}</h3>${s.texto.map(t => `<p>${esc(t)}</p>`).join("")}`).join("")}
         <div class="acciones" style="margin-top:1.2rem"><a class="boton boton-oscuro boton-peq" href="${esc(l.maps)}" target="_blank" rel="noopener">${l.acceso === "privado" ? "Ver en Google Maps" : "Cómo llegar"}</a></div>
         ${l.fuentes ? `<p class="registro">Fuentes: ${esc(l.fuentes)}</p>` : ""}
