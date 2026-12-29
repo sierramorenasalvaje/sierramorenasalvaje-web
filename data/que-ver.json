@@ -369,6 +369,39 @@
     "publicado": true
   },
   {
+    "id": "chorros-del-pueblo",
+    "nombre": "Los chorros del pueblo",
+    "categoria": "agua",
+    "acceso": "libre",
+    "lugar": "Repartidos por todo el casco urbano",
+    "maps": "",
+    "resumen": "La primera red de agua pública de Villaviciosa: chorros repartidos por las calles a los que los vecinos iban a por agua.",
+    "secciones": [
+      {
+        "titulo": "Qué eran",
+        "texto": [
+          "Antes de que llegara el agua potable a las casas, los vecinos iban con sus cántaros a los chorros repartidos por el pueblo. Todos se alimentaban desde una misma fuente y formaban la primera red de agua pública de Villaviciosa.",
+          "Muchos siguen en su sitio: un pequeño pilar de granito rematado como un tejadillo, con una portezuela de hierro, y junto a él una placa de cerámica con su nombre, como el Chorro de la Ermita, en el muro del santuario."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "Testimonio de vecinos; visita y fotografías de Era Grande – Sierra Morena Salvaje (diciembre de 2026).",
+    "fotos": [
+      {
+        "archivo": "chorros-del-pueblo-01",
+        "pie": "El Chorro de la Ermita, junto al santuario"
+      }
+    ],
+    "publicado": false,
+    "pendiente": [
+      "Confirmar de qué fuente venía el agua (¿Huerto Rosa? ¿Fuente de la Escalera?)",
+      "Inventario de todos los chorros: nombre, calle, foto y punto en Maps",
+      "Cuándo se instalaron y hasta cuándo se usaron",
+      "Si alguno conserva el grifo o mecanismo dentro de la portezuela"
+    ]
+  },
+  {
     "id": "fuente-de-tapon",
     "nombre": "Fuente de Tapón",
     "categoria": "agua",
