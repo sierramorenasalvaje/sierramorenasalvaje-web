@@ -422,7 +422,7 @@ function tarjetaAlojamiento(a) {
 }
 
 /* Conoce Villaviciosa: qué ver (solo se publican los lugares con "publicado": true) */
-const CATEGORIAS_LUGAR = { agua: "Fuentes y agua", historia: "Historia", memoria: "Memoria histórica", cielo: "Cielo y paisaje", naturaleza: "Naturaleza", ruta: "Ruta" };
+const CATEGORIAS_LUGAR = { agua: "Fuentes y agua", historia: "Historia", memoria: "Memoria histórica", cielo: "Cielo y paisaje", naturaleza: "Naturaleza", parque: "Parques", ruta: "Ruta" };
 const ACCESO_LUGAR = { libre: "Acceso libre", exterior: "Solo por fuera", privado: "Finca privada, sin acceso", pie: "Solo a pie", temporada: "De temporada" };
 const ICONOS_LUGAR = {
   agua: '<path d="M12 3.5c3.4 4 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.1-6 5.5-10z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/>',
@@ -430,7 +430,8 @@ const ICONOS_LUGAR = {
   memoria: '<path d="M12 21V9"/><path d="M12 9c-3 0-5-2-5-5 3 0 5 2 5 5zM12 13c3 0 5-2 5-5-3 0-5 2-5 5z"/>',
   ruta: '<path d="M6 20c6 0 12-2 12-5s-10-2-10-6 5-5 8-5"/><circle cx="6" cy="20" r="1"/>',
   cielo: '<path d="M3 19l6-9 4 6 2-3 6 6z"/><path d="M17 4v4M15 6h4"/>',
-  naturaleza: '<path d="M4 11a8 8 0 0 1 16 0z"/><path d="M10 11v7a2 2 0 0 0 4 0v-7"/>'
+  naturaleza: '<path d="M4 11a8 8 0 0 1 16 0z"/><path d="M10 11v7a2 2 0 0 0 4 0v-7"/>',
+  parque: '<path d="M12 21v-6"/><path d="M12 3c-3 0-5 2.5-5 5.5 0 2.8 2.2 5 5 5s5-2.2 5-5C17 5.5 15 3 12 3z"/><path d="M4 21h16"/>'
 };
 const iconoLugar = c => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONOS_LUGAR[c] || ""}</svg>`;
 

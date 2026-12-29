@@ -30,8 +30,17 @@
     ],
     "nota": "Agua no apta para el consumo. No la bebas ni la uses para cocinar o preparar alimentos, aunque parezca limpia. Lo avisó el Ayuntamiento el 19 de octubre de 2026, después de que una analítica no cumpliera los parámetros sanitarios.",
     "fuentes": "Catálogo de Manantiales y Fuentes de Andalucía; Diccionario de Pascual Madoz; Ayuntamiento de Villaviciosa de Córdoba, aviso del 19 de octubre de 2026.",
-    "fotos": [],
-    "publicado": false
+    "fotos": [
+      {
+        "archivo": "pilar-de-la-verbena-01",
+        "pie": "El pilar central, con sus dos caños, las pilas redondas y los abrevaderos a cada lado"
+      },
+      {
+        "archivo": "pilar-de-la-verbena-02",
+        "pie": "Uno de los abrevaderos, con el caño de hierro al fondo"
+      }
+    ],
+    "publicado": true
   },
   {
     "id": "lavadero-charco-del-pilar",
@@ -122,6 +131,194 @@
       {
         "archivo": "abrevadero-de-la-verbena-03",
         "pie": "Placa ilustrada de la artista Clara Gómez Campos"
+      }
+    ],
+    "publicado": true
+  },
+  {
+    "id": "parque-de-la-verbena",
+    "nombre": "Parque de la Verbena",
+    "categoria": "parque",
+    "acceso": "libre",
+    "lugar": "A la entrada del pueblo",
+    "maps": "https://maps.app.goo.gl/Xf7qsAtpYE3C5GfAA",
+    "resumen": "El gran parque del pueblo, a la sombra de eucaliptos centenarios, con fuente, lavadero, auditorio y un rincón de duendes para los niños.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Es uno de los grandes espacios verdes del pueblo y un lugar de paseo para muchos vecinos. Lo cubren eucaliptos enormes, de troncos blancos que se descascarillan, junto a sauces desmochados, palmeras y una pérgola que en otoño se vuelve amarilla. Al fondo, el pinar sube por la ladera."
+        ]
+      },
+      {
+        "titulo": "Qué encontrarás",
+        "texto": [
+          "Dentro del parque o a pocos pasos están el Pilar de la Verbena, el Lavadero de la Verbena, el Abrevadero de la Verbena y El Rincón Mágico, cada uno con su propia ficha.",
+          "Además hay un auditorio al aire libre con gradas, un kiosco octogonal, un estanque redondo, una zona infantil, aparatos de gimnasia y un panel con el plano turístico del pueblo.",
+          "En el césped se exponen piezas de maquinaria antigua: las piedras de un molino de aceite sobre su solera, una prensa de columnas y otros aparatos de hierro con engranajes y poleas."
+        ]
+      },
+      {
+        "titulo": "Para caminar",
+        "texto": [
+          "Aquí te recomendamos empezar el Sendero de la Cepera, que sale del pueblo hacia la sierra."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "Visita y fotografías de Era Grande – Sierra Morena Salvaje (diciembre de 2026).",
+    "fotos": [
+      {
+        "archivo": "parque-de-la-verbena-01",
+        "pie": "La entrada al parque"
+      },
+      {
+        "archivo": "parque-de-la-verbena-02",
+        "pie": "Los paseos del parque, entre árboles"
+      },
+      {
+        "archivo": "parque-de-la-verbena-03",
+        "pie": "El auditorio al aire libre, con sus gradas"
+      },
+      {
+        "archivo": "parque-de-la-verbena-04",
+        "pie": "La pérgola"
+      },
+      {
+        "archivo": "parque-de-la-verbena-05",
+        "pie": "El kiosco octogonal"
+      },
+      {
+        "archivo": "parque-de-la-verbena-06",
+        "pie": "Piedras de un antiguo molino de aceite"
+      },
+      {
+        "archivo": "parque-de-la-verbena-07",
+        "pie": "Maquinaria antigua expuesta en el césped"
+      },
+      {
+        "archivo": "parque-de-la-verbena-08",
+        "pie": "El estanque redondo, a la sombra de un eucalipto"
+      },
+      {
+        "archivo": "parque-de-la-verbena-09",
+        "pie": "La zona infantil"
+      },
+      {
+        "archivo": "parque-de-la-verbena-10",
+        "pie": "Los aparatos de gimnasia"
+      }
+    ],
+    "publicado": true
+  },
+  {
+    "id": "el-rincon-magico",
+    "nombre": "El Rincón Mágico",
+    "categoria": "parque",
+    "acceso": "libre",
+    "lugar": "Parque de la Verbena",
+    "resumen": "Un bosque de duendes en los troncos de los eucaliptos: puertas, ventanas, puentes y piedras pintadas para que los niños busquen.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "En una esquina del Parque de la Verbena, los troncos de los eucaliptos se han convertido en casas de duendes. Cada árbol tiene su puerta de madera pintada, sus ventanas con cortinas y su caminito de piedras hasta la entrada.",
+          "Hay una escuela, la casa de un duende que ha salido a coger setas, otra llena de corazones, un puente colgante entre dos árboles, mariposas con nombres de niños, tulipanes de madera, un pequeño estanque con peces de piedra y decenas de setas, tortugas y mariquitas pintadas escondidas por el suelo."
+        ]
+      },
+      {
+        "titulo": "Para ir con niños",
+        "texto": [
+          "Es un sitio para recorrer despacio, buscando detalles. Uno de los árboles está dedicado a los abuelos, con un cartel que dice: «Por los que fueron, por los que son, por los que serán». Muy cerca hay una zona infantil con columpios y tobogán."
+        ]
+      }
+    ],
+    "nota": "Todo está hecho a mano y a la vista de todos. Mira, toca con cuidado y deja cada pieza en su sitio para que la disfruten los siguientes.",
+    "fuentes": "Visita y fotografías de Era Grande – Sierra Morena Salvaje (diciembre de 2026).",
+    "fotos": [
+      {
+        "archivo": "el-rincon-magico-01",
+        "pie": "El cartel de entrada"
+      },
+      {
+        "archivo": "el-rincon-magico-02",
+        "pie": "Una de las casitas, con su puerta y sus ventanas"
+      },
+      {
+        "archivo": "el-rincon-magico-03",
+        "pie": "El árbol de los abuelos"
+      },
+      {
+        "archivo": "el-rincon-magico-04",
+        "pie": "El puente colgante entre dos árboles"
+      },
+      {
+        "archivo": "el-rincon-magico-05",
+        "pie": "La casa del duende que ha salido a coger setas"
+      },
+      {
+        "archivo": "el-rincon-magico-06",
+        "pie": "La casita de los corazones"
+      },
+      {
+        "archivo": "el-rincon-magico-07",
+        "pie": "La escuela de los duendes"
+      },
+      {
+        "archivo": "el-rincon-magico-08",
+        "pie": "Un pequeño estanque con peces de piedra"
+      },
+      {
+        "archivo": "el-rincon-magico-09",
+        "pie": "Setas de piedra pintada"
+      },
+      {
+        "archivo": "el-rincon-magico-10",
+        "pie": "Los tulipanes de madera"
+      }
+    ],
+    "publicado": true
+  },
+  {
+    "id": "lavadero-de-la-verbena",
+    "nombre": "Lavadero de la Verbena",
+    "categoria": "agua",
+    "acceso": "libre",
+    "lugar": "Parque de la Verbena",
+    "resumen": "Un lavadero cubierto, con arcos encalados y una larga fila de pilas donde el pueblo lavaba la ropa.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Es una nave alargada y abierta, de paredes encaladas con arcos de medio punto a los dos lados y un tejado a dos aguas sobre cerchas de hierro. Así se podía lavar a cubierto del sol y de la lluvia.",
+          "Por dentro, un canal recorre el suelo a lo largo de la nave y a cada lado se alinean las pilas, con sus piedras estriadas inclinadas donde se frotaba y restregaba la ropa."
+        ]
+      },
+      {
+        "titulo": "Hoy",
+        "texto": [
+          "Ya no tiene agua. Forma parte del Plan de Señalización Turística del Valle del Guadiato, y en uno de sus pilares hay un cartel con un código QR para saber más."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "Cartel de la Mancomunidad de Municipios Valle del Guadiato; visita y fotografías de Era Grande – Sierra Morena Salvaje (diciembre de 2026).",
+    "fotos": [
+      {
+        "archivo": "lavadero-de-la-verbena-01",
+        "pie": "El lavadero, con sus arcos encalados"
+      },
+      {
+        "archivo": "lavadero-de-la-verbena-02",
+        "pie": "El interior, con el canal central y las pilas"
+      },
+      {
+        "archivo": "lavadero-de-la-verbena-03",
+        "pie": "Las piedras estriadas donde se restregaba la ropa"
+      },
+      {
+        "archivo": "lavadero-de-la-verbena-04",
+        "pie": "Cartel del Plan de Señalización Turística del Valle del Guadiato"
       }
     ],
     "publicado": true

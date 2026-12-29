@@ -315,3 +315,6 @@ dialog.ficha::backdrop { background: rgba(18,28,17,.78); }
 .redes.con-nombre a { width: auto; height: auto; border-radius: var(--radio); display: inline-flex; align-items: center; gap: .55rem; background: transparent; color: var(--corcho-claro); }
 .redes.con-nombre a:hover { background: rgba(244,239,227,.12); color: var(--corcho-claro); }
 .redes.con-nombre svg { width: 20px; height: 20px; }
+.ficha-interior { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+@media (max-width: 760px) { .ficha-interior { grid-template-columns: minmax(0, 1fr); } }
+.ficha-miniaturas { flex-wrap: wrap; }
