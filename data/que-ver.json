@@ -295,6 +295,12 @@
         ]
       },
       {
+        "titulo": "Qué verás hoy",
+        "texto": [
+          "Las fosas no están identificadas en el cementerio: no hay ninguna placa ni señal que las recuerde. Las fotos muestran el punto donde la documentación sitúa una de ellas."
+        ]
+      },
+      {
         "titulo": "Sus nombres",
         "texto": [
           "La relación de las 27 personas, con la edad y el oficio de quienes se conocen, está en nuestra reseña de Google Maps."
@@ -310,11 +316,11 @@
       },
       {
         "archivo": "fosas-del-cementerio-02",
-        "pie": "Zona de las fosas, dentro del cementerio"
+        "pie": "Lugar donde la documentación sitúa una de las fosas. No está señalizada"
       },
       {
         "archivo": "fosas-del-cementerio-03",
-        "pie": "Cruces con flores en la zona de las fosas"
+        "pie": "Otra vista del mismo lugar. No consta que estas cruces correspondan a las víctimas"
       }
     ],
     "publicado": false
