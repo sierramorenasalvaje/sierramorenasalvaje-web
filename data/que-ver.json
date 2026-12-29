@@ -307,6 +307,14 @@
       {
         "archivo": "fosas-del-cementerio-01",
         "pie": "Entrada del Cementerio de San José, construido en 1923"
+      },
+      {
+        "archivo": "fosas-del-cementerio-02",
+        "pie": "Zona de las fosas, dentro del cementerio"
+      },
+      {
+        "archivo": "fosas-del-cementerio-03",
+        "pie": "Cruces con flores en la zona de las fosas"
       }
     ],
     "publicado": false
