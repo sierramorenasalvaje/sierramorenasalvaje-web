@@ -127,11 +127,11 @@
     "publicado": false
   },
   {
-    "id": "pilar-del-tapon",
-    "nombre": "Pilar del Tapón",
+    "id": "fuente-de-tapon",
+    "nombre": "Fuente de Tapón",
     "categoria": "agua",
     "acceso": "libre",
-    "lugar": "Camino del Tapón",
+    "lugar": "Camino de Tapón",
     "maps": "https://maps.app.goo.gl/GPEqS436LC9z47hk7",
     "resumen": "Un gran pilar ovalado de granito rosa, con dos caños de hierro que llegaron desde una fundición de Villanueva y Geltrú, en Barcelona.",
     "secciones": [
@@ -139,7 +139,7 @@
         "titulo": "Cómo es",
         "texto": [
           "Un pilar de planta ovalada, labrado en sillares de granito, de 6,10 metros de largo por 2,45 de ancho. En su día fue más alto: el terreno ha ido subiendo a su alrededor.",
-          "El agua cae por dos pilastras de hierro fundido, una en cada extremo, que recuerdan a las bombas de incendios de principios del siglo XX. Rebosa por un rebaje en el borde de piedra y sigue hacia el arroyo del Tapón."
+          "El agua cae por dos pilastras de hierro fundido, una en cada extremo, que recuerdan a las bombas de incendios de principios del siglo XX. Rebosa por un rebaje en el borde de piedra y sigue hacia el arroyo de Tapón."
         ]
       },
       {
@@ -159,19 +159,19 @@
     "fuentes": "J. M. Medina, «Fuente del Tapón», Catálogo de Manantiales y Fuentes de Andalucía, 2008; inscripción de las pilastras.",
     "fotos": [
       {
-        "archivo": "pilar-del-tapon-01",
+        "archivo": "fuente-de-tapon-01",
         "pie": "El pilar, con un caño de hierro en cada extremo"
       },
       {
-        "archivo": "pilar-del-tapon-02",
+        "archivo": "fuente-de-tapon-02",
         "pie": "Uno de los dos caños"
       },
       {
-        "archivo": "pilar-del-tapon-03",
+        "archivo": "fuente-de-tapon-03",
         "pie": "La marca del fabricante: Roig Hermanos, Villanueva y Geltrú, Barcelona"
       },
       {
-        "archivo": "pilar-del-tapon-04",
+        "archivo": "fuente-de-tapon-04",
         "pie": "El agua que rebosa, camino del arroyo"
       }
     ],
