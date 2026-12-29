@@ -405,7 +405,7 @@
     "id": "casa-de-costumbres",
     "nombre": "Casa de Costumbres Populares",
     "categoria": "historia",
-    "acceso": "libre",
+    "acceso": "exterior",
     "lugar": "Calle Pozuelo, 6",
     "maps": "https://maps.app.goo.gl/SqcZzYnJEVot6TgS8",
     "resumen": "Un rincón del pueblo que recrea cómo se vivía antes en Villaviciosa, entre casas encaladas y calles empedradas.",
@@ -417,13 +417,12 @@
         ]
       }
     ],
-    "nota": "",
+    "nota": "Normalmente está cerrada al público. El Ayuntamiento solo la abre bajo petición, para actos concretos. La calle y las fachadas sí se pueden ver en cualquier momento.",
     "fuentes": "",
     "fotos": [],
     "publicado": false,
     "pendiente": [
       "Fotos propias (la de referencia no es nuestra y no se puede publicar)",
-      "Si se visita por dentro: horario, quién abre (Ayuntamiento, asociación) y si es gratis",
       "Qué objetos y estancias tiene; desde cuándo existe y quién lo montó"
     ]
   },
