@@ -127,6 +127,57 @@
     "publicado": false
   },
   {
+    "id": "pilar-del-tapon",
+    "nombre": "Pilar del Tapón",
+    "categoria": "agua",
+    "acceso": "libre",
+    "lugar": "Camino del Tapón",
+    "maps": "https://maps.app.goo.gl/GPEqS436LC9z47hk7",
+    "resumen": "Un gran pilar ovalado de granito rosa, con dos caños de hierro que llegaron desde una fundición de Villanueva y Geltrú, en Barcelona.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Un pilar de planta ovalada, labrado en sillares de granito, de 6,10 metros de largo por 2,45 de ancho. En su día fue más alto: el terreno ha ido subiendo a su alrededor.",
+          "El agua cae por dos pilastras de hierro fundido, una en cada extremo, que recuerdan a las bombas de incendios de principios del siglo XX. Rebosa por un rebaje en el borde de piedra y sigue hacia el arroyo del Tapón."
+        ]
+      },
+      {
+        "titulo": "Fíjate en la inscripción",
+        "texto": [
+          "En las pilastras aún se lee el nombre del fabricante: «Roig Hermanos, S. en C., Villanueva y Geltrú, Barcelona». Hicieron un largo viaje hasta la sierra."
+        ]
+      },
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "No se conoce la fecha de construcción. Luis Ramírez de las Casas-Deza ya citaba esta fuente en su Corografía de la provincia de Córdoba, hacia 1840. Servía de fuente y de abrevadero para el ganado."
+        ]
+      }
+    ],
+    "nota": "No hemos comprobado si el agua es potable y el catálogo de fuentes advierte del riesgo de contaminación agrícola. No te recomendamos beberla.",
+    "fuentes": "J. M. Medina, «Fuente del Tapón», Catálogo de Manantiales y Fuentes de Andalucía, 2008; inscripción de las pilastras.",
+    "fotos": [
+      {
+        "archivo": "pilar-del-tapon-01",
+        "pie": "El pilar, con un caño de hierro en cada extremo"
+      },
+      {
+        "archivo": "pilar-del-tapon-02",
+        "pie": "Uno de los dos caños"
+      },
+      {
+        "archivo": "pilar-del-tapon-03",
+        "pie": "La marca del fabricante: Roig Hermanos, Villanueva y Geltrú, Barcelona"
+      },
+      {
+        "archivo": "pilar-del-tapon-04",
+        "pie": "El agua que rebosa, camino del arroyo"
+      }
+    ],
+    "publicado": false
+  },
+  {
     "id": "fuente-de-la-escalera",
     "nombre": "Fuente de la Escalera",
     "categoria": "agua",
