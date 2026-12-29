@@ -429,7 +429,8 @@
       {
         "titulo": "Cómo es",
         "texto": [
-          "Tiene una rosa de los vientos, las fases de la Luna y mobiliario de madera. Desde el centro de la plataforma, tres columnas blancas marcan por dónde se pone el Sol en los solsticios y en los equinoccios."
+          "Una plataforma circular con una rosa de los vientos y las fases de la Luna dibujadas en el suelo. Desde su centro, tres columnas blancas marcan por dónde se pone el Sol en los solsticios y en los equinoccios, y una flecha señala hacia la Estrella Polar.",
+          "Tiene una mesa con bancos, asientos y dos tumbonas de madera. Es un buen sitio para merendar con vistas al pueblo."
         ]
       },
       {
@@ -443,11 +444,34 @@
         "texto": [
           "Al atardecer. De noche se ve muy cerca el pueblo iluminado, y esa luz resta oscuridad al cielo."
         ]
+      },
+      {
+        "titulo": "Reserva Starlight",
+        "texto": [
+          "La Sierra Morena cordobesa está certificada como Reserva y Destino Turístico Starlight por la calidad de su cielo. El sello corresponde a todo el territorio, no a este punto en concreto."
+        ]
       }
     ],
     "nota": "",
     "fuentes": "Víctorycarol Arquitectos; AstroÁndalus; cartel de la obra; Instituto Geográfico Nacional.",
-    "fotos": [],
+    "fotos": [
+      {
+        "archivo": "mirador-puerto-de-las-estrellas-01",
+        "pie": "Las tres columnas blancas y la plataforma con la rosa de los vientos"
+      },
+      {
+        "archivo": "mirador-puerto-de-las-estrellas-02",
+        "pie": "Villaviciosa, vista desde el mirador"
+      },
+      {
+        "archivo": "mirador-puerto-de-las-estrellas-03",
+        "pie": "El mirador, con su mesa, los bancos y las tumbonas"
+      },
+      {
+        "archivo": "mirador-puerto-de-las-estrellas-04",
+        "pie": "Cartel de entrada"
+      }
+    ],
     "publicado": false
   },
   {
