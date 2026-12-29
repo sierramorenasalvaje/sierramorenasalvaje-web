@@ -40,7 +40,9 @@ const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "
 const $ = (s, c = document) => c.querySelector(s);
 const esc = (t = "") => String(t).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fechaLarga = iso => { const [a, m, d] = iso.split("-").map(Number); return `${d} de ${MESES[m - 1]} de ${a}`; };
-const img = (carpeta, archivo, tam = 640) => `assets/img/${carpeta}/${archivo}-${tam}.webp`;
+const img = (carpeta, archivo, tam = 640) => esc(`assets/img/${carpeta}/${archivo}-${tam}.webp`);
+// Solo deja pasar enlaces https, correo, teléfono o rutas internas (nunca javascript: ni data:).
+const urlSegura = u => { const s = String(u || "").trim(); return /^(https:\/\/|mailto:|tel:)/i.test(s) || !/^[a-z][a-z0-9+.-]*:/i.test(s) ? s : "#"; };
 const datos = async nombre => (await fetch(`data/${nombre}.json`, { cache: "no-cache" })).json();
 
 /* Menú móvil y año */
@@ -70,8 +72,8 @@ function pintarRedes() {
   document.querySelectorAll(".redes").forEach(c => {
     if (!activas.length) { c.hidden = true; return; }
     c.innerHTML = c.classList.contains("con-nombre")
-      ? activas.map(r => `<a class="boton boton-claro" href="${r.url}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true">${r.icono}</svg>${r.nombre}</a>`).join("")
-      : activas.map(r => `<a href="${r.url}" target="_blank" rel="noopener" aria-label="${r.nombre}" title="${r.nombre}"><svg viewBox="0 0 24 24" aria-hidden="true">${r.icono}</svg></a>`).join("");
+      ? activas.map(r => `<a class="boton boton-claro" href="${esc(urlSegura(r.url))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true">${r.icono}</svg>${r.nombre}</a>`).join("")
+      : activas.map(r => `<a href="${esc(urlSegura(r.url))}" target="_blank" rel="noopener" aria-label="${esc(r.nombre)}" title="${esc(r.nombre)}"><svg viewBox="0 0 24 24" aria-hidden="true">${r.icono}</svg></a>`).join("");
   });
 }
 
@@ -147,7 +149,7 @@ function tarjetaEspecie(e) {
         <h3>${esc(titulo)}</h3>
         ${e.nombre ? `<p class="cientifico">${esc(e.cientifico)}</p>` : `<p class="cientifico">${esc(e.familia)}</p>`}
         <span class="etiquetas">
-          <span class="etiqueta grupo">${GRUPOS[e.grupo] || e.grupo}</span>
+          <span class="etiqueta grupo">${esc(GRUPOS[e.grupo] || e.grupo)}</span>
           <span class="etiqueta">${DETECCION[e.deteccion] || ""}</span>
         </span>
       </span>
@@ -194,7 +196,7 @@ async function paginaDiario() {
         <span class="fecha">${fechaLarga(e.fecha)}</span>
         <h2><a href="diario.html?entrada=${esc(e.id)}">${esc(e.titulo)}</a></h2>
         <p>${esc(e.resumen)}</p>
-        <div class="etiquetas" style="margin-bottom:.8rem">${e.etiquetas.map(t => `<span class="etiqueta${t === "curiosidades" ? " grupo" : ""}">${ETIQUETAS[t] || t}</span>`).join("")}</div>
+        <div class="etiquetas" style="margin-bottom:.8rem">${e.etiquetas.map(t => `<span class="etiqueta${t === "curiosidades" ? " grupo" : ""}">${esc(ETIQUETAS[t] || t)}</span>`).join("")}</div>
         <a href="diario.html?entrada=${esc(e.id)}">Leer la entrada →</a>
       </div>
     </article>`).join("");
@@ -250,7 +252,7 @@ function abrirFicha(e) {
       <div class="ficha-texto">
         <h2>${esc(titulo)}</h2>
         <p class="cientifico">${e.nombre ? esc(e.cientifico) : ""}</p>
-        <span class="etiqueta grupo">${GRUPOS[e.grupo]}</span>
+        <span class="etiqueta grupo">${esc(GRUPOS[e.grupo] || "")}</span>
         <h3>Cómo es</h3><p>${esc(e.descripcion)}</p>
         <h3>En Era Grande</h3><p>${esc(e.en_la_finca)}</p>
         ${e.curiosidad ? `<div class="sabias"><strong>¿Sabías que…?</strong><p>${esc(e.curiosidad)}</p></div>` : ""}
@@ -285,7 +287,7 @@ async function paginaDudas() {
         <h3>${esc(e.apodo)}</h3>
         <p class="sospecha">${esc(e.sospecha)}</p>
         <span class="etiquetas">
-          <span class="etiqueta grupo">${GRUPOS[e.grupo] || e.grupo}</span>
+          <span class="etiqueta grupo">${esc(GRUPOS[e.grupo] || e.grupo)}</span>
           <span class="etiqueta interrogante">¿Sabes qué es?</span>
         </span>
       </span>
@@ -309,7 +311,7 @@ function abrirDuda(e) {
       <div class="ficha-texto">
         <span class="etiqueta interrogante">Sin identificar</span>
         <h2>${esc(e.apodo)}</h2>
-        <span class="etiqueta grupo">${GRUPOS[e.grupo] || e.grupo}</span>
+        <span class="etiqueta grupo">${esc(GRUPOS[e.grupo] || e.grupo)}</span>
         <h3>Lo que sabemos</h3><p>${esc(e.lo_que_sabemos)}</p>
         <h3>Lo que sospechamos</h3><p>${esc(e.sospecha)}</p>
         ${e.nos_falta ? `<h3>Lo que nos falta</h3><p>${esc(e.nos_falta)}</p>` : ""}
@@ -403,16 +405,16 @@ function tarjetaAlojamiento(a) {
   const tel = a.telefono.replace(/\s+/g, "");
   const botones = [
     tel ? `<a class="boton boton-primario boton-peq" href="tel:+34${esc(tel)}">Llamar · ${esc(a.telefono)}</a>` : "",
-    a.web ? `<a class="boton boton-oscuro boton-peq" href="${esc(a.web)}" target="_blank" rel="noopener">Web</a>` : "",
-    `<a class="boton boton-oscuro boton-peq" href="${esc(maps)}" target="_blank" rel="noopener">Cómo llegar</a>`
+    a.web ? `<a class="boton boton-oscuro boton-peq" href="${esc(urlSegura(a.web))}" target="_blank" rel="noopener">Web</a>` : "",
+    `<a class="boton boton-oscuro boton-peq" href="${esc(urlSegura(maps))}" target="_blank" rel="noopener">Cómo llegar</a>`
   ].join("");
   return `
     <article class="tarjeta alojamiento">
-      <div class="imagen">${a.foto ? `<img src="assets/img/alojamientos/${esc(a.foto)}-640.webp" alt="${esc(a.nombre)}" loading="lazy" width="640" height="480">` : `<span class="sin-foto">${ICONO_CASA}<small>Foto próximamente</small></span>`}</div>
+      <div class="imagen">${a.foto ? `<img src="${img("alojamientos", a.foto)}" alt="${esc(a.nombre)}" loading="lazy" width="640" height="480">` : `<span class="sin-foto">${ICONO_CASA}<small>Foto próximamente</small></span>`}</div>
       <div class="cuerpo">
         ${a.verificado ? "" : '<span class="estado preparacion">Pendiente de verificar</span>'}
         <h3>${esc(a.nombre)}</h3>
-        <div class="etiquetas" style="margin-bottom:.7rem"><span class="etiqueta grupo">${TIPOS_ALOJAMIENTO[a.tipo] || a.tipo}</span>${a.ubicacion ? `<span class="etiqueta">${esc(a.ubicacion)}</span>` : ""}${a.capacidad ? `<span class="etiqueta">${esc(a.capacidad)}</span>` : ""}</div>
+        <div class="etiquetas" style="margin-bottom:.7rem"><span class="etiqueta grupo">${esc(TIPOS_ALOJAMIENTO[a.tipo] || a.tipo)}</span>${a.ubicacion ? `<span class="etiqueta">${esc(a.ubicacion)}</span>` : ""}${a.capacidad ? `<span class="etiqueta">${esc(a.capacidad)}</span>` : ""}</div>
         ${a.descripcion ? `<p>${esc(a.descripcion)}</p>` : ""}
         ${a.email ? `<p style="margin:0 0 .8rem"><a href="mailto:${esc(a.email)}">${esc(a.email)}</a></p>` : ""}
         <div class="acciones">${botones}</div>
@@ -480,8 +482,8 @@ function tarjetaLugar(l) {
         <h3>${esc(l.nombre)}</h3>
         <p>${esc(l.resumen)}</p>
         <span class="etiquetas">
-          <span class="etiqueta grupo">${CATEGORIAS_LUGAR[l.categoria]}</span>
-          <span class="etiqueta acceso-${l.acceso}">${ACCESO_LUGAR[l.acceso]}</span>
+          <span class="etiqueta grupo">${esc(CATEGORIAS_LUGAR[l.categoria] || "")}</span>
+          <span class="etiqueta acceso-${esc(l.acceso)}">${esc(ACCESO_LUGAR[l.acceso] || "")}</span>
         </span>
       </span>
     </button>`;
@@ -500,11 +502,11 @@ function abrirLugar(l) {
       <div class="ficha-texto">
         <h2>${esc(l.nombre)}</h2>
         ${l.lugar ? `<p class="cientifico">${esc(l.lugar)}</p>` : ""}
-        <span class="etiquetas"><span class="etiqueta grupo">${CATEGORIAS_LUGAR[l.categoria]}</span> <span class="etiqueta acceso-${l.acceso}">${ACCESO_LUGAR[l.acceso]}</span></span>
+        <span class="etiquetas"><span class="etiqueta grupo">${esc(CATEGORIAS_LUGAR[l.categoria] || "")}</span> <span class="etiqueta acceso-${esc(l.acceso)}">${esc(ACCESO_LUGAR[l.acceso] || "")}</span></span>
         ${l.nota ? `<div class="sabias"><p style="margin:0">${esc(l.nota)}</p></div>` : ""}
         ${l.datos ? `<dl>${l.datos.map(([t, v]) => `<dt>${esc(t)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""}
         ${l.secciones.map(s => `<h3>${esc(s.titulo)}</h3>${s.texto.map(t => `<p>${esc(t)}</p>`).join("")}`).join("")}
-        <div class="acciones" style="margin-top:1.2rem">${l.maps ? `<a class="boton boton-oscuro boton-peq" href="${esc(l.maps)}" target="_blank" rel="noopener">${l.acceso === "privado" ? "Ver en Google Maps" : "Cómo llegar"}</a>` : ""}${(l.enlaces || []).map(e => `<a class="boton boton-oscuro boton-peq" href="${esc(e.url)}"${/^https?:/.test(e.url) ? ' target="_blank" rel="noopener"' : ""}${e.descarga ? " download" : ""}>${esc(e.texto)}</a>`).join("")}</div>
+        <div class="acciones" style="margin-top:1.2rem">${l.maps ? `<a class="boton boton-oscuro boton-peq" href="${esc(urlSegura(l.maps))}" target="_blank" rel="noopener">${l.acceso === "privado" ? "Ver en Google Maps" : "Cómo llegar"}</a>` : ""}${(l.enlaces || []).map(e => `<a class="boton boton-oscuro boton-peq" href="${esc(urlSegura(e.url))}"${/^https?:/.test(e.url) ? ' target="_blank" rel="noopener"' : ""}${e.descarga ? " download" : ""}>${esc(e.texto)}</a>`).join("")}</div>
         ${l.fuentes ? `<p class="registro">Fuentes: ${esc(l.fuentes)}</p>` : ""}
         ${!l.publicado && l.pendiente ? `<div class="sabias"><p style="margin:0 0 .4rem"><strong>Pendiente de la visita</strong></p><ul style="margin:0">${l.pendiente.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
       </div>
