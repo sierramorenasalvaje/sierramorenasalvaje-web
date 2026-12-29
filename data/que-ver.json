@@ -411,39 +411,6 @@
     "publicado": false
   },
   {
-    "id": "punto-de-observacion-astronomica",
-    "nombre": "Punto de Observación Astronómica",
-    "categoria": "cielo",
-    "acceso": "libre",
-    "lugar": "Junto al Parque de la Verbena",
-    "maps": "https://maps.app.goo.gl/nLsgqkAZp9cTmQKx8",
-    "resumen": "Una tumbona de madera y un panel para empezar a reconocer el cielo, a un paso del pueblo.",
-    "secciones": [
-      {
-        "titulo": "Cómo es",
-        "texto": [
-          "Forma parte de la red «Cielos de Sierra Morena». Tiene una tumbona de madera, para una sola persona, y un panel que explica las fases de la Luna y cómo encontrar la Estrella Polar."
-        ]
-      },
-      {
-        "titulo": "Reserva Starlight",
-        "texto": [
-          "La Sierra Morena cordobesa está certificada como Reserva y Destino Turístico Starlight por la calidad de su cielo. El sello corresponde a todo el territorio, no a este punto en concreto."
-        ]
-      },
-      {
-        "titulo": "Ten en cuenta",
-        "texto": [
-          "Hay farolas muy cerca que alumbran directamente la zona. Para ver bien las estrellas conviene alejarse de las luces del pueblo."
-        ]
-      }
-    ],
-    "nota": "",
-    "fuentes": "Panel interpretativo de la red Cielos de Sierra Morena.",
-    "fotos": [],
-    "publicado": false
-  },
-  {
     "id": "embalse-de-puente-nuevo",
     "nombre": "Embalse de Puente Nuevo",
     "categoria": "cielo",
