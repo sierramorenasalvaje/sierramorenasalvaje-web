@@ -173,8 +173,9 @@
       {
         "titulo": "Su historia",
         "texto": [
-          "Se construyó en la segunda mitad del siglo XVIII, en estilo barroco. Una «tercia» era el edificio donde se custodiaba la tercia real, la parte de los diezmos eclesiásticos que percibía la Corona. La tradición local lo relaciona con los monjes del cercano enclave de la Escribanía.",
-          "Según el panel informativo, durante la Guerra Civil sirvió como cárcel."
+          "Es de la segunda mitad del siglo XVIII, de estilo barroco, y se proyectó como almacén de grano y otros productos. Una «tercia» era el edificio donde se custodiaba la tercia real, la parte de los diezmos eclesiásticos que percibía la Corona.",
+          "Sobre su origen circulan varias versiones y el propio panel informativo reconoce que faltan documentos. Hay quien cuenta que era el almacén de los monjes de la Escribana.",
+          "Durante la Guerra Civil sirvió como cárcel, según el panel, que recoge el recuerdo de los mayores del pueblo."
         ]
       },
       {
@@ -185,11 +186,15 @@
       }
     ],
     "nota": "Es una propiedad privada: no se visita por dentro y solo se puede ver desde la calle.",
-    "fuentes": "Panel informativo del Ayuntamiento y del Plan Turístico Sierra Morena.",
+    "fuentes": "Placa del Ayuntamiento de Villaviciosa de Córdoba; panel del Plan Turístico Sierra Morena (Junta de Andalucía).",
     "fotos": [
       {
         "archivo": "edificio-de-la-tercia-01",
         "pie": "Placa del Ayuntamiento en la fachada"
+      },
+      {
+        "archivo": "edificio-de-la-tercia-02",
+        "pie": "Panel del Plan Turístico Sierra Morena, en español e inglés"
       }
     ],
     "publicado": false
