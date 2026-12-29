@@ -310,3 +310,8 @@ dialog.ficha::backdrop { background: rgba(18,28,17,.78); }
 .fases h3 { margin: .45rem 0 .35rem; }
 .fases p { color: var(--tinta-suave); margin: 0; }
 .seccion-noche .boton-primario, .seccion-noche .boton-primario:hover { color: var(--nogal); }
+.redes-titulo { margin: 2rem 0 .7rem; color: rgba(244,239,227,.8); }
+.redes.con-nombre { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 0; }
+.redes.con-nombre a { width: auto; height: auto; border-radius: var(--radio); display: inline-flex; align-items: center; gap: .55rem; background: transparent; color: var(--corcho-claro); }
+.redes.con-nombre a:hover { background: rgba(244,239,227,.12); color: var(--corcho-claro); }
+.redes.con-nombre svg { width: 20px; height: 20px; }

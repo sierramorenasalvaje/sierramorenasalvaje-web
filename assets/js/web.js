@@ -69,7 +69,9 @@ function pintarRedes() {
   const activas = REDES.filter(r => r.url);
   document.querySelectorAll(".redes").forEach(c => {
     if (!activas.length) { c.hidden = true; return; }
-    c.innerHTML = activas.map(r => `<a href="${r.url}" target="_blank" rel="noopener" aria-label="${r.nombre}" title="${r.nombre}"><svg viewBox="0 0 24 24" aria-hidden="true">${r.icono}</svg></a>`).join("");
+    c.innerHTML = c.classList.contains("con-nombre")
+      ? activas.map(r => `<a class="boton boton-claro" href="${r.url}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true">${r.icono}</svg>${r.nombre}</a>`).join("")
+      : activas.map(r => `<a href="${r.url}" target="_blank" rel="noopener" aria-label="${r.nombre}" title="${r.nombre}"><svg viewBox="0 0 24 24" aria-hidden="true">${r.icono}</svg></a>`).join("");
   });
 }
 
