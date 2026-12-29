@@ -306,12 +306,12 @@
     "fuentes": "Visita y fotografías de Era Grande – Sierra Morena Salvaje (diciembre de 2026).",
     "fotos": [
       {
-        "archivo": "parque-periurbano-01",
-        "pie": "Mesas de madera a la sombra de los pinos, al atardecer"
-      },
-      {
         "archivo": "parque-periurbano-02",
         "pie": "Un alcornoque descorchado da sombra a una de las mesas"
+      },
+      {
+        "archivo": "parque-periurbano-01",
+        "pie": "Mesas de madera a la sombra de los pinos, al atardecer"
       },
       {
         "archivo": "parque-periurbano-03",
@@ -320,14 +320,6 @@
       {
         "archivo": "parque-periurbano-04",
         "pie": "Torres, tobogán, columpios y balancín de madera"
-      },
-      {
-        "archivo": "parque-periurbano-05",
-        "pie": "La entrada, con la barrera para vehículos"
-      },
-      {
-        "archivo": "parque-periurbano-06",
-        "pie": "Cartel de la campaña contra la basuraleza"
       }
     ],
     "publicado": true
