@@ -302,3 +302,4 @@ dialog.ficha::backdrop { background: rgba(18,28,17,.78); }
 .form-identificar .aviso-form { margin: 0; color: var(--ocaso); }
 .dos-campos { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
 @media (max-width: 520px) { .dos-campos { grid-template-columns: 1fr; } }
+.tarjeta .imagen.ancha { aspect-ratio: 3 / 2; }
