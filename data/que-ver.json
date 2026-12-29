@@ -6,7 +6,7 @@
     "acceso": "libre",
     "lugar": "Parque de la Verbena",
     "maps": "https://maps.app.goo.gl/Xf7qsAtpYE3C5GfAA",
-    "resumen": "La fuente del Parque de la Verbena, con sus dos caños siempre corriendo. Dicen que quien bebe de su agua vuelve al pueblo.",
+    "resumen": "La fuente del Parque de la Verbena, con sus dos caños siempre corriendo. Actualmente su agua no es apta para beber.",
     "secciones": [
       {
         "titulo": "Cómo es",
@@ -24,11 +24,11 @@
       {
         "titulo": "Hoy",
         "texto": [
-          "Mana con generosidad todo el año, incluso en pleno verano, y sigue siendo parada habitual de vecinos y visitantes."
+          "Mana con generosidad todo el año, incluso en pleno verano. En el pueblo siempre se ha dicho que quien bebía agua de la Verbena volvía a Villaviciosa. Por ahora, toca volver sin probarla."
         ]
       }
     ],
-    "nota": "",
+    "nota": "No bebas de esta fuente: el Ayuntamiento ha avisado de que su agua no es apta para el consumo.",
     "fuentes": "Catálogo de Manantiales y Fuentes de Andalucía; Diccionario de Pascual Madoz.",
     "fotos": [],
     "publicado": false
@@ -122,7 +122,7 @@
         ]
       }
     ],
-    "nota": "",
+    "nota": "Es agua de manantial y no hemos comprobado si es potable. No te recomendamos beberla.",
     "fuentes": "R. Córdoba de la Llave (Universidad de Córdoba), Catálogo de Manantiales y Fuentes de Andalucía, 2013.",
     "fotos": [],
     "publicado": false
