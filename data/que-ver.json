@@ -569,7 +569,7 @@
     "nombre": "Temporada de setas",
     "categoria": "naturaleza",
     "acceso": "temporada",
-    "lugar": "Montes públicos del término y de la provincia",
+    "lugar": "Montes públicos de Villaviciosa y alrededores",
     "resumen": "De otoño a primavera, los montes de Villaviciosa se llenan de setas. Te contamos dónde se pueden recoger, cuántas y cómo hacerlo sin dañar el monte.",
     "nota": "Come solo setas que conozcas con total seguridad. Hay especies mortales que se confunden con otras comestibles. Si tienes dudas, consulta a una asociación micológica antes de comerlas.",
     "datos": [
@@ -587,7 +587,7 @@
       ],
       [
         "Montes públicos de la Junta",
-        "Gratis, avisando antes al Ayuntamiento"
+        "Gratis, avisando antes al Ayuntamiento del pueblo donde esté el monte"
       ],
       [
         "Fincas privadas",
@@ -598,14 +598,15 @@
       {
         "titulo": "Dónde se pueden recoger",
         "texto": [
-          "En los montes públicos. Descarga el mapa (archivo KMZ) para ver sus límites en Google Earth o en una app de mapas del móvil y saber en todo momento dónde estás.",
-          "Fuera de ellos, casi todo el término son fincas privadas y cotos de caza, donde hace falta el permiso del propietario. Era Grande también es una finca privada: allí no recogemos, solo fotografiamos las setas para el catálogo."
+          "En los montes públicos de la Junta de Andalucía. En el término de Villaviciosa hay dos: Cabeza Aguda, de unas 4.800 hectáreas, y Guadiatillo, de unas 360. El mapa incluye también los de los pueblos de alrededor: Monteras (Villanueva del Rey), La Zarca (Espiel), Caballeras (Espiel y Hornachuelos), Los Chivatos y Torilejos (Hornachuelos), Matas Hermosas (Villanueva del Duque), El Moro (Belmez, Fuente Obejuna y Villanueva del Duque), Los Puntales (Obejo) y Los Villares Bajos (Córdoba).",
+          "Descarga el mapa (archivo KMZ) y ábrelo en Google Earth o en una app de mapas del móvil para ver los límites de cada monte y saber en todo momento dónde estás. Al tocar un monte verás su nombre, su término municipal y un enlace a su ficha oficial.",
+          "Fuera de ellos, casi todo son fincas privadas y cotos de caza, donde hace falta el permiso del propietario. Los terrenos del embalse de Puente Nuevo son públicos, pero de la Confederación Hidrográfica del Guadalquivir, y tienen sus propias normas. Era Grande también es una finca privada: allí no recogemos, solo fotografiamos las setas para el catálogo."
         ]
       },
       {
         "titulo": "Antes de ir",
         "texto": [
-          "Avisa al Ayuntamiento de Villaviciosa de Córdoba (Plaza de Andalucía, 1) antes de entrar en un monte público del término.",
+          "Avisa antes al Ayuntamiento del pueblo donde esté el monte. Para Cabeza Aguda y Guadiatillo, al Ayuntamiento de Villaviciosa de Córdoba (Plaza de Andalucía, 1).",
           "La temporada de setas coincide con la de caza, y el acceso a un monte se puede cerrar algunos días por monterías o trabajos forestales. Pregunta antes de salir."
         ]
       },
@@ -626,7 +627,7 @@
     "enlaces": [
       {
         "texto": "Mapa de montes públicos (KMZ)",
-        "url": "PENDIENTE",
+        "url": "descargas/montes-publicos-villaviciosa.kmz",
         "descarga": true
       },
       {
@@ -638,7 +639,7 @@
         "url": "fauna-y-flora.html"
       }
     ],
-    "fuentes": "Resolución de 22 de septiembre de 2026, de la Delegación Territorial de Sostenibilidad y Medio Ambiente en Córdoba, relativa a la recogida de setas en terrenos forestales de la provincia; Portal Ambiental de Andalucía.",
+    "fuentes": "Resolución de 22 de septiembre de 2026, de la Delegación Territorial de Sostenibilidad y Medio Ambiente en Córdoba, relativa a la recogida de setas en terrenos forestales de la provincia; Portal Ambiental de Andalucía. Mapa: Catálogo de Montes Públicos de Andalucía (REDIAM, Junta de Andalucía), 2025.",
     "fotos": [
       {
         "archivo": "temporada-de-setas-01",
@@ -649,7 +650,7 @@
         "pie": "El látex naranja del níscalo"
       }
     ],
-    "publicado": false
+    "publicado": true
   },
   {
     "id": "sendero-de-la-cepera",
