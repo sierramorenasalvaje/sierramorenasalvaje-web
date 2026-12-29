@@ -653,6 +653,89 @@
     "publicado": true
   },
   {
+    "id": "temporada-de-esparragos",
+    "nombre": "Temporada de espárragos",
+    "categoria": "naturaleza",
+    "acceso": "temporada",
+    "lugar": "Montes públicos de Villaviciosa y alrededores",
+    "resumen": "De finales de invierno a primavera, los espárragos silvestres asoman entre jaras y encinas. Te contamos cuáles hay, dónde se pueden recoger y cómo hacerlo sin estropear la mata.",
+    "nota": "Nunca quemes una esparraguera para que rebrote: además de dañar el monte, es un riesgo de incendio. Y recoge solo lo que conozcas: algunas plantas de brotes parecidos son tóxicas.",
+    "datos": [
+      [
+        "Cuándo",
+        "De finales de invierno a primavera, según las lluvias"
+      ],
+      [
+        "Cantidad",
+        "Pequeñas cantidades, solo para consumo propio"
+      ],
+      [
+        "Montes públicos de la Junta",
+        "Recogida tradicional permitida en pequeñas cantidades"
+      ],
+      [
+        "Fincas privadas",
+        "Solo con permiso del propietario"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Los espárragos de la sierra",
+        "texto": [
+          "El más buscado es el espárrago triguero, de la esparraguera triguera (Asparagus acutifolius): una mata de tallos pardos y hojitas rígidas que pinchan. También se recoge el de la esparraguera blanca (Asparagus albus), de tallos blanquecinos y con una espina bajo cada ramillete; sus brotes son más claros.",
+          "En primavera aparece además la nueza negra (Dioscorea communis), una trepadora cuyos brotes tiernos se comen cocinados y son más amargos. Ojo: sus bayas rojas y su raíz son tóxicas, así que de esta planta solo se aprovechan los brotes."
+        ]
+      },
+      {
+        "titulo": "Dónde se pueden recoger",
+        "texto": [
+          "En los montes públicos de la Junta de Andalucía la recogida tradicional de pequeñas cantidades para consumo propio no necesita autorización, siempre que no ponga en riesgo la planta en la zona. En el término de Villaviciosa hay dos: Cabeza Aguda y Guadiatillo. En el mapa de montes públicos (archivo KMZ) están también los de los pueblos de alrededor.",
+          "Fuera de ellos, casi todo son fincas privadas y cotos de caza, donde hace falta el permiso del propietario. En los montes de los ayuntamientos y en los terrenos de la Confederación Hidrográfica se aplican además sus propias normas. Era Grande también es una finca privada."
+        ]
+      },
+      {
+        "titulo": "Cómo recogerlos",
+        "texto": [
+          "Parte el brote con los dedos por donde quiebra solo, o córtalo con navaja, sin arrancar ni pisotear la mata. Deja siempre algunos brotes en cada esparraguera para que siga creciendo el año siguiente.",
+          "Recuerda que la temporada coincide en parte con la de caza: algunos días puede haber monterías y el acceso a un monte puede estar cerrado. Y no dejes basura ni hagas ruido que moleste a la fauna."
+        ]
+      },
+      {
+        "titulo": "Las esparragueras de Era Grande",
+        "texto": [
+          "En nuestro catálogo de Fauna y flora puedes ver la esparraguera triguera y la blanca fotografiadas en la finca. Cuando broten, añadiremos también la nueza negra."
+        ]
+      }
+    ],
+    "enlaces": [
+      {
+        "texto": "Mapa de montes públicos (KMZ)",
+        "url": "descargas/montes-publicos-villaviciosa.kmz",
+        "descarga": true
+      },
+      {
+        "texto": "Esparragueras de Era Grande",
+        "url": "fauna-y-flora.html#asparagus-acutifolius"
+      }
+    ],
+    "fuentes": "Ley 8/2003, de la Flora y la Fauna Silvestres de Andalucía (artículo 31); Ley 3/2026, de Montes de Andalucía. Mapa: Catálogo de Montes Públicos de Andalucía (REDIAM, Junta de Andalucía), 2025.",
+    "fotos": [
+      {
+        "archivo": "temporada-de-esparragos-01",
+        "pie": "Brote de espárrago triguero en Era Grande"
+      },
+      {
+        "archivo": "temporada-de-esparragos-02",
+        "pie": "Esparraguera blanca: tallos blanquecinos con una espina bajo cada ramillete"
+      },
+      {
+        "archivo": "temporada-de-esparragos-03",
+        "pie": "Esparraguera triguera en el monte"
+      }
+    ],
+    "publicado": true
+  },
+  {
     "id": "sendero-de-la-cepera",
     "nombre": "Sendero de La Cepera",
     "categoria": "ruta",
