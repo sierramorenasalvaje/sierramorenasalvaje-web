@@ -205,9 +205,22 @@
         ]
       }
     ],
-    "nota": "Es agua de manantial y no hemos comprobado si es potable. No te recomendamos beberla.",
+    "nota": "Si vas con niños, no los pierdas de vista: detrás de la puerta hay un depósito de agua abierto. No hemos comprobado si el agua es potable y no te recomendamos beberla.",
     "fuentes": "R. Córdoba de la Llave (Universidad de Córdoba), Catálogo de Manantiales y Fuentes de Andalucía, 2013.",
-    "fotos": [],
+    "fotos": [
+      {
+        "archivo": "fuente-de-la-escalera-01",
+        "pie": "La construcción encalada que protege el manantial"
+      },
+      {
+        "archivo": "fuente-de-la-escalera-02",
+        "pie": "El camino de acceso, con su barandilla de madera"
+      },
+      {
+        "archivo": "fuente-de-la-escalera-03",
+        "pie": "Placa ilustrada de la artista Clara Gómez Campos"
+      }
+    ],
     "publicado": false
   },
   {
