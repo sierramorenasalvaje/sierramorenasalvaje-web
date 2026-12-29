@@ -182,7 +182,7 @@
     "nombre": "Fuente de la Escalera",
     "categoria": "agua",
     "acceso": "libre",
-    "lugar": "",
+    "lugar": "Camino del Mirador Puerto de las Estrellas",
     "maps": "https://maps.app.goo.gl/6iLLZMcbPRo7WQzk9",
     "resumen": "El manantial que abasteció de agua al pueblo durante generaciones y que no se seca nunca.",
     "secciones": [
@@ -202,6 +202,12 @@
         "titulo": "Hoy",
         "texto": [
           "Está bien conservada y se puede visitar sin dificultad. Junto a la puerta hay una placa ilustrada de la artista Clara Gómez Campos."
+        ]
+      },
+      {
+        "titulo": "De paso",
+        "texto": [
+          "Por el mismo camino se llega al Mirador Puerto de las Estrellas, muy cerca de aquí. Se pueden visitar los dos en un paseo. Hay que cruzar la carretera, así que ten cuidado."
         ]
       }
     ],
@@ -462,6 +468,12 @@
         "titulo": "Reserva Starlight",
         "texto": [
           "La Sierra Morena cordobesa está certificada como Reserva y Destino Turístico Starlight por la calidad de su cielo. El sello corresponde a todo el territorio, no a este punto en concreto."
+        ]
+      },
+      {
+        "titulo": "De paso",
+        "texto": [
+          "Por el mismo camino, al otro lado de la carretera, está la Fuente de la Escalera. Se pueden visitar los dos en un paseo. Ten cuidado al cruzar."
         ]
       }
     ],
