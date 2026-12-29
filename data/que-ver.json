@@ -402,6 +402,33 @@
     ]
   },
   {
+    "id": "casa-de-costumbres",
+    "nombre": "Casa de Costumbres Populares",
+    "categoria": "historia",
+    "acceso": "libre",
+    "lugar": "Casco urbano",
+    "maps": "",
+    "resumen": "Un rincón del pueblo que recrea cómo se vivía antes en Villaviciosa, entre casas encaladas y calles empedradas.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Es un conjunto de casas encaladas con macetas, una calle empedrada y objetos de la vida tradicional, como una antigua bomba manual para sacar agua. Recrea cómo eran las casas y los oficios del pueblo antes de la llegada de la vida moderna."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "",
+    "fotos": [],
+    "publicado": false,
+    "pendiente": [
+      "Fotos propias (la de referencia no es nuestra y no se puede publicar)",
+      "Dirección exacta y punto en Maps",
+      "Si se visita por dentro: horario, quién abre (Ayuntamiento, asociación) y si es gratis",
+      "Qué objetos y estancias tiene; desde cuándo existe y quién lo montó"
+    ]
+  },
+  {
     "id": "fuente-de-tapon",
     "nombre": "Fuente de Tapón",
     "categoria": "agua",
