@@ -502,6 +502,7 @@ function abrirLugar(l) {
         ${l.secciones.map(s => `<h3>${esc(s.titulo)}</h3>${s.texto.map(t => `<p>${esc(t)}</p>`).join("")}`).join("")}
         <div class="acciones" style="margin-top:1.2rem">${l.maps ? `<a class="boton boton-oscuro boton-peq" href="${esc(l.maps)}" target="_blank" rel="noopener">${l.acceso === "privado" ? "Ver en Google Maps" : "Cómo llegar"}</a>` : ""}${(l.enlaces || []).map(e => `<a class="boton boton-oscuro boton-peq" href="${esc(e.url)}"${/^https?:/.test(e.url) ? ' target="_blank" rel="noopener"' : ""}${e.descarga ? " download" : ""}>${esc(e.texto)}</a>`).join("")}</div>
         ${l.fuentes ? `<p class="registro">Fuentes: ${esc(l.fuentes)}</p>` : ""}
+        ${!l.publicado && l.pendiente ? `<div class="sabias"><p style="margin:0 0 .4rem"><strong>Pendiente de la visita</strong></p><ul style="margin:0">${l.pendiente.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
       </div>
     </div>`;
   d.querySelector(".cerrar").addEventListener("click", () => d.close());

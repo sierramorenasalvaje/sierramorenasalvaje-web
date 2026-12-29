@@ -565,6 +565,282 @@
     "publicado": false
   },
   {
+    "id": "iglesia-de-san-jose",
+    "nombre": "Iglesia de San José",
+    "categoria": "historia",
+    "acceso": "libre",
+    "lugar": "Plaza de España",
+    "maps": "",
+    "resumen": "La parroquia del pueblo, un templo neoclásico de principios del siglo XIX que guarda una talla barroca de San Judas Tadeo.",
+    "secciones": [
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "Se levantó entre 1818 y 1824, en estilo neoclásico, en el mismo solar donde en el siglo XVI estuvo la primera ermita de la Virgen de Villaviciosa, la que dio origen al pueblo. En el último tercio del siglo XVIII, el obispado y el cabildo de Córdoba se intercambiaron los solares de la iglesia y de la ermita."
+        ]
+      },
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Tiene una sola nave. Entre lo que guarda destacan una talla policromada de San Judas Tadeo del siglo XVII y un tesoro de platería cordobesa con piezas desde ese mismo siglo."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "Ayuntamiento de Villaviciosa de Córdoba, «Qué visitar»; Diputación de Córdoba, «Imágenes del Valle del Guadiato y Alto Guadalquivir» (2010).",
+    "fotos": [],
+    "publicado": false,
+    "pendiente": [
+      "Fotos de la fachada, la torre y, si se puede, del interior y de la talla de San Judas Tadeo",
+      "Horario de apertura (misas) y si se puede visitar fuera de ellas",
+      "Punto en Maps"
+    ]
+  },
+  {
+    "id": "ermita-virgen-de-villaviciosa",
+    "nombre": "Ermita de Nuestra Señora de Villaviciosa",
+    "categoria": "historia",
+    "acceso": "libre",
+    "lugar": "Casco urbano",
+    "maps": "",
+    "resumen": "La ermita de la Virgen que dio nombre y origen al pueblo, levantada en el siglo XVIII y renovada en 1992.",
+    "secciones": [
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "El pueblo nació en el siglo XVI alrededor de una primera ermita dedicada a la Virgen de Villaviciosa, construida hacia 1530 donde hoy está la parroquia de San José. Cuando el obispado y el cabildo de Córdoba se intercambiaron los solares en el último tercio del siglo XVIII, el cabildo construyó la ermita actual. Más tarde se le añadieron construcciones en los muros laterales que llegaron a usarse como cárcel.",
+          "La tradición cuenta que fue un pastor quien trajo la imagen de la Virgen desde Portugal."
+        ]
+      },
+      {
+        "titulo": "Hoy",
+        "texto": [
+          "Se renovó en 1992."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "Ayuntamiento de Villaviciosa de Córdoba, «Qué visitar»; Diputación de Córdoba, «Imágenes del Valle del Guadiato y Alto Guadalquivir» (2010).",
+    "fotos": [],
+    "publicado": false,
+    "pendiente": [
+      "Fotos de la fachada y del interior",
+      "Dirección exacta y punto en Maps",
+      "Horario o cuándo se abre (fiestas de la Virgen)",
+      "Comprobar la leyenda del pastor y la Virgen de Portugal con alguna fuente local"
+    ]
+  },
+  {
+    "id": "puente-de-la-tejera",
+    "nombre": "Puente de la Tejera (Puente Califal del Guadiato)",
+    "categoria": "historia",
+    "acceso": "pie",
+    "lugar": "Río Guadiato, en el límite con el término de Córdoba",
+    "maps": "",
+    "resumen": "El segundo puente de época musulmana más largo de la provincia, hoy en ruinas sobre el río Guadiato.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Es un puente de piedra de época musulmana que salvaba el río Guadiato con nueve arcos, y es el segundo más largo de su época en la provincia de Córdoba. Hoy le faltan dos arcos y tiene una de sus pilas derribada."
+        ]
+      },
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "Formaba parte de un antiguo camino entre Córdoba y la sierra, y se usó hasta finales del siglo XIX. Al dejar de usarse, nadie lo ha mantenido y su deterioro avanza año tras año."
+        ]
+      },
+      {
+        "titulo": "Cómo llegar",
+        "texto": [
+          "Está muy cerca de la desembocadura del Guadanuño, junto al Puente de Los Riscos. Varias rutas a pie llegan hasta los dos puentes, y parte del recorrido pasa por el monte público de Guadiatillo."
+        ]
+      }
+    ],
+    "nota": "Está en muy mal estado y con riesgo de derrumbe: míralo desde fuera y no te subas a él.",
+    "fuentes": "Ayuntamiento de Villaviciosa de Córdoba, «Qué visitar»; Instituto Andaluz del Patrimonio Histórico (IAPH), bien inmueble 15067.",
+    "fotos": [],
+    "publicado": false,
+    "pendiente": [
+      "Fotos del puente entero y de los arcos caídos",
+      "Ruta de acceso: desde dónde se sale, distancia y si todo el camino es público",
+      "Punto en Maps (coordenadas aproximadas 37.981, -4.867)",
+      "Comprobar si está protegido (BIC)"
+    ]
+  },
+  {
+    "id": "puente-de-los-riscos",
+    "nombre": "Puente de Los Riscos (río Guadanuño)",
+    "categoria": "historia",
+    "acceso": "pie",
+    "lugar": "Río Guadanuño, poco antes de unirse al Guadiato",
+    "maps": "",
+    "resumen": "Un puente de piedra de cuatro arcos sobre el Guadanuño, en desuso desde el siglo XIX y protegido como Bien de Interés Cultural.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Mide unos 45 metros y tiene cuatro arcos. Está sobre el río Guadanuño, poco antes de que desemboque en el Guadiato, junto al cerro de Los Riscos, en el límite entre los términos de Villaviciosa y Córdoba."
+        ]
+      },
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "El Ayuntamiento lo sitúa en época musulmana, probablemente en tiempos del califa Abderramán III, mientras que en otras fuentes aparece como puente romano. Se usó hasta finales del siglo XIX y hoy está en ruinas."
+        ]
+      },
+      {
+        "titulo": "Protección",
+        "texto": [
+          "Está inscrito como Bien de Interés Cultural (BOE de 29 de junio de 1985)."
+        ]
+      }
+    ],
+    "nota": "Está en ruinas: míralo desde fuera y no te subas a él.",
+    "fuentes": "Ayuntamiento de Villaviciosa de Córdoba, «Qué visitar»; Instituto Andaluz del Patrimonio Histórico (IAPH), bien inmueble 510.",
+    "fotos": [],
+    "publicado": false,
+    "pendiente": [
+      "Fotos del puente y de los cuatro arcos",
+      "Aclarar la época: musulmana según el Ayuntamiento, romana en el repositorio del IAPH",
+      "Ruta de acceso y si todo el camino es público",
+      "Punto en Maps (coordenadas aproximadas 37.987, -4.868)"
+    ]
+  },
+  {
+    "id": "castillo-de-el-nevalo",
+    "nombre": "Castillo de El Névalo",
+    "categoria": "historia",
+    "acceso": "privado",
+    "lugar": "Sierra de Casas Rubias",
+    "maps": "",
+    "resumen": "Los restos de una fortaleza de época islámica en lo alto de un cerro de 811 metros, con vistas sobre varias provincias.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Ocupa un cerro aislado de 811 metros en la Sierra de Casas Rubias. Conserva restos de muralla de tapial de época islámica y un aljibe, y en la cima hay un vértice geodésico del Instituto Geográfico Nacional."
+        ]
+      },
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "Desde su altura dominaba los caminos del noroeste de la provincia y los yacimientos de mineral de la zona. En los años sesenta del siglo XX todavía se conservaban restos visibles de la fortaleza. El origen de su nombre no está claro."
+        ]
+      }
+    ],
+    "nota": "Se llega por pistas en mal estado y, según el Ayuntamiento, lo conocen sobre todo los cazadores. Pendiente de comprobar si el acceso es público.",
+    "fuentes": "Ayuntamiento de Villaviciosa de Córdoba, «Qué visitar»; Diputación de Córdoba, «Imágenes del Valle del Guadiato y Alto Guadalquivir» (2010); Instituto Geográfico Nacional, vértice 90123 «Castillo de Nevalo»; IAPH, bien inmueble 511.",
+    "fotos": [],
+    "publicado": false,
+    "pendiente": [
+      "Comprobar si el camino de acceso es público o atraviesa fincas y cotos privados",
+      "Fotos de los restos de muralla, el aljibe y las vistas",
+      "Punto en Maps",
+      "Si hay alguna fuente sobre el origen del nombre"
+    ]
+  },
+  {
+    "id": "molino-de-los-pilones",
+    "nombre": "Molino de los Pilones",
+    "categoria": "historia",
+    "acceso": "pie",
+    "lugar": "Paraje de los Pilones",
+    "maps": "",
+    "resumen": "Uno de los tres molinos harineros de agua que conserva el término, en un paraje de charcos junto al arroyo.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Es un molino harinero de piedra que aprovechaba la fuerza del agua del arroyo para mover la muela. Es uno de los tres molinos históricos que destaca el Ayuntamiento, junto con el de la Apretura y el de la Tolva."
+        ]
+      },
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "El Ayuntamiento atribuye a estos molinos un origen medieval, de época árabe. Hacia 1845-1850, el Diccionario de Madoz recoge seis molinos harineros en Villaviciosa."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "Ayuntamiento de Villaviciosa de Córdoba, «Qué visitar»; Diccionario de Pascual Madoz.",
+    "fotos": [],
+    "publicado": false,
+    "pendiente": [
+      "En qué arroyo está (el Ayuntamiento cita los arroyos del Poleo, de la Tolva y del Bejarano para los tres molinos)",
+      "Si se puede llegar por camino público: hay una ruta circular desde el pueblo por los Charcos del Molino",
+      "Fotos del molino y del paraje",
+      "Punto en Maps"
+    ]
+  },
+  {
+    "id": "molino-de-la-apretura",
+    "nombre": "Molino de la Apretura",
+    "categoria": "historia",
+    "acceso": "pie",
+    "lugar": "Por confirmar",
+    "maps": "",
+    "resumen": "Otro de los antiguos molinos harineros de agua del término, de los tres que aún se mantienen en pie.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Es un molino harinero de piedra movido por el agua del arroyo. Es uno de los tres molinos históricos que destaca el Ayuntamiento, junto con el de los Pilones y el de la Tolva."
+        ]
+      },
+      {
+        "titulo": "Su historia",
+        "texto": [
+          "El Ayuntamiento atribuye a estos molinos un origen medieval, de época árabe."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "Ayuntamiento de Villaviciosa de Córdoba, «Qué visitar».",
+    "fotos": [],
+    "publicado": false,
+    "pendiente": [
+      "Dónde está exactamente y en qué arroyo",
+      "Si el acceso es público o está en una finca privada",
+      "Fotos",
+      "Punto en Maps"
+    ]
+  },
+  {
+    "id": "ermita-de-san-isidro",
+    "nombre": "Ermita de San Isidro",
+    "categoria": "historia",
+    "acceso": "libre",
+    "lugar": "La Preturilla de Navafresno, a unos 4 km del pueblo",
+    "maps": "",
+    "resumen": "Una pequeña ermita de pizarra y granito construida en 1960, donde se celebra la romería de San Isidro.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Es una ermita pequeña levantada en 1960 con pizarra y granito de la zona. Según el Ayuntamiento, se inspiró en una capilla argentina."
+        ]
+      },
+      {
+        "titulo": "Hoy",
+        "texto": [
+          "Es el centro de la romería de San Isidro, que se celebra en mayo."
+        ]
+      }
+    ],
+    "nota": "",
+    "fuentes": "Ayuntamiento de Villaviciosa de Córdoba, «Qué visitar».",
+    "fotos": [],
+    "publicado": false,
+    "pendiente": [
+      "Fotos de la ermita y del paraje",
+      "Fecha de la romería (día y programa habitual)",
+      "Cómo llegar desde el pueblo y punto en Maps",
+      "De qué capilla argentina se inspiró, si alguien del pueblo lo sabe"
+    ]
+  },
+  {
     "id": "temporada-de-setas",
     "nombre": "Temporada de setas",
     "categoria": "naturaleza",
