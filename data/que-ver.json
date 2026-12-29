@@ -223,7 +223,7 @@
         "titulo": "Cómo es",
         "texto": [
           "Un pequeño pilar rematado con una esfera de granito lleva el agua, por un canalillo de ladrillo, hasta un lavadero cubierto con dieciséis puestos inclinados, tallados en microgranito rosa.",
-          "Su nombre viene de las piedras blancas del terreno, asociadas a una antigua mina de barita cercana."
+          "Su nombre viene de las piedras blancas del terreno, asociadas a una antigua mina de barita cercana. También lo verás escrito como Piedras Blanquillas o Peñas Blanquillas."
         ]
       },
       {
@@ -239,9 +239,30 @@
         ]
       }
     ],
-    "nota": "",
+    "nota": "Es agua de manantial y no hemos comprobado si es potable. No te recomendamos beberla.",
     "fuentes": "R. Córdoba de la Llave (Universidad de Córdoba), «Pilar de Peñas Blanquillas», Catálogo de Manantiales y Fuentes de Andalucía, 2013.",
-    "fotos": [],
+    "fotos": [
+      {
+        "archivo": "lavadero-de-piedra-blanquilla-01",
+        "pie": "El pilar, con su esfera de granito, y el lavadero cubierto"
+      },
+      {
+        "archivo": "lavadero-de-piedra-blanquilla-02",
+        "pie": "Las pilas, con los puestos de lavado de granito rosa"
+      },
+      {
+        "archivo": "lavadero-de-piedra-blanquilla-03",
+        "pie": "Las piedras de lavar y el reflejo de los árboles en el agua"
+      },
+      {
+        "archivo": "lavadero-de-piedra-blanquilla-04",
+        "pie": "El pilar, rematado con una esfera de granito"
+      },
+      {
+        "archivo": "lavadero-de-piedra-blanquilla-05",
+        "pie": "Placa ilustrada de la artista Clara Gómez Campos"
+      }
+    ],
     "publicado": false
   },
   {
