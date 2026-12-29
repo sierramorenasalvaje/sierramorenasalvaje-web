@@ -162,33 +162,6 @@
     "publicado": false
   },
   {
-    "id": "depositos-de-agua",
-    "nombre": "Depósitos de agua potable",
-    "categoria": "agua",
-    "acceso": "exterior",
-    "lugar": "",
-    "maps": "https://maps.app.goo.gl/3m2SjjjLXW9Kp2KTA",
-    "resumen": "Los tres depósitos elevados desde los que el agua baja por gravedad hasta las casas del pueblo.",
-    "secciones": [
-      {
-        "titulo": "Qué son",
-        "texto": [
-          "Tres depósitos de regulación y almacenamiento que reciben el agua ya potabilizada y la reparten por el núcleo urbano. Al estar en alto, el agua llega al pueblo sin bombeo adicional.",
-          "Son el último capítulo de una historia que empezó en las fuentes, los pilares y los lavaderos."
-        ]
-      }
-    ],
-    "nota": "Es una instalación en servicio y está vallada: solo se ve desde fuera.",
-    "fuentes": "Aguas de Córdoba (EMPROACSA); SINAC, Ministerio de Sanidad.",
-    "fotos": [
-      {
-        "archivo": "depositos-de-agua-01",
-        "pie": "Los tres depósitos, vistos desde fuera del recinto"
-      }
-    ],
-    "publicado": false
-  },
-  {
     "id": "edificio-de-la-tercia",
     "nombre": "Edificio de la Tercia",
     "categoria": "historia",
@@ -361,6 +334,38 @@
     "nota": "",
     "fuentes": "Víctorycarol Arquitectos; AstroÁndalus; cartel de la obra; Instituto Geográfico Nacional.",
     "fotos": [],
+    "publicado": false
+  },
+  {
+    "id": "depositos-de-agua",
+    "nombre": "Vistas desde los depósitos de agua",
+    "categoria": "cielo",
+    "acceso": "libre",
+    "lugar": "",
+    "maps": "https://maps.app.goo.gl/3m2SjjjLXW9Kp2KTA",
+    "resumen": "Un punto alto junto a los depósitos del pueblo, desde el que se ve muy bien Villaviciosa.",
+    "secciones": [
+      {
+        "titulo": "Por qué subir",
+        "texto": [
+          "Por las vistas. Los depósitos están en alto, y desde sus alrededores se contempla muy bien el pueblo."
+        ]
+      },
+      {
+        "titulo": "Los depósitos",
+        "texto": [
+          "Son tres, y desde aquí el agua ya potabilizada baja por gravedad hasta las casas, sin bombeo adicional. Son el último capítulo de una historia que empezó en las fuentes, los pilares y los lavaderos."
+        ]
+      }
+    ],
+    "nota": "El recinto de los depósitos está vallado y no se puede entrar. Las vistas se disfrutan desde fuera.",
+    "fuentes": "Aguas de Córdoba (EMPROACSA); SINAC, Ministerio de Sanidad.",
+    "fotos": [
+      {
+        "archivo": "depositos-de-agua-01",
+        "pie": "Los tres depósitos, vistos desde fuera del recinto"
+      }
+    ],
     "publicado": false
   },
   {
