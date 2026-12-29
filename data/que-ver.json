@@ -613,6 +613,7 @@
       {
         "titulo": "Cómo recogerlas",
         "texto": [
+          "Recoge solo las setas que vayas a consumir. El límite de 5 kg es un máximo, no un objetivo: dejar setas en el monte es lo que permite que suelten sus esporas y que vuelvan a salir el año que viene.",
           "Lleva una cesta de mimbre o un recipiente con aire, para que las esporas vayan cayendo por el camino. Corta las setas con navaja y no uses rastrillos ni azadas: está prohibido remover el suelo, porque se daña el micelio y dejan de salir.",
           "Deja en el monte las setas pequeñas, las pasadas, las que no conozcas y las que no vayas a comer. También cumplen su papel. Y no dejes basura ni hagas ruido que moleste a la fauna."
         ]
@@ -667,7 +668,7 @@
       ],
       [
         "Cantidad",
-        "Pequeñas cantidades, solo para consumo propio"
+        "Solo lo que vayas a consumir"
       ],
       [
         "Montes públicos de la Junta",
@@ -696,8 +697,14 @@
       {
         "titulo": "Cómo recogerlos",
         "texto": [
-          "Parte el brote con los dedos por donde quiebra solo, o córtalo con navaja, sin arrancar ni pisotear la mata. Deja siempre algunos brotes en cada esparraguera para que siga creciendo el año siguiente.",
+          "Recoge solo los espárragos que vayas a consumir y no cortes todos los brotes de una mata: deja siempre varios en cada esparraguera, para que la planta se recupere y siga dando el año que viene, y para que también encuentre quien venga después. Parte el brote con los dedos por donde quiebra solo, o córtalo con navaja, sin arrancar ni pisotear la mata.",
           "Recuerda que la temporada coincide en parte con la de caza: algunos días puede haber monterías y el acceso a un monte puede estar cerrado. Y no dejes basura ni hagas ruido que moleste a la fauna."
+        ]
+      },
+      {
+        "titulo": "Con respeto",
+        "texto": [
+          "Aunque no haya un límite fijado, el monte no es una despensa sin fondo. Recoger con mesura es lo que permite que esta tradición siga viva y que las esparragueras, y la fauna que vive entre ellas, sigan ahí."
         ]
       },
       {
