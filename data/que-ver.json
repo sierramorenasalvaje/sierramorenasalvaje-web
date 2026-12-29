@@ -280,6 +280,59 @@
     "publicado": true
   },
   {
+    "id": "parque-periurbano",
+    "nombre": "Parque periurbano Los Posteros",
+    "categoria": "parque",
+    "acceso": "libre",
+    "lugar": "A las afueras del pueblo",
+    "maps": "https://maps.app.goo.gl/QXMWREoah1jJ387Z7",
+    "resumen": "Un área recreativa en pleno monte, con mesas a la sombra de pinos, encinas y alcornoques, y una zona de juegos para los niños.",
+    "secciones": [
+      {
+        "titulo": "Cómo es",
+        "texto": [
+          "Es un merendero en el monte, a un paso del pueblo. Los pinos piñoneros dan sombra a las mesas de madera, y entre ellos crecen encinas y alcornoques. Algunos alcornoques muestran el tronco rojizo de haber sido descorchados, como manda la tradición de un pueblo al que llaman de los «corchuos».",
+          "Unas grandes piedras de la sierra marcan el aparcamiento y separan los paseos de las zonas de mesas. Al fondo, la ladera de matorral y rocas sube hacia el monte."
+        ]
+      },
+      {
+        "titulo": "Para ir con niños",
+        "texto": [
+          "Tiene una zona infantil de madera con dos torres, tobogán, redes para trepar, columpios y balancín. Es un buen sitio para pasar el día al aire libre, comer en el campo y dejar que los niños jueguen a la sombra."
+        ]
+      }
+    ],
+    "nota": "Los coches se quedan fuera de la barrera. Llévate tu basura de vuelta y no enciendas fuego: estás en pleno monte.",
+    "fuentes": "Cartel del Ayuntamiento de Villaviciosa de Córdoba a la entrada; visita y fotografías de Era Grande – Sierra Morena Salvaje (diciembre de 2026).",
+    "fotos": [
+      {
+        "archivo": "parque-periurbano-01",
+        "pie": "Mesas de madera a la sombra de los pinos, al atardecer"
+      },
+      {
+        "archivo": "parque-periurbano-02",
+        "pie": "Un alcornoque descorchado da sombra a una de las mesas"
+      },
+      {
+        "archivo": "parque-periurbano-03",
+        "pie": "La zona infantil, bajo los pinos piñoneros"
+      },
+      {
+        "archivo": "parque-periurbano-04",
+        "pie": "Torres, tobogán, columpios y balancín de madera"
+      },
+      {
+        "archivo": "parque-periurbano-05",
+        "pie": "La entrada, con la barrera para vehículos"
+      },
+      {
+        "archivo": "parque-periurbano-06",
+        "pie": "Cartel de la campaña contra la basuraleza"
+      }
+    ],
+    "publicado": true
+  },
+  {
     "id": "lavadero-de-la-verbena",
     "nombre": "Lavadero de la Verbena",
     "categoria": "agua",
