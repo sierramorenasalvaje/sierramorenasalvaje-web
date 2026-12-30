@@ -194,5 +194,73 @@
       "Número de registro de Turismo de Andalucía.",
       "Fuentes consultadas el 30-12-2026: sensacionrural.es, Expedia/Travelocity, Holidu, Google Maps."
     ]
+  },
+  {
+    "id": "hotel-la-alcoholera",
+    "nombre": "Hotel La Alcoholera",
+    "tipo": "hotel",
+    "ubicacion": "En el pueblo",
+    "capacidad": "",
+    "descripcion": "Hotel de dos estrellas en el camino de Tapón, junto a las chimeneas de la antigua alcoholera del pueblo. Habitaciones con aire acondicionado y baño propio, terraza y wifi en zonas comunes.",
+    "telefono": "744 62 54 08",
+    "web": "",
+    "email": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=3XFP%2B4J%20Villaviciosa%20de%20C%C3%B3rdoba",
+    "registro": "",
+    "foto": "",
+    "verificado": false,
+    "pendiente": [
+      "¿Sigue abierto? La página del hotel en la web de Grupo Arkea (la que enlaza Google Maps) da error 404, y el grupo ya no lo nombra en su web.",
+      "El teléfono 744 62 54 08 es el mismo que tiene el Camping Puente Nuevo en Google Maps: puede que los lleve la misma empresa.",
+      "Habitaciones: los portales de reservas dicen 2, lo que no cuadra con un hotel. Confirmar.",
+      "Dirección: Camino de Tapón, s/n.",
+      "Número de registro de Turismo de Andalucía.",
+      "Fuentes consultadas el 30-12-2026: Google Maps, Expedia/Hotels.com, Kayak, Rumbo."
+    ]
+  },
+  {
+    "id": "camping-puente-nuevo",
+    "nombre": "Camping Puente Nuevo",
+    "tipo": "camping",
+    "ubicacion": "Junto al embalse de Puente Nuevo, a unos 8 km",
+    "capacidad": "",
+    "descripcion": "Camping entre bosque mediterráneo, a unos 500 metros del embalse de Puente Nuevo, con parcelas, zona de acampada libre y bungalows con cocina. Piscina, parque infantil y senderos marcados que salen del propio camping. Admiten perros.",
+    "telefono": "744 62 54 08",
+    "web": "",
+    "email": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=38.0811553%2C-4.927496",
+    "registro": "CM/CO/00016",
+    "foto": "",
+    "verificado": false,
+    "pendiente": [
+      "Google Maps lo marca como «cerrado temporalmente». Comprobar si está abierto y desde cuándo, antes de publicar nada.",
+      "El teléfono es el mismo que el del Hotel La Alcoholera.",
+      "No tiene web propia enlazada en Google Maps.",
+      "Número de parcelas y bungalows: un portal habla de 16 alojamientos de alquiler y otro de capacidad para 300 personas.",
+      "Dirección: Carretera A-3075, km 8,5.",
+      "Fuentes consultadas el 30-12-2026: Google Maps, camping.info, casasrurales.net (registro), Pitchup, Toocamp."
+    ]
+  },
+  {
+    "id": "casa-valdevientos",
+    "nombre": "Casa Valdevientos",
+    "tipo": "casa-rural",
+    "ubicacion": "Finca privada en la sierra",
+    "capacidad": "Hasta 6-8 personas · 3 dormitorios",
+    "descripcion": "Casa en una finca privada de unas 300 hectáreas en Sierra Morena, con piscina privada. Tres dormitorios y dos baños. Alquiler completo. Admiten mascotas.",
+    "telefono": "",
+    "web": "",
+    "email": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=37.9680481%2C-4.8986101",
+    "registro": "",
+    "foto": "",
+    "verificado": false,
+    "pendiente": [
+      "¿Está de verdad en el término de Villaviciosa? Los portales la sitúan en Villaviciosa, pero Google Maps le pone código postal 14192 y la coloca a unos 16 km al sureste del pueblo, cerca de Las Jaras y La Encantada, que son del término de Córdoba. Si está fuera, la quitamos.",
+      "Solo se anuncia en portales (Airbnb, Booking, Vrbo): no hay teléfono ni web propia.",
+      "Plazas: 6 en un anuncio y 8 en otro.",
+      "Número de registro de Turismo de Andalucía.",
+      "Fuentes consultadas el 30-12-2026: Google Maps, Airbnb, Expedia/Travelocity."
+    ]
   }
 ]
