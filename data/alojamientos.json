@@ -4,15 +4,23 @@
     "nombre": "Hostal Restaurante Sierra Morena",
     "tipo": "hostal",
     "ubicacion": "En el pueblo",
-    "capacidad": "",
-    "descripcion": "Hostal con restaurante en el casco urbano de Villaviciosa.",
-    "telefono": "",
-    "web": "",
-    "email": "",
-    "maps": "",
+    "capacidad": "Habitaciones dobles, de matrimonio y sencillas",
+    "descripcion": "Hostal con restaurante de cocina casera y carnes de caza, a la entrada del pueblo por la carretera de Córdoba. Habitaciones con baño propio, aire acondicionado y calefacción. Es el final del Sendero de la Cepera.",
+    "telefono": "957 36 06 74",
+    "web": "https://hostalsierramorena.wordpress.com/",
+    "email": "hsierramorena2021@gmail.com",
+    "maps": "https://www.google.com/maps/search/?api=1&query=3XFQ%2BJJ%20Villaviciosa%20de%20C%C3%B3rdoba",
     "registro": "",
     "foto": "",
-    "verificado": false
+    "verificado": false,
+    "pendiente": [
+      "Dirección: Carretera de Córdoba, 3 (según Google Maps).",
+      "Número de habitaciones y plazas: la web no lo dice.",
+      "Tiene también el móvil 722 408 244: preguntar cuál prefieren que publiquemos.",
+      "Número de registro de Turismo de Andalucía.",
+      "La web parece sin actualizar desde 2022: preguntar si sigue siendo la buena.",
+      "Fuentes consultadas el 30-12-2026: web del hostal y Google Maps."
+    ]
   },
   {
     "id": "casa-del-abuelo-martin",
@@ -20,14 +28,22 @@
     "tipo": "casa-rural",
     "ubicacion": "En el pueblo",
     "capacidad": "Hasta 8 personas",
-    "descripcion": "Casa rural de alquiler completo en el casco urbano.",
-    "telefono": "",
+    "descripcion": "Casa del siglo XVIII rehabilitada en la calle Córdoba, con bóvedas, arcos de medio punto y patio andaluz con piscina, pozo y plantas. Alquiler completo. Admiten mascotas.",
+    "telefono": "654 05 64 92",
     "web": "",
     "email": "",
-    "maps": "",
-    "registro": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=38.07476%2C-5.01227",
+    "registro": "CR/CO/00078",
     "foto": "",
-    "verificado": false
+    "verificado": false,
+    "pendiente": [
+      "Dirección: Calle Córdoba, 48.",
+      "Plazas: unos portales dicen 8 y otros 10. Confirmar dormitorios, camas y baños.",
+      "Teléfono: el de Google Maps es 654 05 64 92, pero un portal muestra un fijo que empieza por 957 361. Confirmar.",
+      "No tiene web propia (la que enlaza Google Maps es un agregador, no la suya).",
+      "Registro CR/CO/00078 según casasrurales.net: confirmar.",
+      "Fuentes consultadas el 30-12-2026: Google Maps, sensacionrural.es, casasrurales.net, tuscasasrurales.com."
+    ]
   },
   {
     "id": "cortijo-de-camama",
@@ -35,44 +51,65 @@
     "tipo": "casa-rural",
     "ubicacion": "Finca La Campana, en plena sierra",
     "capacidad": "Hasta 10 personas",
-    "descripcion": "Cortijo de alquiler completo con piscina y barbacoa, con vistas a los valles de Sierra Morena.",
-    "telefono": "",
+    "descripcion": "Cortijo de sierra aislado, levantado sobre las ruinas de un antiguo cortijo. Tres dormitorios (dos triples y uno doble adaptado), dos baños, chimenea, piscina y barbacoa con vistas a los valles de Sierra Morena. Alquiler completo, con un anexo para dos personas.",
+    "telefono": "616 40 88 73",
     "web": "",
     "email": "",
-    "maps": "",
-    "registro": "CR.CO.00321",
+    "maps": "https://www.google.com/maps/search/?api=1&query=37.9944401%2C-4.9981126",
+    "registro": "",
     "foto": "",
-    "verificado": false
+    "verificado": false,
+    "pendiente": [
+      "Mismos dueños que La Molina de la Campana y La Casa de Isabel (mismo teléfono y web).",
+      "Web elcortijodecamama.com: no responde por https, así que no la enlazamos hasta comprobarla.",
+      "Registro: casasrurales.net y Vrbo dicen CR/CO/00177; sensacionrural.es dice CR.CO.00321. Confirmar cuál es.",
+      "Distancia real por carretera desde el pueblo (en línea recta, unos 9 km al sur).",
+      "Fuentes consultadas el 30-12-2026: Google Maps, andalucia.org, casasrurales.net, sensacionrural.es, escapadarural.com."
+    ]
   },
   {
     "id": "la-molina-de-la-campana",
     "nombre": "La Molina de la Campana",
     "tipo": "casa-rural",
     "ubicacion": "Finca La Campana, en plena sierra",
-    "capacidad": "3 habitaciones dobles",
-    "descripcion": "Antiguo molino de aceite restaurado, en el corazón de Sierra Morena, con salón con chimenea.",
-    "telefono": "",
+    "capacidad": "Hasta 6 personas · 3 dormitorios",
+    "descripcion": "Antiguo molino de aceite de más de cien años, restaurado en 1997, que conserva parte de su maquinaria; el patio hace de pequeño museo de la almazara. Tres dormitorios dobles, dos baños, salón con chimenea, piscina vallada y barbacoa, entre encinas y olivos centenarios. Alquiler completo.",
+    "telefono": "616 40 88 73",
     "web": "",
     "email": "",
-    "maps": "",
-    "registro": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=38.0048813%2C-4.9886995",
+    "registro": "CR/CO/191",
     "foto": "",
-    "verificado": false
+    "verificado": false,
+    "pendiente": [
+      "Mismos dueños que el Cortijo de Camama y La Casa de Isabel (mismo teléfono).",
+      "Dirección: Camino de Valdelashuertas, s/n.",
+      "Plazas: 6 según casi todos los portales; uno dice 6-8 con supletorias.",
+      "Registro CR/CO/191 según sensacionrural.es: confirmar.",
+      "Distancia: andalucia.org dice 14 km y escapadarural.com unos 9 km. En línea recta son unos 8 km.",
+      "Fuentes consultadas el 30-12-2026: Google Maps, andalucia.org, escapadarural.com, sensacionrural.es, tuscasasrurales.com."
+    ]
   },
   {
     "id": "puerto-carretas",
     "nombre": "Puerto Carretas",
     "tipo": "casa-rural",
     "ubicacion": "A 1 km del pueblo",
-    "capacidad": "Hasta 9 personas",
-    "descripcion": "Casa rural rodeada de naturaleza, muy cerca del casco urbano.",
-    "telefono": "",
-    "web": "",
-    "email": "",
-    "maps": "",
-    "registro": "",
+    "capacidad": "5 habitaciones · 9 plazas",
+    "descripcion": "Casa rural familiar junto a la carretera A-3075, rodeada de olivar. Habitaciones con baño privado, piscina de verano, gallinero y zona de juegos tradicionales. Tienen almazara propia y venden aceite de oliva virgen extra ecológico.",
+    "telefono": "957 36 07 60",
+    "web": "https://www.puertocarretas.com/",
+    "email": "puertocarretasalmazara@gmail.com",
+    "maps": "https://www.google.com/maps/search/?api=1&query=3XHX%2BV6%20Villaviciosa%20de%20C%C3%B3rdoba",
+    "registro": "CR/CO/00051",
     "foto": "",
-    "verificado": false
+    "verificado": false,
+    "pendiente": [
+      "Dirección: Carretera A-3075, km 16,5.",
+      "Su web dice ahora que alquilan por habitaciones; los portales antiguos hablan de alquiler completo para 9. Confirmar si hacen las dos cosas.",
+      "Móvil y WhatsApp: 687 941 216. Preguntar cuál publicamos.",
+      "Fuentes consultadas el 30-12-2026: web de Puerto Carretas, andalucia.org (registro y habitaciones), Google Maps."
+    ]
   },
   {
     "id": "el-romerito",
@@ -80,44 +117,61 @@
     "tipo": "casa-rural",
     "ubicacion": "Finca privada en la sierra",
     "capacidad": "",
-    "descripcion": "Casa tradicional en una finca privada, en plena Sierra Morena.",
+    "descripcion": "Casa tradicional en una finca privada de 65 hectáreas de monte, con jara, madroño, romero y alcornoque. Decoración rústica con gran chimenea y aperos antiguos, barbacoa y merendero. Arroyos y fuentes cerca, y ciervos, jabalíes y rapaces en el entorno.",
     "telefono": "",
     "web": "",
     "email": "",
     "maps": "",
     "registro": "",
     "foto": "",
-    "verificado": false
+    "verificado": false,
+    "pendiente": [
+      "No aparece en Google Maps ni en los portales con datos de contacto: todo lo de esta ficha sale de andalucia.org.",
+      "Pedir a Miguel: plazas y dormitorios, teléfono que quiere publicar, ubicación para el mapa, registro y fotos.",
+      "Fuentes consultadas el 30-12-2026: andalucia.org."
+    ]
   },
   {
     "id": "la-casa-de-isabel",
     "nombre": "La Casa de Isabel",
     "tipo": "casa-rural",
-    "ubicacion": "",
-    "capacidad": "",
-    "descripcion": "",
-    "telefono": "",
+    "ubicacion": "En el pueblo",
+    "capacidad": "Hasta 9 personas · 4 dormitorios",
+    "descripcion": "Casa de pueblo de unos 190 m² en la calle de la Virgen, con patio andaluz en la planta baja y piscina. Cuatro dormitorios y tres baños. Alquiler completo.",
+    "telefono": "616 40 88 73",
     "web": "",
     "email": "",
-    "maps": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=38.074719%2C-5.014949",
     "registro": "",
     "foto": "",
-    "verificado": false
+    "verificado": false,
+    "pendiente": [
+      "Mismos dueños que el Cortijo de Camama y La Molina de la Campana (mismo teléfono).",
+      "Dirección: Calle de la Virgen, 23.",
+      "Número de registro de Turismo de Andalucía.",
+      "Fuentes consultadas el 30-12-2026: Google Maps, casasrurales.net, Vrbo/Bookabach."
+    ]
   },
   {
     "id": "la-calera",
     "nombre": "La Calera",
     "tipo": "casa-rural",
-    "ubicacion": "",
-    "capacidad": "",
-    "descripcion": "",
-    "telefono": "",
-    "web": "",
-    "email": "",
-    "maps": "",
-    "registro": "",
+    "ubicacion": "A 2 km del pueblo, carretera de Villanueva del Rey",
+    "capacidad": "Hasta 20 personas",
+    "descripcion": "Gran casa en forma de U dentro de una finca de unas 250 hectáreas, alrededor de un patio de 400 m² con piscina y zona infantil. Salón con chimenea y billar americano, y cocina con isla para grupos. Admiten mascotas.",
+    "telefono": "625 484 625",
+    "web": "https://lacaleracasarural.com/",
+    "email": "info@lacaleracasarural.com",
+    "maps": "https://www.google.com/maps/search/?api=1&query=3XGC%2BXH%20Villaviciosa%20de%20C%C3%B3rdoba",
+    "registro": "VTRA/CO/00186",
     "foto": "",
-    "verificado": false
+    "verificado": false,
+    "pendiente": [
+      "Está registrada como vivienda turística de alojamiento rural (VTRA), no como casa rural. Decidir si lo indicamos.",
+      "Google Maps da otro teléfono (696 92 38 31). Usamos el de su web.",
+      "Dormitorios y baños: escapadarural.com dice 9 dormitorios y 15 camas.",
+      "Fuentes consultadas el 30-12-2026: web de La Calera, sensacionrural.es, escapadarural.com, Google Maps."
+    ]
   },
   {
     "id": "la-cruz-de-san-pedro",
@@ -132,21 +186,32 @@
     "maps": "",
     "registro": "",
     "foto": "",
-    "verificado": false
+    "verificado": false,
+    "pendiente": [
+      "Esta casa está en Añora (calle San Pedro, 31), en Los Pedroches, no en Villaviciosa. Aparecía en un listado de Villaviciosa como anuncio. Propuesta: quitarla de la lista.",
+      "Fuentes consultadas el 30-12-2026: escapadarural.com, tuscasasrurales.com, casasrurales.net."
+    ]
   },
   {
     "id": "el-poleo",
     "nombre": "El Poleo",
     "tipo": "casa-rural",
-    "ubicacion": "",
-    "capacidad": "",
-    "descripcion": "",
+    "ubicacion": "A unos 7 km del pueblo",
+    "capacidad": "Hasta 8 personas · 3 dormitorios",
+    "descripcion": "Casa de campo de unos 100 m² con vistas a la sierra, salón con chimenea, cocina equipada, tres dormitorios y un baño. Admiten mascotas.",
     "telefono": "",
     "web": "",
     "email": "",
-    "maps": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=38.0447884%2C-4.9409299",
     "registro": "",
     "foto": "",
-    "verificado": false
+    "verificado": false,
+    "pendiente": [
+      "Solo se anuncia en portales (Holidu, Expedia, sensacionrural.es): no hay teléfono ni web propia.",
+      "Piscina: un portal dice que tiene piscina privada y otro que no. Confirmar.",
+      "Ubicación aproximada, sacada del anuncio de Google Maps.",
+      "Número de registro de Turismo de Andalucía.",
+      "Fuentes consultadas el 30-12-2026: sensacionrural.es, Expedia/Travelocity, Holidu, Google Maps."
+    ]
   }
 ]

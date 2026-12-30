@@ -419,6 +419,7 @@ function tarjetaAlojamiento(a) {
         ${a.email ? `<p style="margin:0 0 .8rem"><a href="mailto:${esc(a.email)}">${esc(a.email)}</a></p>` : ""}
         <div class="acciones">${botones}</div>
         ${a.registro ? `<p class="registro">Registro de Turismo de Andalucía: ${esc(a.registro)}</p>` : ""}
+        ${!a.verificado && a.pendiente && a.pendiente.length ? `<div class="sabias" style="margin-top:.8rem"><p style="margin:0 0 .4rem"><strong>Pendiente de verificar</strong></p><ul style="margin:0">${a.pendiente.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
       </div>
     </article>`;
 }
