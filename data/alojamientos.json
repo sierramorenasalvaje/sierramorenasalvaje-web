@@ -174,25 +174,6 @@
     ]
   },
   {
-    "id": "la-cruz-de-san-pedro",
-    "nombre": "Casa Rural La Cruz de San Pedro",
-    "tipo": "casa-rural",
-    "ubicacion": "",
-    "capacidad": "",
-    "descripcion": "",
-    "telefono": "",
-    "web": "",
-    "email": "",
-    "maps": "",
-    "registro": "",
-    "foto": "",
-    "verificado": false,
-    "pendiente": [
-      "Esta casa está en Añora (calle San Pedro, 31), en Los Pedroches, no en Villaviciosa. Aparecía en un listado de Villaviciosa como anuncio. Propuesta: quitarla de la lista.",
-      "Fuentes consultadas el 30-12-2026: escapadarural.com, tuscasasrurales.com, casasrurales.net."
-    ]
-  },
-  {
     "id": "el-poleo",
     "nombre": "El Poleo",
     "tipo": "casa-rural",
